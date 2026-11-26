@@ -1,12 +1,7 @@
 # Rukh
 
-Rukh (Urdu رخ, "direction") is an explainable career guidance system for final-year students and fresh graduates in Pakistan, aged 18 and over. A student lists their skills in English, Urdu or Roman Urdu, adds their education and takes a short interest test. Rukh ranks 115 careers (61 of them in AI and computing) with a Match Score from 0 to 100, explains every score, plans the steps to a chosen career with free resources, and helps the student get hired and study abroad: resume builder, ATS check, cover letters, a LinkedIn check, an AI interview room, a job applications board, 89 scholarships with fit checks, a documents checklist, statement feedback and a referee kit, guides, and an assistant that cites its sources.
+Rukh is an explainable career guidance system for final-year students and fresh graduates in Pakistan, aged 18 and over. A student lists their skills in English, Urdu or Roman Urdu, adds their education and takes a short interest test. Rukh ranks 115 careers (61 of them in AI and computing) with a Match Score from 0 to 100, explains every score, plans the steps to a chosen career with free resources, and helps the student get hired and study abroad: resume builder, ATS check, cover letters, a LinkedIn check, an AI interview room, a job applications board, 89 scholarships with fit checks, a documents checklist, statement feedback and a referee kit, guides, and an assistant that cites its sources.
 
-| Team | Role |
-|---|---|
-| Muhammad Muaz | Founder and CEO: data, matching engine and Ask Rukh |
-| Muhammad Rafay | Co-founder: platform, accounts, database and deployment |
-| Muhammad Huzaifa | Co-founder: career tools, testing and documentation |
 
 ## What Rukh includes
 
