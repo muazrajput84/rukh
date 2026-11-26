@@ -1,0 +1,9999 @@
+{
+ "version": "2026.10.15",
+ "description": "Rukh starter catalogue: 115 careers common in Pakistan, including 61 AI and computing careers. ISCO-08 unit groups are the team’s mapping and are checked during an ESCO import.",
+ "occupations": [
+  {
+   "key": "data-analyst",
+   "title": "Data Analyst",
+   "field": "Data and analytics",
+   "isco08": "2511",
+   "summary": "Collects, cleans and studies data to answer business questions, then shares the results in reports and dashboards.",
+   "tasks": [
+    "Write SQL queries to pull data from databases",
+    "Clean and check data for errors",
+    "Build dashboards and reports",
+    "Explain findings to managers"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 15,
+    "I": 85,
+    "A": 25,
+    "S": 30,
+    "E": 40,
+    "C": 80
+   },
+   "skills": [
+    {
+     "key": "sql",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "excel",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "data-analysis",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "data-cleaning",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "data-visualisation",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "statistics",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "power-bi",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "python",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "tableau",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "business-metrics",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "data-modelling",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "report-writing",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "presenting",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "attention-to-detail",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "data-scientist",
+   "title": "Data Scientist",
+   "field": "Data and analytics",
+   "isco08": "2511",
+   "summary": "Builds statistical and machine learning models that predict outcomes or find patterns in large data sets.",
+   "tasks": [
+    "Prepare data for modelling",
+    "Train and test machine learning models",
+    "Design experiments such as A/B tests",
+    "Present model results to decision makers"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "maths-stats",
+     "economics",
+     "physical-sciences",
+     "eng-electrical",
+     "eng-other"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 20,
+    "I": 95,
+    "A": 35,
+    "S": 20,
+    "E": 35,
+    "C": 65
+   },
+   "skills": [
+    {
+     "key": "python",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "machine-learning",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "statistics",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "sql",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "data-cleaning",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "data-analysis",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "experiment-design",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "deep-learning",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "data-visualisation",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "pandas",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "scikit-learn",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "big-data",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "gradient-boosting",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "r-programming",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "git",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "cloud",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "presenting",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "ict-business-analyst",
+   "title": "ICT Business Analyst",
+   "field": "Business and IT",
+   "isco08": "2511",
+   "summary": "Works between business teams and developers to turn business needs into clear requirements for software.",
+   "tasks": [
+    "Interview users about their needs",
+    "Write requirements and user stories",
+    "Map business processes",
+    "Check that delivered software meets the requirements"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "business",
+     "maths-stats",
+     "economics"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 10,
+    "I": 70,
+    "A": 25,
+    "S": 45,
+    "E": 70,
+    "C": 65
+   },
+   "skills": [
+    {
+     "key": "business-analysis",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "requirements-gathering",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "process-modelling",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "stakeholder-communication",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "report-writing",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "sql",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "agile",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "data-analysis",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "excel",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "presenting",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "project-management",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "ui-design",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "problem-solving",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "database-administrator",
+   "title": "Database Administrator",
+   "field": "Databases",
+   "isco08": "2521",
+   "summary": "Installs, secures, backs up and tunes the databases that an organisation's systems depend on.",
+   "tasks": [
+    "Set up and upgrade database servers",
+    "Plan backups and test recovery",
+    "Tune slow queries",
+    "Control who can read and change data"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 35,
+    "I": 65,
+    "A": 10,
+    "S": 15,
+    "E": 25,
+    "C": 85
+   },
+   "skills": [
+    {
+     "key": "sql",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "database-admin",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "database-design",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "performance-tuning",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "database-security",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "linux",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "cloud",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "etl",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "troubleshooting",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "python",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "attention-to-detail",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "statistical-assistant",
+   "title": "Statistical Assistant",
+   "field": "Statistics",
+   "isco08": "3314",
+   "summary": "Helps statisticians collect, enter and tabulate survey and census data, and prepares summary tables.",
+   "tasks": [
+    "Check and enter survey forms",
+    "Prepare frequency tables and charts",
+    "Run standard statistical procedures",
+    "Keep survey records in order"
+   ],
+   "education": {
+    "level": 3,
+    "fields": [
+     "maths-stats",
+     "economics",
+     "computing",
+     "general"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 20,
+    "I": 55,
+    "A": 10,
+    "S": 20,
+    "E": 20,
+    "C": 90
+   },
+   "skills": [
+    {
+     "key": "statistics",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "excel",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "survey-methods",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "stat-software",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "data-entry",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "data-cleaning",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "report-writing",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "r-programming",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "attention-to-detail",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "record-keeping",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "data-entry-supervisor",
+   "title": "Data Entry Supervisor",
+   "field": "Office operations",
+   "isco08": "3341",
+   "summary": "Leads a data entry team, checks the accuracy of its work and keeps records up to date.",
+   "tasks": [
+    "Assign and check data entry work",
+    "Train new operators",
+    "Fix errors in records",
+    "Report progress to managers"
+   ],
+   "education": {
+    "level": 3,
+    "fields": [],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 15,
+    "I": 25,
+    "A": 10,
+    "S": 40,
+    "E": 60,
+    "C": 90
+   },
+   "skills": [
+    {
+     "key": "data-entry",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "team-leadership",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "excel",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "record-keeping",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "attention-to-detail",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "ms-office",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "data-cleaning",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "time-management",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "communication",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "report-writing",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "software-developer",
+   "title": "Software Developer",
+   "field": "Software",
+   "isco08": "2512",
+   "summary": "Designs, writes, tests and maintains software applications and systems.",
+   "tasks": [
+    "Turn requirements into working code",
+    "Review code written by teammates",
+    "Write and run tests",
+    "Fix bugs reported by users"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "maths-stats",
+     "eng-electrical",
+     "eng-other",
+     "physical-sciences"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 45,
+    "I": 85,
+    "A": 40,
+    "S": 20,
+    "E": 30,
+    "C": 60
+   },
+   "skills": [
+    {
+     "key": "programming",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "oop",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "data-structures",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "git",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "sql",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "software-testing",
+     "weight": 0.5,
+     "essential": true
+    },
+    {
+     "key": "rest-api",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "java",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "python",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "csharp",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "agile",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "linux",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "docker",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "cloud",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "problem-solving",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "teamwork",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "web-developer",
+   "title": "Web Developer",
+   "field": "Software",
+   "isco08": "2513",
+   "summary": "Builds and maintains websites and web applications, from the page layout to the server code.",
+   "tasks": [
+    "Build responsive web pages",
+    "Connect pages to APIs and databases",
+    "Fix layout and browser issues",
+    "Deploy and update websites"
+   ],
+   "education": {
+    "level": 3,
+    "fields": [],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 30,
+    "I": 70,
+    "A": 65,
+    "S": 20,
+    "E": 30,
+    "C": 55
+   },
+   "skills": [
+    {
+     "key": "html-css",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "javascript",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "react",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "git",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "rest-api",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "nodejs",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "php",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "wordpress",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "sql",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "ui-design",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "seo",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "freelancing",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "problem-solving",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "mobile-app-developer",
+   "title": "Mobile App Developer",
+   "field": "Software",
+   "isco08": "2514",
+   "summary": "Builds apps for Android and iPhone, often with one shared code base.",
+   "tasks": [
+    "Build app screens from designs",
+    "Connect apps to web APIs",
+    "Test apps on different phones",
+    "Publish updates to app stores"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "eng-electrical",
+     "eng-other",
+     "maths-stats"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 35,
+    "I": 80,
+    "A": 50,
+    "S": 20,
+    "E": 30,
+    "C": 55
+   },
+   "skills": [
+    {
+     "key": "cross-platform-mobile",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "programming",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "rest-api",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "git",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "oop",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "android",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "ios",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "ui-design",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "firebase",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "sql",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "software-testing",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "problem-solving",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "software-qa-engineer",
+   "title": "Software QA Engineer",
+   "field": "Software",
+   "isco08": "2519",
+   "summary": "Tests software to find defects before release, by hand and with automated test scripts.",
+   "tasks": [
+    "Write test cases from requirements",
+    "Run manual and automated tests",
+    "Report and track bugs",
+    "Check fixes before release"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "maths-stats",
+     "eng-electrical",
+     "eng-other"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 40,
+    "I": 70,
+    "A": 15,
+    "S": 25,
+    "E": 25,
+    "C": 80
+   },
+   "skills": [
+    {
+     "key": "software-testing",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "test-automation",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "attention-to-detail",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "agile",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "sql",
+     "weight": 0.5,
+     "essential": true
+    },
+    {
+     "key": "programming",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "rest-api",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "git",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "report-writing",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "python",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "communication",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "cyber-security-analyst",
+   "title": "Cyber Security Analyst",
+   "field": "Security",
+   "isco08": "2529",
+   "summary": "Watches systems and networks for attacks, investigates alerts and helps fix weaknesses.",
+   "tasks": [
+    "Monitor security alerts",
+    "Investigate suspicious activity",
+    "Scan systems for weaknesses",
+    "Write incident reports"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "eng-electrical"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 50,
+    "I": 85,
+    "A": 10,
+    "S": 20,
+    "E": 30,
+    "C": 70
+   },
+   "skills": [
+    {
+     "key": "cybersecurity",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "networking",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "network-security",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "siem",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "linux",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "incident-response",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "ethical-hacking",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "python",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "cloud",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "windows-admin",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "report-writing",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "critical-thinking",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "network-administrator",
+   "title": "Network Administrator",
+   "field": "IT infrastructure",
+   "isco08": "2522",
+   "summary": "Keeps an organisation's networks, servers and user accounts running and secure.",
+   "tasks": [
+    "Set up routers, switches and firewalls",
+    "Manage user accounts and access",
+    "Fix network faults",
+    "Keep network records up to date"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "eng-electrical"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 70,
+    "I": 65,
+    "A": 5,
+    "S": 25,
+    "E": 20,
+    "C": 70
+   },
+   "skills": [
+    {
+     "key": "networking",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "troubleshooting",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "network-security",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "windows-admin",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "linux",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "cybersecurity",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "cloud",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "hardware",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "customer-support",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "record-keeping",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "it-support-technician",
+   "title": "IT Support Technician",
+   "field": "IT infrastructure",
+   "isco08": "3512",
+   "summary": "Helps staff with computer, printer, network and software problems and sets up new equipment.",
+   "tasks": [
+    "Answer help desk requests",
+    "Install and repair computers",
+    "Set up email and user accounts",
+    "Keep an inventory of equipment"
+   ],
+   "education": {
+    "level": 2,
+    "fields": [],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 70,
+    "I": 45,
+    "A": 10,
+    "S": 60,
+    "E": 25,
+    "C": 60
+   },
+   "skills": [
+    {
+     "key": "hardware",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "troubleshooting",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "customer-support",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "windows-admin",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "networking",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "ms-office",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "communication",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "linux",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "record-keeping",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "time-management",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "graphic-designer",
+   "title": "Graphic Designer",
+   "field": "Design and media",
+   "isco08": "2166",
+   "summary": "Creates logos, social media posts, packaging, print layouts and other visual material.",
+   "tasks": [
+    "Design logos and brand material",
+    "Prepare social media and print designs",
+    "Edit photos and images",
+    "Revise work from client feedback"
+   ],
+   "education": {
+    "level": 3,
+    "fields": [],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 35,
+    "I": 30,
+    "A": 95,
+    "S": 25,
+    "E": 40,
+    "C": 30
+   },
+   "skills": [
+    {
+     "key": "graphic-design",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "adobe-photoshop",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "adobe-illustrator",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "typography",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "branding",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "ui-design",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "creativity",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "video-editing",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "freelancing",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "social-media-marketing",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "communication",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "accountant",
+   "title": "Accountant",
+   "field": "Finance and accounting",
+   "isco08": "2411",
+   "summary": "Keeps financial records, prepares financial statements and tax returns and checks that money is recorded correctly.",
+   "tasks": [
+    "Record transactions and reconcile accounts",
+    "Prepare monthly and yearly statements",
+    "File tax returns",
+    "Support audits"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "business",
+     "economics"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 10,
+    "I": 45,
+    "A": 5,
+    "S": 20,
+    "E": 50,
+    "C": 95
+   },
+   "skills": [
+    {
+     "key": "accounting",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "financial-reporting",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "taxation",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "excel",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "accounting-software",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "auditing",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "budgeting",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "financial-analysis",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "attention-to-detail",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "ms-office",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "financial-analyst",
+   "title": "Financial Analyst",
+   "field": "Finance and accounting",
+   "isco08": "2413",
+   "summary": "Studies financial data to judge investments, company performance and budgets.",
+   "tasks": [
+    "Build financial models in spreadsheets",
+    "Analyse company accounts",
+    "Forecast revenue and costs",
+    "Present recommendations"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "business",
+     "economics",
+     "maths-stats"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 10,
+    "I": 75,
+    "A": 10,
+    "S": 20,
+    "E": 60,
+    "C": 80
+   },
+   "skills": [
+    {
+     "key": "financial-analysis",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "excel",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "financial-modelling",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "accounting",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "financial-reporting",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "budgeting",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "statistics",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "power-bi",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "presenting",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "sql",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "report-writing",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "digital-marketing-specialist",
+   "title": "Digital Marketing Specialist",
+   "field": "Marketing and sales",
+   "isco08": "2431",
+   "summary": "Plans and runs online campaigns on search engines and social media and measures what works.",
+   "tasks": [
+    "Plan social media and search campaigns",
+    "Improve website search rankings",
+    "Write and schedule content",
+    "Report campaign results"
+   ],
+   "education": {
+    "level": 3,
+    "fields": [],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 10,
+    "I": 45,
+    "A": 70,
+    "S": 40,
+    "E": 80,
+    "C": 50
+   },
+   "skills": [
+    {
+     "key": "digital-marketing",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "social-media-marketing",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "seo",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "content-writing",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "web-analytics",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "google-ads",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "email-marketing",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "market-research",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "creativity",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "graphic-design",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "wordpress",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "freelancing",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "hr-officer",
+   "title": "Human Resources Officer",
+   "field": "Human resources",
+   "isco08": "2423",
+   "summary": "Handles hiring, staff records, pay and workplace policies for an organisation.",
+   "tasks": [
+    "Advertise jobs and shortlist candidates",
+    "Arrange interviews and onboarding",
+    "Keep staff records",
+    "Apply labour law and company policy"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "business",
+     "psychology",
+     "social-sciences",
+     "law"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 5,
+    "I": 25,
+    "A": 20,
+    "S": 80,
+    "E": 70,
+    "C": 65
+   },
+   "skills": [
+    {
+     "key": "hr-management",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "recruitment",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "communication",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "labour-law",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "ms-office",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "payroll",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "training-delivery",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "record-keeping",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "negotiation",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "empathy",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "excel",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "sales-representative",
+   "title": "Sales Representative",
+   "field": "Marketing and sales",
+   "isco08": "3322",
+   "summary": "Finds customers, explains products and closes sales for a company.",
+   "tasks": [
+    "Contact and visit potential customers",
+    "Explain products and prices",
+    "Negotiate and close orders",
+    "Keep customer records"
+   ],
+   "education": {
+    "level": 2,
+    "fields": [],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 15,
+    "I": 20,
+    "A": 20,
+    "S": 60,
+    "E": 90,
+    "C": 40
+   },
+   "skills": [
+    {
+     "key": "sales",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "communication",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "negotiation",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "customer-service",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "crm",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "english-communication",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "market-research",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "ms-office",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "time-management",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "teamwork",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "contact-centre-agent",
+   "title": "Contact Centre Agent",
+   "field": "Customer service",
+   "isco08": "4222",
+   "summary": "Answers customer calls, chats and emails, solves problems and records each case.",
+   "tasks": [
+    "Answer calls, chats and emails",
+    "Solve or pass on customer problems",
+    "Record each case in the system",
+    "Follow scripts and quality standards"
+   ],
+   "education": {
+    "level": 2,
+    "fields": [],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 10,
+    "I": 15,
+    "A": 10,
+    "S": 75,
+    "E": 55,
+    "C": 70
+   },
+   "skills": [
+    {
+     "key": "customer-service",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "communication",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "english-communication",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "ms-office",
+     "weight": 0.5,
+     "essential": true
+    },
+    {
+     "key": "crm",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "data-entry",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "problem-solving",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "empathy",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "time-management",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "urdu-writing",
+     "weight": 0.2,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "business-analyst",
+   "title": "Business Analyst",
+   "field": "Business and management",
+   "isco08": "2421",
+   "summary": "Studies how an organisation works and recommends changes that save time or money.",
+   "tasks": [
+    "Map how work is done today",
+    "Analyse data on costs and delays",
+    "Recommend process changes",
+    "Present findings to management"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "business",
+     "economics",
+     "computing",
+     "maths-stats",
+     "eng-other"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 10,
+    "I": 75,
+    "A": 25,
+    "S": 40,
+    "E": 70,
+    "C": 65
+   },
+   "skills": [
+    {
+     "key": "business-analysis",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "process-modelling",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "data-analysis",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "excel",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "report-writing",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "presenting",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "project-management",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "stakeholder-communication",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "market-research",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "critical-thinking",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "power-bi",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "economist",
+   "title": "Economist",
+   "field": "Economics and policy",
+   "isco08": "2631",
+   "summary": "Researches economic data and trends and advises government, banks or businesses.",
+   "tasks": [
+    "Collect and analyse economic data",
+    "Build econometric models",
+    "Write research and policy reports",
+    "Brief decision makers"
+   ],
+   "education": {
+    "level": 5,
+    "fields": [
+     "economics",
+     "maths-stats"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 10,
+    "I": 90,
+    "A": 30,
+    "S": 25,
+    "E": 45,
+    "C": 60
+   },
+   "skills": [
+    {
+     "key": "economics",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "econometrics",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "statistics",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "research-methods",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "report-writing",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "stat-software",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "policy-analysis",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "excel",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "academic-writing",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "r-programming",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "python",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "civil-engineer",
+   "title": "Civil Engineer",
+   "field": "Engineering",
+   "isco08": "2142",
+   "summary": "Designs and supervises the building of roads, bridges, buildings, dams and water systems.",
+   "tasks": [
+    "Design structures to building codes",
+    "Prepare drawings and cost estimates",
+    "Supervise construction sites",
+    "Check work quality and safety"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "eng-civil"
+    ],
+    "regulated": true
+   },
+   "riasec": {
+    "R": 80,
+    "I": 75,
+    "A": 30,
+    "S": 25,
+    "E": 40,
+    "C": 60
+   },
+   "skills": [
+    {
+     "key": "structural-analysis",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "autocad",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "construction-management",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "quantity-surveying",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "technical-drawing",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "surveying",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "building-codes",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "project-management",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "health-and-safety",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "team-leadership",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "ms-office",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "concrete-design",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "geotechnical",
+     "weight": 0.4,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "electrical-engineer",
+   "title": "Electrical Engineer",
+   "field": "Engineering",
+   "isco08": "2151",
+   "summary": "Designs, installs and maintains electrical systems for power, buildings and industry.",
+   "tasks": [
+    "Design power and control circuits",
+    "Plan electrical installations",
+    "Test and commission equipment",
+    "Supervise maintenance work"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "eng-electrical"
+    ],
+    "regulated": true
+   },
+   "riasec": {
+    "R": 80,
+    "I": 80,
+    "A": 20,
+    "S": 15,
+    "E": 30,
+    "C": 55
+   },
+   "skills": [
+    {
+     "key": "circuit-analysis",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "power-systems",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "electrical-safety",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "plc",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "autocad",
+     "weight": 0.5,
+     "essential": true
+    },
+    {
+     "key": "matlab",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "solar-installation",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "maintenance",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "technical-drawing",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "troubleshooting",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "project-management",
+     "weight": 0.4,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "mechanical-engineer",
+   "title": "Mechanical Engineer",
+   "field": "Engineering",
+   "isco08": "2144",
+   "summary": "Designs and improves machines, engines, heating and cooling systems and production lines.",
+   "tasks": [
+    "Design machine parts and systems",
+    "Prepare engineering drawings",
+    "Plan production and maintenance",
+    "Test products for quality"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "eng-mechanical"
+    ],
+    "regulated": true
+   },
+   "riasec": {
+    "R": 85,
+    "I": 75,
+    "A": 30,
+    "S": 15,
+    "E": 30,
+    "C": 50
+   },
+   "skills": [
+    {
+     "key": "mechanical-design",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "thermodynamics",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "manufacturing-processes",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "technical-drawing",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "autocad",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "hvac",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "maintenance",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "quality-control",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "matlab",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "health-and-safety",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "project-management",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "civil-draughtsperson",
+   "title": "Civil Draughtsperson",
+   "field": "Engineering support",
+   "isco08": "3118",
+   "summary": "Prepares detailed construction drawings from engineers' designs, mostly in AutoCAD.",
+   "tasks": [
+    "Draw plans, sections and details",
+    "Update drawings after site changes",
+    "Mark up quantities from drawings",
+    "Keep drawing records in order"
+   ],
+   "education": {
+    "level": 2,
+    "fields": [
+     "eng-civil",
+     "eng-other",
+     "arts-design"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 70,
+    "I": 40,
+    "A": 55,
+    "S": 10,
+    "E": 15,
+    "C": 70
+   },
+   "skills": [
+    {
+     "key": "autocad",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "technical-drawing",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "attention-to-detail",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "surveying",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "quantity-surveying",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "building-codes",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "structural-analysis",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "ms-office",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "time-management",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "electrician",
+   "title": "Electrician",
+   "field": "Skilled trades",
+   "isco08": "7411",
+   "summary": "Installs, repairs and maintains wiring, fittings and electrical equipment in homes and buildings.",
+   "tasks": [
+    "Install wiring, switches and distribution boards",
+    "Find and repair electrical faults",
+    "Install solar and backup systems",
+    "Follow safety rules on site"
+   ],
+   "education": {
+    "level": 1,
+    "fields": [],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 95,
+    "I": 40,
+    "A": 10,
+    "S": 20,
+    "E": 20,
+    "C": 55
+   },
+   "skills": [
+    {
+     "key": "electrical-wiring",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "electrical-safety",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "troubleshooting",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "technical-drawing",
+     "weight": 0.4,
+     "essential": true
+    },
+    {
+     "key": "solar-installation",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "maintenance",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "hvac",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "customer-service",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "pharmacist",
+   "title": "Pharmacist",
+   "field": "Health",
+   "isco08": "2262",
+   "summary": "Dispenses medicines, advises patients on safe use and checks prescriptions for problems.",
+   "tasks": [
+    "Check and dispense prescriptions",
+    "Advise patients on how to take medicines",
+    "Spot harmful drug interactions",
+    "Manage medicine stock and records"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "pharmacy"
+    ],
+    "regulated": true
+   },
+   "riasec": {
+    "R": 25,
+    "I": 80,
+    "A": 10,
+    "S": 65,
+    "E": 35,
+    "C": 75
+   },
+   "skills": [
+    {
+     "key": "pharmacology",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "dispensing",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "patient-counselling",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "attention-to-detail",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "medical-records",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "communication",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "infection-control",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "ms-office",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "medical-lab-technologist",
+   "title": "Medical Laboratory Technologist",
+   "field": "Health",
+   "isco08": "3212",
+   "summary": "Runs laboratory tests on blood and other samples that doctors use to diagnose illness.",
+   "tasks": [
+    "Collect and label samples",
+    "Run and check laboratory tests",
+    "Operate and maintain lab equipment",
+    "Record and report results"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "allied-health",
+     "life-sciences"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 65,
+    "I": 80,
+    "A": 10,
+    "S": 30,
+    "E": 10,
+    "C": 70
+   },
+   "skills": [
+    {
+     "key": "lab-testing",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "sample-collection",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "microscopy",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "lab-safety",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "attention-to-detail",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "infection-control",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "medical-records",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "record-keeping",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "ms-office",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "registered-nurse",
+   "title": "Registered Nurse",
+   "field": "Health",
+   "isco08": "2221",
+   "summary": "Cares for patients in hospitals and clinics, gives medicines and monitors their condition.",
+   "tasks": [
+    "Check and record vital signs",
+    "Give medicines and injections",
+    "Care for patients before and after treatment",
+    "Keep patient records up to date"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "nursing"
+    ],
+    "regulated": true
+   },
+   "riasec": {
+    "R": 55,
+    "I": 65,
+    "A": 20,
+    "S": 95,
+    "E": 30,
+    "C": 45
+   },
+   "skills": [
+    {
+     "key": "patient-care",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "vital-signs",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "medication-administration",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "infection-control",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "first-aid",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "medical-records",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "communication",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "empathy",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "teamwork",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "time-management",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "medical-officer",
+   "title": "Medical Officer",
+   "field": "Health",
+   "isco08": "2211",
+   "summary": "A general doctor who examines, diagnoses and treats patients in hospitals and clinics.",
+   "tasks": [
+    "Take patient histories and examine patients",
+    "Diagnose and treat common illnesses",
+    "Order and read tests",
+    "Refer patients to specialists"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "medicine"
+    ],
+    "regulated": true
+   },
+   "riasec": {
+    "R": 60,
+    "I": 90,
+    "A": 25,
+    "S": 85,
+    "E": 35,
+    "C": 40
+   },
+   "skills": [
+    {
+     "key": "clinical-diagnosis",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "medical-knowledge",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "patient-care",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "first-aid",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "communication",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "medical-records",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "empathy",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "research-methods",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "team-leadership",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "school-teacher",
+   "title": "Secondary School Teacher",
+   "field": "Education",
+   "isco08": "2330",
+   "summary": "Teaches a subject to secondary students (classes 9 and 10, and classes 11 and 12 in higher secondary schools), plans lessons and assesses progress.",
+   "tasks": [
+    "Plan and deliver lessons",
+    "Set and mark tests and assignments",
+    "Manage classroom behaviour",
+    "Meet parents about progress"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 15,
+    "I": 40,
+    "A": 55,
+    "S": 95,
+    "E": 50,
+    "C": 40
+   },
+   "skills": [
+    {
+     "key": "teaching",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "lesson-planning",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "classroom-management",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "communication",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "assessment",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "english-communication",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "ms-office",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "empathy",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "creativity",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "time-management",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "university-lecturer",
+   "title": "University Lecturer",
+   "field": "Education",
+   "isco08": "2310",
+   "summary": "Teaches undergraduate courses, supervises student projects and carries out research.",
+   "tasks": [
+    "Prepare and deliver lectures",
+    "Supervise student projects",
+    "Carry out and publish research",
+    "Set and mark examinations"
+   ],
+   "education": {
+    "level": 5,
+    "fields": [],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 15,
+    "I": 80,
+    "A": 55,
+    "S": 80,
+    "E": 40,
+    "C": 35
+   },
+   "skills": [
+    {
+     "key": "teaching",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "research-methods",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "academic-writing",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "presenting",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "assessment",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "lesson-planning",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "english-communication",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "critical-thinking",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "statistics",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "psychologist",
+   "title": "Psychologist",
+   "field": "Health and social care",
+   "isco08": "2634",
+   "summary": "Assesses people's mental health and behaviour and helps them through counselling and therapy.",
+   "tasks": [
+    "Interview and assess clients",
+    "Give and score psychological tests",
+    "Provide counselling sessions",
+    "Write assessment reports"
+   ],
+   "education": {
+    "level": 5,
+    "fields": [
+     "psychology"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 10,
+    "I": 85,
+    "A": 50,
+    "S": 90,
+    "E": 30,
+    "C": 30
+   },
+   "skills": [
+    {
+     "key": "counselling",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "psychological-assessment",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "empathy",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "communication",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "research-methods",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "report-writing",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "stat-software",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "academic-writing",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "record-keeping",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "critical-thinking",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "advocate",
+   "title": "Advocate (Lawyer)",
+   "field": "Law",
+   "isco08": "2611",
+   "summary": "Advises clients on the law, drafts legal documents and represents clients in court.",
+   "tasks": [
+    "Advise clients on their legal position",
+    "Research case law and statutes",
+    "Draft petitions, contracts and deeds",
+    "Argue cases in court"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "law"
+    ],
+    "regulated": true
+   },
+   "riasec": {
+    "R": 5,
+    "I": 70,
+    "A": 40,
+    "S": 55,
+    "E": 90,
+    "C": 55
+   },
+   "skills": [
+    {
+     "key": "legal-research",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "legal-drafting",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "advocacy",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "communication",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "contract-law",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "negotiation",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "english-communication",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "urdu-writing",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "critical-thinking",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "time-management",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "content-writer",
+   "title": "Content Writer",
+   "field": "Design and media",
+   "isco08": "2641",
+   "summary": "Writes articles, web pages, product descriptions and social media posts for businesses.",
+   "tasks": [
+    "Research topics and keywords",
+    "Write and edit articles and web copy",
+    "Adapt writing for search engines",
+    "Work with designers and marketers"
+   ],
+   "education": {
+    "level": 3,
+    "fields": [],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 5,
+    "I": 55,
+    "A": 95,
+    "S": 40,
+    "E": 45,
+    "C": 35
+   },
+   "skills": [
+    {
+     "key": "content-writing",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "english-communication",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "editing",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "seo",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "storytelling",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "wordpress",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "social-media-marketing",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "urdu-writing",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "freelancing",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "creativity",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "research-methods",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "journalist",
+   "title": "Journalist",
+   "field": "Design and media",
+   "isco08": "2642",
+   "summary": "Finds, checks and reports news for newspapers, television, radio or online media.",
+   "tasks": [
+    "Find and follow news stories",
+    "Interview sources",
+    "Check facts before publishing",
+    "Write, record or edit reports"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "languages-media",
+     "social-sciences"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 15,
+    "I": 65,
+    "A": 80,
+    "S": 55,
+    "E": 70,
+    "C": 30
+   },
+   "skills": [
+    {
+     "key": "news-writing",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "interviewing",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "fact-checking",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "editing",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "communication",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "urdu-writing",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "english-communication",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "video-editing",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "storytelling",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "photography",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "social-media-marketing",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "agriculture-officer",
+   "title": "Agriculture Officer",
+   "field": "Agriculture",
+   "isco08": "2132",
+   "summary": "Advises farmers on crops, soil, water and pests to improve yields, often for government extension services.",
+   "tasks": [
+    "Visit farms and diagnose crop problems",
+    "Advise on seed, fertiliser and water use",
+    "Run farmer training sessions",
+    "Report on crop conditions"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "agriculture"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 85,
+    "I": 75,
+    "A": 15,
+    "S": 45,
+    "E": 35,
+    "C": 45
+   },
+   "skills": [
+    {
+     "key": "crop-management",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "soil-science",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "pest-management",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "farmer-advisory",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "irrigation",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "report-writing",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "research-methods",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "communication",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "excel",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "urdu-writing",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "ai-engineer",
+   "title": "AI Engineer",
+   "field": "Artificial intelligence",
+   "isco08": "2512",
+   "summary": "Builds products and features on top of AI models, from the data pipeline and model APIs to the parts people use.",
+   "tasks": [
+    "Build features that use language and vision models",
+    "Connect models to company data with retrieval",
+    "Deploy AI services and watch their quality and cost",
+    "Work with product teams to turn ideas into working tools"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "maths-stats",
+     "eng-electrical",
+     "eng-other",
+     "physical-sciences"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 30,
+    "I": 90,
+    "A": 40,
+    "S": 20,
+    "E": 35,
+    "C": 55
+   },
+   "skills": [
+    {
+     "key": "python",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "machine-learning",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "llm",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "rest-api",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "rag",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "mlops",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "docker",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "git",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "deep-learning",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "pytorch",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "cloud",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "ai-agents",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "vector-databases",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "sql",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "prompt-engineering",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "llm-evaluation",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "tool-calling",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "system-design",
+     "weight": 0.3,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "machine-learning-engineer",
+   "title": "Machine Learning Engineer",
+   "field": "Artificial intelligence",
+   "isco08": "2512",
+   "summary": "Trains, tunes and ships machine learning models that run reliably inside real products.",
+   "tasks": [
+    "Prepare features and training data",
+    "Train, tune and compare models",
+    "Package models for production and monitor them",
+    "Work with data engineers and developers on model pipelines"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "maths-stats",
+     "eng-electrical",
+     "eng-other",
+     "physical-sciences"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 30,
+    "I": 95,
+    "A": 30,
+    "S": 15,
+    "E": 25,
+    "C": 60
+   },
+   "skills": [
+    {
+     "key": "python",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "machine-learning",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "deep-learning",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "math-for-ml",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "statistics",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "pytorch",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "data-cleaning",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "mlops",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "sql",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "tensorflow",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "git",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "scikit-learn",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "docker",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "cloud",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "model-serving",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "big-data",
+     "weight": 0.3,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "mlops-engineer",
+   "title": "MLOps Engineer",
+   "field": "Artificial intelligence",
+   "isco08": "2512",
+   "summary": "Keeps machine learning models healthy after launch: deployment pipelines, monitoring, versions and cost.",
+   "tasks": [
+    "Automate training and deployment pipelines",
+    "Serve models behind reliable APIs",
+    "Monitor models for drift and errors",
+    "Manage model versions, data versions and cloud cost"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "maths-stats",
+     "eng-electrical",
+     "eng-other",
+     "physical-sciences"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 45,
+    "I": 80,
+    "A": 15,
+    "S": 15,
+    "E": 25,
+    "C": 70
+   },
+   "skills": [
+    {
+     "key": "mlops",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "docker",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "kubernetes",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "ci-cd",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "python",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "cloud",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "monitoring",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "model-serving",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "linux",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "machine-learning",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "infrastructure-as-code",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "git",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "experiment-tracking",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "ml-pipelines",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "sql",
+     "weight": 0.3,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "forward-deployed-engineer",
+   "title": "Forward Deployed Engineer",
+   "field": "Artificial intelligence",
+   "isco08": "2512",
+   "summary": "Works inside a client company to build and launch its AI systems from start to finish, and explains the results to its teams.",
+   "tasks": [
+    "Meet client teams to understand the problem and the data",
+    "Build retrieval, agent and data pipelines for the client",
+    "Test answers for errors and fix them before launch",
+    "Train client staff and report results"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "maths-stats",
+     "eng-electrical",
+     "eng-other",
+     "physical-sciences"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 30,
+    "I": 80,
+    "A": 35,
+    "S": 55,
+    "E": 60,
+    "C": 45
+   },
+   "skills": [
+    {
+     "key": "python",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "llm",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "rag",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "rest-api",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "stakeholder-communication",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "problem-solving",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "sql",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "cloud",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "docker",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "llm-evaluation",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "ai-agents",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "consulting",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "presenting",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "tool-calling",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "cloud-ai-services",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "javascript",
+     "weight": 0.3,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "ai-agent-engineer",
+   "title": "AI Agent Engineer",
+   "field": "Artificial intelligence",
+   "isco08": "2512",
+   "summary": "Builds AI agents that plan their own steps and use tools, data and APIs to finish a task.",
+   "tasks": [
+    "Design agent workflows and the tools they can call",
+    "Connect agents to company data and services",
+    "Test agents for wrong or unsafe actions",
+    "Measure task success, speed and cost"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "maths-stats",
+     "eng-electrical",
+     "eng-other",
+     "physical-sciences"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 30,
+    "I": 90,
+    "A": 40,
+    "S": 20,
+    "E": 40,
+    "C": 50
+   },
+   "skills": [
+    {
+     "key": "python",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "llm",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "ai-agents",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "tool-calling",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "rag",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "rest-api",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "prompt-engineering",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "llm-evaluation",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "vector-databases",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "git",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "docker",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "system-design",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "langchain",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "guardrails",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "javascript",
+     "weight": 0.3,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "llm-engineer",
+   "title": "LLM Engineer",
+   "field": "Artificial intelligence",
+   "isco08": "2512",
+   "summary": "Works with large language models: retrieval (RAG), fine-tuning, evaluation and serving.",
+   "tasks": [
+    "Build retrieval and question answering systems",
+    "Fine-tune and evaluate language models",
+    "Reduce wrong answers, delay and cost",
+    "Keep model outputs safe and on topic"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "maths-stats",
+     "eng-electrical",
+     "eng-other",
+     "physical-sciences"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 25,
+    "I": 95,
+    "A": 35,
+    "S": 15,
+    "E": 30,
+    "C": 55
+   },
+   "skills": [
+    {
+     "key": "python",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "llm",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "nlp",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "rag",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "pytorch",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "deep-learning",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "fine-tuning",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "llm-evaluation",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "transformers",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "prompt-engineering",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "vector-databases",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "hugging-face",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "mlops",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "cloud",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "git",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "math-for-ml",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "llm-serving",
+     "weight": 0.4,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "ai-product-manager",
+   "title": "AI Product Manager",
+   "field": "Artificial intelligence",
+   "isco08": "1330",
+   "summary": "Decides what an AI product should do, for whom, and how success is measured, and leads the team that builds it.",
+   "tasks": [
+    "Talk to users and turn their problems into product plans",
+    "Write requirements and success measures for AI features",
+    "Work with engineers on what models can and cannot do",
+    "Track adoption, quality and risks after launch"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "business",
+     "eng-electrical",
+     "eng-other",
+     "maths-stats"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 10,
+    "I": 60,
+    "A": 45,
+    "S": 50,
+    "E": 85,
+    "C": 50
+   },
+   "skills": [
+    {
+     "key": "product-management",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "stakeholder-communication",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "requirements-gathering",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "llm",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "data-analysis",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "ux-research",
+     "weight": 0.5,
+     "essential": true
+    },
+    {
+     "key": "agile",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "business-metrics",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "presenting",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "llm-evaluation",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "responsible-ai",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "prompt-engineering",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "ai-governance",
+     "weight": 0.3,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "ai-consultant",
+   "title": "AI Consultant",
+   "field": "Artificial intelligence",
+   "isco08": "2511",
+   "summary": "Helps businesses find where AI can help, plans how they adopt it, and checks that it pays off.",
+   "tasks": [
+    "Review business processes for AI opportunities",
+    "Estimate costs, benefits and risks",
+    "Plan pilots and guide the teams that run them",
+    "Present findings to managers"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "business",
+     "economics",
+     "maths-stats"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 10,
+    "I": 70,
+    "A": 35,
+    "S": 55,
+    "E": 85,
+    "C": 50
+   },
+   "skills": [
+    {
+     "key": "consulting",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "stakeholder-communication",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "business-analysis",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "llm",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "presenting",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "machine-learning",
+     "weight": 0.5,
+     "essential": true
+    },
+    {
+     "key": "data-analysis",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "project-management",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "responsible-ai",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "prompt-engineering",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "report-writing",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "cloud-ai-services",
+     "weight": 0.3,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "ai-safety-evaluation-specialist",
+   "title": "AI Safety and Evaluation Specialist",
+   "field": "Artificial intelligence",
+   "isco08": "2519",
+   "summary": "Tests AI systems for wrong answers, bias and misuse before they reach users, and tracks quality over time.",
+   "tasks": [
+    "Design test sets and evaluation checks for AI models",
+    "Try to make models fail on purpose (red teaming)",
+    "Measure accuracy, bias and safety",
+    "Write clear reports for engineers and managers"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "maths-stats",
+     "social-sciences",
+     "psychology",
+     "eng-other"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 20,
+    "I": 85,
+    "A": 30,
+    "S": 35,
+    "E": 30,
+    "C": 75
+   },
+   "skills": [
+    {
+     "key": "llm-evaluation",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "llm",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "responsible-ai",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "python",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "critical-thinking",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "software-testing",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "prompt-engineering",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "statistics",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "report-writing",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "attention-to-detail",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "guardrails",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "data-analysis",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "ai-security",
+     "weight": 0.4,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "data-annotator-ai-trainer",
+   "title": "Data Annotator or AI Trainer",
+   "field": "Artificial intelligence",
+   "isco08": "4132",
+   "summary": "Labels text, images and audio and reviews AI answers so that models learn. An entry point to AI work open to many fields.",
+   "tasks": [
+    "Label data by following clear guidelines",
+    "Rate and correct AI answers",
+    "Flag unclear or harmful examples",
+    "Keep quality and speed targets"
+   ],
+   "education": {
+    "level": 2,
+    "fields": [],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 20,
+    "I": 50,
+    "A": 25,
+    "S": 20,
+    "E": 15,
+    "C": 85
+   },
+   "skills": [
+    {
+     "key": "data-annotation",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "attention-to-detail",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "english-communication",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "critical-thinking",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "data-entry",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "ms-office",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "time-management",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "rlhf",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "prompt-engineering",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "research-methods",
+     "weight": 0.3,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "prompt-engineer",
+   "title": "Prompt Engineer",
+   "field": "Artificial intelligence",
+   "isco08": "2519",
+   "summary": "Writes and tests the instructions and examples that get reliable, safe results from AI models.",
+   "tasks": [
+    "Write and improve prompts for AI features",
+    "Build test sets to compare prompt versions",
+    "Document prompt patterns for the team",
+    "Work with engineers to connect prompts to tools and data"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 15,
+    "I": 75,
+    "A": 60,
+    "S": 30,
+    "E": 40,
+    "C": 55
+   },
+   "skills": [
+    {
+     "key": "prompt-engineering",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "llm",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "llm-evaluation",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "english-communication",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "python",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "critical-thinking",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "content-writing",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "rag",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "attention-to-detail",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "ai-agents",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "guardrails",
+     "weight": 0.3,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "computer-vision-engineer",
+   "title": "Computer Vision Engineer",
+   "field": "Artificial intelligence",
+   "isco08": "2512",
+   "summary": "Builds systems that understand images and video, such as inspection, detection and document reading.",
+   "tasks": [
+    "Collect and label image data",
+    "Train detection and classification models",
+    "Optimise models to run on servers or devices",
+    "Measure accuracy in real conditions"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "maths-stats",
+     "eng-electrical",
+     "eng-other",
+     "physical-sciences"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 40,
+    "I": 90,
+    "A": 35,
+    "S": 15,
+    "E": 25,
+    "C": 55
+   },
+   "skills": [
+    {
+     "key": "computer-vision",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "python",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "deep-learning",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "pytorch",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "math-for-ml",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "machine-learning",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "tensorflow",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "mlops",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "git",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "ocr",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "model-optimisation",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "data-annotation",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "cpp",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "docker",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "edge-ai",
+     "weight": 0.3,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "nlp-engineer",
+   "title": "NLP Engineer",
+   "field": "Artificial intelligence",
+   "isco08": "2512",
+   "summary": "Builds systems that read and write human language, such as search, chat, classification and translation, including Urdu text.",
+   "tasks": [
+    "Prepare and clean text data",
+    "Train and fine-tune language models",
+    "Build search, classification and extraction features",
+    "Evaluate quality across languages"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "maths-stats",
+     "eng-electrical",
+     "eng-other",
+     "physical-sciences"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 25,
+    "I": 90,
+    "A": 45,
+    "S": 20,
+    "E": 25,
+    "C": 55
+   },
+   "skills": [
+    {
+     "key": "nlp",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "python",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "machine-learning",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "deep-learning",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "llm",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "pytorch",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "transformers",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "rag",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "llm-evaluation",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "hugging-face",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "statistics",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "git",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "data-annotation",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "mlops",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "math-for-ml",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "sql",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "docker",
+     "weight": 0.3,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "ai-research-scientist",
+   "title": "AI Research Scientist",
+   "field": "Artificial intelligence",
+   "isco08": "2511",
+   "summary": "Invents and tests new AI methods, publishes results and turns the best ideas into working prototypes.",
+   "tasks": [
+    "Read research papers and design experiments",
+    "Build and train new model types",
+    "Analyse results with sound statistics",
+    "Write papers and present findings"
+   ],
+   "education": {
+    "level": 5,
+    "fields": [
+     "computing",
+     "maths-stats",
+     "physical-sciences",
+     "eng-electrical"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 25,
+    "I": 100,
+    "A": 45,
+    "S": 15,
+    "E": 20,
+    "C": 50
+   },
+   "skills": [
+    {
+     "key": "deep-learning",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "machine-learning",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "math-for-ml",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "research-methods",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "python",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "pytorch",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "academic-writing",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "statistics",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "llm",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "transformers",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "nlp",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "computer-vision",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "gpu-cuda",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "distributed-training",
+     "weight": 0.3,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "data-engineer",
+   "title": "Data Engineer",
+   "field": "Data and analytics",
+   "isco08": "2521",
+   "summary": "Builds the pipelines and warehouses that move, clean and store data so analysts and AI teams can use it.",
+   "tasks": [
+    "Build and schedule data pipelines",
+    "Design warehouse tables and models",
+    "Check data quality and fix broken loads",
+    "Tune queries and storage cost"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "maths-stats",
+     "eng-electrical",
+     "eng-other",
+     "physical-sciences"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 40,
+    "I": 80,
+    "A": 15,
+    "S": 15,
+    "E": 25,
+    "C": 80
+   },
+   "skills": [
+    {
+     "key": "sql",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "etl",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "python",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "data-warehousing",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "cloud",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "spark",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "database-design",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "data-modelling",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "git",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "workflow-orchestration",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "docker",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "linux",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "data-streaming",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "big-data",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "ci-cd",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "dbt",
+     "weight": 0.3,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "bi-developer",
+   "title": "Business Intelligence Developer",
+   "field": "Data and analytics",
+   "isco08": "2511",
+   "summary": "Turns company data into dashboards and reports that managers use every day.",
+   "tasks": [
+    "Gather reporting needs from teams",
+    "Model data for reporting",
+    "Build and maintain dashboards",
+    "Check that numbers match the source"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "maths-stats",
+     "business",
+     "economics"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 15,
+    "I": 75,
+    "A": 30,
+    "S": 25,
+    "E": 40,
+    "C": 85
+   },
+   "skills": [
+    {
+     "key": "sql",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "power-bi",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "data-visualisation",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "data-modelling",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "data-warehousing",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "etl",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "excel",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "business-metrics",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "tableau",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "stakeholder-communication",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "python",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "dbt",
+     "weight": 0.3,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "frontend-developer",
+   "title": "Frontend Developer",
+   "field": "Software",
+   "isco08": "2513",
+   "summary": "Builds the parts of websites and web apps that people see and click, so they are fast, clear and accessible.",
+   "tasks": [
+    "Turn designs into working pages",
+    "Connect pages to APIs",
+    "Make pages fast, accessible and work on phones",
+    "Test and fix interface bugs"
+   ],
+   "education": {
+    "level": 3,
+    "fields": [],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 30,
+    "I": 70,
+    "A": 70,
+    "S": 20,
+    "E": 30,
+    "C": 50
+   },
+   "skills": [
+    {
+     "key": "html-css",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "javascript",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "react",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "typescript",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "git",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "ui-design",
+     "weight": 0.5,
+     "essential": true
+    },
+    {
+     "key": "rest-api",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "problem-solving",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "angular-vue",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "software-testing",
+     "weight": 0.3,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "backend-developer",
+   "title": "Backend Developer",
+   "field": "Software",
+   "isco08": "2512",
+   "summary": "Builds the server side of apps: APIs, business logic and databases that keep data safe and fast.",
+   "tasks": [
+    "Design and build APIs",
+    "Model and query databases",
+    "Write tests and fix production issues",
+    "Keep services secure and fast"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "maths-stats",
+     "eng-electrical",
+     "eng-other",
+     "physical-sciences"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 40,
+    "I": 85,
+    "A": 25,
+    "S": 15,
+    "E": 30,
+    "C": 65
+   },
+   "skills": [
+    {
+     "key": "programming",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "rest-api",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "sql",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "database-design",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "git",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "python-web",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "docker",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "system-design",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "nodejs",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "java",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "linux",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "cloud",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "software-testing",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "nosql",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "golang",
+     "weight": 0.3,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "full-stack-developer",
+   "title": "Full Stack Developer",
+   "field": "Software",
+   "isco08": "2512",
+   "summary": "Builds complete web apps, from the pages people use to the APIs and databases behind them.",
+   "tasks": [
+    "Build pages and the APIs behind them",
+    "Design database tables",
+    "Deploy and maintain the app",
+    "Work with designers and clients"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "maths-stats",
+     "eng-electrical",
+     "eng-other",
+     "physical-sciences"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 35,
+    "I": 80,
+    "A": 50,
+    "S": 20,
+    "E": 35,
+    "C": 55
+   },
+   "skills": [
+    {
+     "key": "javascript",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "rest-api",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "react",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "nodejs",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "html-css",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "sql",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "git",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "typescript",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "docker",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "database-design",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "cloud",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "python-web",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "nosql",
+     "weight": 0.3,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "game-developer",
+   "title": "Game Developer",
+   "field": "Software",
+   "isco08": "2512",
+   "summary": "Builds games for phones, computers and consoles, from game rules and controls to graphics and testing.",
+   "tasks": [
+    "Program game mechanics and controls",
+    "Work with artists to bring assets into the game",
+    "Fix bugs and improve performance",
+    "Test games with players"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "arts-design",
+     "maths-stats",
+     "eng-other"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 40,
+    "I": 70,
+    "A": 75,
+    "S": 20,
+    "E": 30,
+    "C": 45
+   },
+   "skills": [
+    {
+     "key": "game-engines",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "programming",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "csharp",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "oop",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "cpp",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "data-structures",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "git",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "creativity",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "computer-graphics",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "graphic-design",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "ar-vr",
+     "weight": 0.3,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "ar-vr-developer",
+   "title": "AR and VR Developer",
+   "field": "Software",
+   "isco08": "2513",
+   "summary": "Builds augmented and virtual reality apps for training, education, retail and games.",
+   "tasks": [
+    "Build 3D scenes and interactions",
+    "Optimise apps for headsets and phones",
+    "Test comfort and usability with users",
+    "Work with designers on 3D content"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "arts-design",
+     "eng-other"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 40,
+    "I": 75,
+    "A": 70,
+    "S": 20,
+    "E": 30,
+    "C": 45
+   },
+   "skills": [
+    {
+     "key": "ar-vr",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "game-engines",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "csharp",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "programming",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "ui-design",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "git",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "creativity",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "computer-vision",
+     "weight": 0.3,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "blockchain-developer",
+   "title": "Blockchain Developer",
+   "field": "Software",
+   "isco08": "2512",
+   "summary": "Builds smart contracts and the apps that use them, with a strong focus on security and testing.",
+   "tasks": [
+    "Write and test smart contracts",
+    "Build web apps that connect to blockchains",
+    "Review code for security risks",
+    "Keep up with standards and tools"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "maths-stats",
+     "eng-electrical",
+     "eng-other",
+     "physical-sciences"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 30,
+    "I": 85,
+    "A": 30,
+    "S": 15,
+    "E": 40,
+    "C": 60
+   },
+   "skills": [
+    {
+     "key": "blockchain",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "programming",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "javascript",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "cybersecurity",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "rest-api",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "git",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "typescript",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "nodejs",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "data-structures",
+     "weight": 0.4,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "embedded-systems-engineer",
+   "title": "Embedded Systems Engineer",
+   "field": "Engineering",
+   "isco08": "2152",
+   "summary": "Programs the small computers inside devices, from home appliances and meters to cars and medical equipment.",
+   "tasks": [
+    "Write firmware for microcontrollers",
+    "Read circuit diagrams and test boards",
+    "Debug hardware and software together",
+    "Document designs and test results"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "eng-electrical",
+     "computing",
+     "eng-other"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 70,
+    "I": 80,
+    "A": 20,
+    "S": 15,
+    "E": 25,
+    "C": 55
+   },
+   "skills": [
+    {
+     "key": "embedded-systems",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "cpp",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "circuit-analysis",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "programming",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "troubleshooting",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "iot",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "linux",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "matlab",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "git",
+     "weight": 0.3,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "iot-engineer",
+   "title": "IoT Engineer",
+   "field": "Engineering",
+   "isco08": "2152",
+   "summary": "Connects sensors and devices to the internet and builds the systems that collect and act on their data.",
+   "tasks": [
+    "Choose sensors and boards for a project",
+    "Program devices and connect them to the cloud",
+    "Secure devices and data",
+    "Build dashboards for device data"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "eng-electrical",
+     "computing",
+     "eng-other"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 65,
+    "I": 80,
+    "A": 25,
+    "S": 15,
+    "E": 30,
+    "C": 55
+   },
+   "skills": [
+    {
+     "key": "iot",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "embedded-systems",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "networking",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "python",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "cloud",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "cpp",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "network-security",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "linux",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "troubleshooting",
+     "weight": 0.4,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "ui-ux-designer",
+   "title": "UI and UX Designer",
+   "field": "Design and media",
+   "isco08": "2166",
+   "summary": "Designs how apps and websites look and work, based on research with real users.",
+   "tasks": [
+    "Interview and observe users",
+    "Sketch, wireframe and prototype screens",
+    "Test designs with users and improve them",
+    "Hand designs to developers with clear specs"
+   ],
+   "education": {
+    "level": 3,
+    "fields": [],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 25,
+    "I": 55,
+    "A": 90,
+    "S": 50,
+    "E": 35,
+    "C": 40
+   },
+   "skills": [
+    {
+     "key": "ui-design",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "ux-research",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "creativity",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "empathy",
+     "weight": 0.5,
+     "essential": true
+    },
+    {
+     "key": "graphic-design",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "typography",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "communication",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "html-css",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "presenting",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "hci",
+     "weight": 0.3,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "product-manager",
+   "title": "Product Manager",
+   "field": "Business and IT",
+   "isco08": "1330",
+   "summary": "Decides what a software product should do next and keeps engineering, design and business working towards it.",
+   "tasks": [
+    "Research user needs and market gaps",
+    "Write product requirements and plan releases",
+    "Prioritise work with engineering and design",
+    "Measure results after launch"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "business",
+     "eng-electrical",
+     "eng-other",
+     "economics"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 15,
+    "I": 65,
+    "A": 45,
+    "S": 50,
+    "E": 85,
+    "C": 55
+   },
+   "skills": [
+    {
+     "key": "product-management",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "stakeholder-communication",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "requirements-gathering",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "agile",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "ux-research",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "data-analysis",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "business-metrics",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "presenting",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "project-management",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "sql",
+     "weight": 0.3,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "it-project-manager",
+   "title": "IT Project Manager and Scrum Master",
+   "field": "Business and IT",
+   "isco08": "1330",
+   "summary": "Plans and runs software projects so that teams deliver the right work on time and within budget.",
+   "tasks": [
+    "Plan sprints, timelines and budgets",
+    "Run stand-ups, reviews and retrospectives",
+    "Track risks and remove blockers",
+    "Report progress to clients and managers"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "business",
+     "eng-other"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 15,
+    "I": 50,
+    "A": 25,
+    "S": 55,
+    "E": 85,
+    "C": 75
+   },
+   "skills": [
+    {
+     "key": "project-management",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "agile",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "stakeholder-communication",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "team-leadership",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "time-management",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "requirements-gathering",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "report-writing",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "presenting",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "budgeting",
+     "weight": 0.4,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "devops-engineer",
+   "title": "DevOps Engineer",
+   "field": "IT infrastructure",
+   "isco08": "2512",
+   "summary": "Automates how software is built, tested and released, and keeps the servers it runs on healthy.",
+   "tasks": [
+    "Build CI/CD pipelines",
+    "Package apps in containers and run them on clusters",
+    "Manage cloud resources with code",
+    "Monitor systems and respond to incidents"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "maths-stats",
+     "eng-electrical",
+     "eng-other",
+     "physical-sciences"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 55,
+    "I": 80,
+    "A": 15,
+    "S": 20,
+    "E": 30,
+    "C": 65
+   },
+   "skills": [
+    {
+     "key": "ci-cd",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "docker",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "linux",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "cloud",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "kubernetes",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "git",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "infrastructure-as-code",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "shell-scripting",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "monitoring",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "python",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "networking",
+     "weight": 0.4,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "site-reliability-engineer",
+   "title": "Site Reliability Engineer",
+   "field": "IT infrastructure",
+   "isco08": "2522",
+   "summary": "Keeps large online services fast and available, using code to automate operations and learning from every incident.",
+   "tasks": [
+    "Set reliability targets and track them",
+    "Automate operations work",
+    "Lead incident response and write post-incident reviews",
+    "Plan capacity and performance"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "maths-stats",
+     "eng-electrical",
+     "eng-other",
+     "physical-sciences"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 55,
+    "I": 85,
+    "A": 15,
+    "S": 20,
+    "E": 25,
+    "C": 70
+   },
+   "skills": [
+    {
+     "key": "linux",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "monitoring",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "cloud",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "kubernetes",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "incident-response",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "shell-scripting",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "programming",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "docker",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "networking",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "system-design",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "ci-cd",
+     "weight": 0.5,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "cloud-engineer",
+   "title": "Cloud Engineer",
+   "field": "IT infrastructure",
+   "isco08": "2522",
+   "summary": "Builds and runs company systems on cloud platforms such as AWS, Azure and Google Cloud.",
+   "tasks": [
+    "Set up networks, servers and storage in the cloud",
+    "Move systems from office servers to the cloud",
+    "Automate setup with code",
+    "Control cost and security"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "maths-stats",
+     "eng-electrical",
+     "eng-other",
+     "physical-sciences"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 55,
+    "I": 75,
+    "A": 15,
+    "S": 20,
+    "E": 30,
+    "C": 70
+   },
+   "skills": [
+    {
+     "key": "cloud",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "linux",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "networking",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "infrastructure-as-code",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "docker",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "cloud-security",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "shell-scripting",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "kubernetes",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "ci-cd",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "monitoring",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "python",
+     "weight": 0.4,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "cloud-solutions-architect",
+   "title": "Cloud Solutions Architect",
+   "field": "IT infrastructure",
+   "isco08": "2511",
+   "summary": "Designs how a company's systems should run in the cloud, balancing cost, security, speed and reliability.",
+   "tasks": [
+    "Understand business and technical needs",
+    "Design cloud architectures and compare options",
+    "Review designs for security and cost",
+    "Guide teams that build the design"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "maths-stats",
+     "eng-electrical",
+     "eng-other",
+     "physical-sciences"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 35,
+    "I": 80,
+    "A": 30,
+    "S": 35,
+    "E": 55,
+    "C": 65
+   },
+   "skills": [
+    {
+     "key": "cloud",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "system-design",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "networking",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "cloud-security",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "stakeholder-communication",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "infrastructure-as-code",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "kubernetes",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "database-design",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "presenting",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "budgeting",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "cloud-ai-services",
+     "weight": 0.3,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "systems-administrator",
+   "title": "Systems Administrator",
+   "field": "IT infrastructure",
+   "isco08": "2522",
+   "summary": "Installs, updates and looks after the servers, accounts and backups an organisation depends on.",
+   "tasks": [
+    "Set up and update servers",
+    "Manage user accounts and permissions",
+    "Run and test backups",
+    "Fix outages and help users"
+   ],
+   "education": {
+    "level": 3,
+    "fields": [],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 70,
+    "I": 65,
+    "A": 10,
+    "S": 30,
+    "E": 20,
+    "C": 75
+   },
+   "skills": [
+    {
+     "key": "linux",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "windows-admin",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "troubleshooting",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "networking",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "shell-scripting",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "monitoring",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "network-security",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "cloud",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "hardware",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "customer-support",
+     "weight": 0.4,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "penetration-tester",
+   "title": "Penetration Tester",
+   "field": "Security",
+   "isco08": "2529",
+   "summary": "Tests systems by attacking them with permission, finds weaknesses before criminals do, and explains how to fix them.",
+   "tasks": [
+    "Plan tests with the client and agree the rules",
+    "Test networks, web apps and cloud setups",
+    "Prove and rate each weakness",
+    "Write reports with clear fixes"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "eng-electrical"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 55,
+    "I": 90,
+    "A": 25,
+    "S": 15,
+    "E": 35,
+    "C": 60
+   },
+   "skills": [
+    {
+     "key": "ethical-hacking",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "networking",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "linux",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "cybersecurity",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "network-security",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "python",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "report-writing",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "shell-scripting",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "cloud-security",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "rest-api",
+     "weight": 0.3,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "soc-analyst",
+   "title": "SOC Analyst",
+   "field": "Security",
+   "isco08": "2529",
+   "summary": "Watches an organisation's systems for attacks, investigates alerts and starts the response when something is wrong.",
+   "tasks": [
+    "Monitor alerts in the SIEM",
+    "Investigate suspicious activity",
+    "Escalate and help contain incidents",
+    "Write incident notes and reports"
+   ],
+   "education": {
+    "level": 3,
+    "fields": [
+     "computing",
+     "eng-electrical"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 50,
+    "I": 80,
+    "A": 10,
+    "S": 25,
+    "E": 25,
+    "C": 75
+   },
+   "skills": [
+    {
+     "key": "siem",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "incident-response",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "cybersecurity",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "networking",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "network-security",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "attention-to-detail",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "linux",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "windows-admin",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "report-writing",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "monitoring",
+     "weight": 0.4,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "cloud-security-engineer",
+   "title": "Cloud Security Engineer",
+   "field": "Security",
+   "isco08": "2529",
+   "summary": "Protects systems and data in the cloud: access control, secure configuration, monitoring and response.",
+   "tasks": [
+    "Set up identity and access rules",
+    "Review cloud setups for weak settings",
+    "Monitor and respond to cloud threats",
+    "Help teams build securely from the start"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "eng-electrical"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 45,
+    "I": 85,
+    "A": 15,
+    "S": 20,
+    "E": 30,
+    "C": 70
+   },
+   "skills": [
+    {
+     "key": "cloud-security",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "cloud",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "cybersecurity",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "network-security",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "linux",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "infrastructure-as-code",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "it-governance",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "kubernetes",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "python",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "incident-response",
+     "weight": 0.4,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "it-auditor",
+   "title": "IT Auditor",
+   "field": "Security",
+   "isco08": "2529",
+   "summary": "Checks that an organisation's IT systems follow its policies, the law and security standards, and reports what to fix.",
+   "tasks": [
+    "Plan audits of IT systems and controls",
+    "Test controls and collect evidence",
+    "Rate risks and agree fixes",
+    "Write audit reports"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "business"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 20,
+    "I": 70,
+    "A": 15,
+    "S": 30,
+    "E": 45,
+    "C": 90
+   },
+   "skills": [
+    {
+     "key": "it-governance",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "auditing",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "report-writing",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "cybersecurity",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "attention-to-detail",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "stakeholder-communication",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "business-analysis",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "excel",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "networking",
+     "weight": 0.3,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "robotics-engineer",
+   "title": "Robotics Engineer",
+   "field": "Engineering",
+   "isco08": "2149",
+   "summary": "Designs and programs robots for factories, warehouses, farms and hospitals.",
+   "tasks": [
+    "Program robot movement and sensing",
+    "Combine mechanical, electrical and software parts",
+    "Test robots safely and improve them",
+    "Write technical documentation"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "eng-electrical",
+     "eng-mechanical",
+     "eng-other",
+     "computing"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 80,
+    "I": 85,
+    "A": 30,
+    "S": 15,
+    "E": 25,
+    "C": 50
+   },
+   "skills": [
+    {
+     "key": "robotics",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "python",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "cpp",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "embedded-systems",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "computer-vision",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "mechanical-design",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "math-for-ml",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "matlab",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "circuit-analysis",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "machine-learning",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "reinforcement-learning",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "edge-ai",
+     "weight": 0.3,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "erp-consultant",
+   "title": "ERP Consultant",
+   "field": "Business and IT",
+   "isco08": "2511",
+   "summary": "Sets up ERP systems such as SAP and Odoo so that a company's finance, stock and sales run in one system.",
+   "tasks": [
+    "Study how the company works today",
+    "Configure ERP modules and reports",
+    "Move data into the new system",
+    "Train staff and support them after launch"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "business"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 20,
+    "I": 60,
+    "A": 15,
+    "S": 50,
+    "E": 70,
+    "C": 85
+   },
+   "skills": [
+    {
+     "key": "erp-systems",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "business-analysis",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "stakeholder-communication",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "requirements-gathering",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "process-modelling",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "accounting",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "sql",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "training-delivery",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "consulting",
+     "weight": 0.5,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "technical-writer",
+   "title": "Technical Writer",
+   "field": "Software",
+   "isco08": "2641",
+   "summary": "Writes clear guides, help pages and API documentation that help people use software.",
+   "tasks": [
+    "Interview engineers about how a product works",
+    "Write and update guides and help pages",
+    "Document APIs with examples",
+    "Test steps to make sure they work"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 15,
+    "I": 60,
+    "A": 70,
+    "S": 35,
+    "E": 25,
+    "C": 70
+   },
+   "skills": [
+    {
+     "key": "technical-writing",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "english-communication",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "editing",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "attention-to-detail",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "research-methods",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "rest-api",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "git",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "stakeholder-communication",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "html-css",
+     "weight": 0.3,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "statistician",
+   "title": "Statistician",
+   "field": "Statistics",
+   "isco08": "2120",
+   "summary": "Plans surveys and analyses data for statistics bureaus, research bodies, banks and health programmes, and explains what the numbers show.",
+   "tasks": [
+    "Design samples and questionnaires for surveys",
+    "Clean and analyse survey and census data",
+    "Build and test statistical models",
+    "Write reports and tables for decision makers"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "maths-stats",
+     "economics"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 10,
+    "I": 90,
+    "A": 20,
+    "S": 20,
+    "E": 25,
+    "C": 80
+   },
+   "skills": [
+    {
+     "key": "statistics",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "statistical-inference",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "sampling",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "regression-analysis",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "stat-software",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "probability",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "r-programming",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "survey-methods",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "report-writing",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "excel",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "python",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "actuarial-analyst",
+   "title": "Actuarial Analyst",
+   "field": "Finance and accounting",
+   "isco08": "2120",
+   "summary": "Uses probability and statistics to price insurance and pension products and to work out how much money an insurer must set aside for future claims.",
+   "tasks": [
+    "Analyse claims and mortality data",
+    "Price insurance and takaful products",
+    "Estimate reserves for future claims",
+    "Prepare reports for managers and regulators"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "maths-stats",
+     "business",
+     "economics"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 10,
+    "I": 80,
+    "A": 10,
+    "S": 15,
+    "E": 45,
+    "C": 90
+   },
+   "skills": [
+    {
+     "key": "probability",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "statistics",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "insurance",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "excel",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "financial-modelling",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "risk-management",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "regression-analysis",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "r-programming",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "communication",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "attention-to-detail",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "calculus",
+     "weight": 0.4,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "operations-research-analyst",
+   "title": "Operations Research Analyst",
+   "field": "Business and management",
+   "isco08": "2120",
+   "summary": "Builds mathematical models that help organisations plan routes, stock, staff rosters and production at the lowest cost.",
+   "tasks": [
+    "Turn a business problem into a mathematical model",
+    "Solve models with optimisation software",
+    "Test plans with simulation and data",
+    "Explain the recommended plan to managers"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "maths-stats",
+     "eng-other",
+     "computing",
+     "business"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 20,
+    "I": 90,
+    "A": 15,
+    "S": 20,
+    "E": 45,
+    "C": 70
+   },
+   "skills": [
+    {
+     "key": "operations-research",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "optimisation",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "mathematical-modelling",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "statistics",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "excel",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "python",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "supply-chain",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "presenting",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "problem-solving",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "linear-algebra",
+     "weight": 0.4,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "quality-control-chemist",
+   "title": "Quality Control Chemist",
+   "field": "Science",
+   "isco08": "2113",
+   "summary": "Tests raw materials and finished products in pharmaceutical, food, textile and chemical plants to make sure they meet the required standard.",
+   "tasks": [
+    "Sample and test raw materials and products",
+    "Run HPLC, GC and spectroscopy analyses",
+    "Record results under good manufacturing practice",
+    "Investigate results that fail the standard"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "physical-sciences",
+     "pharmacy",
+     "eng-other"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 65,
+    "I": 85,
+    "A": 10,
+    "S": 15,
+    "E": 20,
+    "C": 75
+   },
+   "skills": [
+    {
+     "key": "analytical-chemistry",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "chromatography",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "spectroscopy",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "gmp",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "chemical-safety",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "wet-lab",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "quality-control",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "attention-to-detail",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "record-keeping",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "report-writing",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "microbiologist",
+   "title": "Microbiologist",
+   "field": "Science",
+   "isco08": "2131",
+   "summary": "Studies bacteria, viruses and fungi in hospital, food, water and pharmaceutical laboratories, and in research institutes.",
+   "tasks": [
+    "Culture and identify microorganisms",
+    "Test samples for contamination and infection",
+    "Run molecular tests such as PCR",
+    "Record and report results"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "life-sciences",
+     "allied-health"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 60,
+    "I": 95,
+    "A": 15,
+    "S": 25,
+    "E": 15,
+    "C": 60
+   },
+   "skills": [
+    {
+     "key": "microbiology",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "lab-safety",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "microscopy",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "wet-lab",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "molecular-biology",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "immunology",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "research-methods",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "biostatistics",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "report-writing",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "attention-to-detail",
+     "weight": 0.4,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "biotechnologist",
+   "title": "Biotechnologist",
+   "field": "Science",
+   "isco08": "2131",
+   "summary": "Uses cells, genes and enzymes to develop products and tests in agriculture, health and industry, mostly in research institutes and laboratories.",
+   "tasks": [
+    "Plan and run laboratory experiments",
+    "Extract and analyse DNA and proteins",
+    "Grow and maintain cell and plant tissue cultures",
+    "Write up results for reports and papers"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "life-sciences",
+     "agriculture"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 55,
+    "I": 95,
+    "A": 20,
+    "S": 20,
+    "E": 20,
+    "C": 55
+   },
+   "skills": [
+    {
+     "key": "biotechnology",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "molecular-biology",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "genetics",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "wet-lab",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "biochemistry",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "tissue-culture",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "research-methods",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "bioinformatics",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "lab-safety",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "academic-writing",
+     "weight": 0.4,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "physiotherapist",
+   "title": "Physiotherapist",
+   "field": "Health",
+   "isco08": "2264",
+   "summary": "Assesses and treats people with pain, injuries or disability through exercise, manual therapy and advice, in hospitals, clinics and sports teams.",
+   "tasks": [
+    "Assess movement, strength and pain",
+    "Plan and give treatment sessions",
+    "Teach patients exercises to do at home",
+    "Record progress and adjust the plan"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "allied-health"
+    ],
+    "regulated": true
+   },
+   "riasec": {
+    "R": 55,
+    "I": 70,
+    "A": 15,
+    "S": 95,
+    "E": 30,
+    "C": 30
+   },
+   "skills": [
+    {
+     "key": "physiotherapy",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "exercise-therapy",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "musculoskeletal",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "anatomy",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "patient-care",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "physiology",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "communication",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "empathy",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "medical-records",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "dental-surgeon",
+   "title": "Dental Surgeon",
+   "field": "Health",
+   "isco08": "2261",
+   "summary": "Examines, diagnoses and treats problems of the teeth, gums and mouth in hospitals and dental clinics.",
+   "tasks": [
+    "Examine teeth and read dental X-rays",
+    "Fill, clean and extract teeth",
+    "Explain treatment and oral care to patients",
+    "Keep patient records up to date"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "dentistry"
+    ],
+    "regulated": true
+   },
+   "riasec": {
+    "R": 75,
+    "I": 85,
+    "A": 30,
+    "S": 75,
+    "E": 35,
+    "C": 45
+   },
+   "skills": [
+    {
+     "key": "dental-care",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "clinical-diagnosis",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "infection-control",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "patient-care",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "anatomy",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "surgical-skills",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "radiology-imaging",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "communication",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "medical-records",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "architect",
+   "title": "Architect",
+   "field": "Engineering",
+   "isco08": "2161",
+   "summary": "Designs buildings and the spaces around them, and prepares the drawings that builders and engineers work from.",
+   "tasks": [
+    "Meet clients and agree the brief",
+    "Design plans, sections and 3D views",
+    "Prepare drawings that meet building rules",
+    "Visit sites to check the work"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "architecture"
+    ],
+    "regulated": true
+   },
+   "riasec": {
+    "R": 60,
+    "I": 65,
+    "A": 90,
+    "S": 30,
+    "E": 50,
+    "C": 45
+   },
+   "skills": [
+    {
+     "key": "architectural-design",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "autocad",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "technical-drawing",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "3d-visualisation",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "building-codes",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "bim",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "presenting",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "project-management",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "creativity",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "urban-planning",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "chemical-engineer",
+   "title": "Chemical Engineer",
+   "field": "Engineering",
+   "isco08": "2145",
+   "summary": "Designs and runs the processes that turn raw materials into products such as fertiliser, fuel, sugar, cement and medicines.",
+   "tasks": [
+    "Monitor and improve plant processes",
+    "Size equipment such as pumps and heat exchangers",
+    "Simulate processes with software",
+    "Keep the plant safe and within environmental limits"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "eng-other"
+    ],
+    "regulated": true
+   },
+   "riasec": {
+    "R": 75,
+    "I": 90,
+    "A": 15,
+    "S": 20,
+    "E": 35,
+    "C": 55
+   },
+   "skills": [
+    {
+     "key": "unit-operations",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "process-design",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "reaction-engineering",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "process-simulation",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "health-and-safety",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "heat-transfer",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "fluid-mechanics",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "quality-control",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "engineering-economics",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "teamwork",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "production-engineer",
+   "title": "Production Engineer",
+   "field": "Engineering",
+   "isco08": "2141",
+   "summary": "Plans and improves production in factories such as textile, food, automotive and consumer goods plants, so that output is safe, on time and of the right quality.",
+   "tasks": [
+    "Plan daily and weekly production",
+    "Find and remove waste on the shop floor",
+    "Track output, quality and downtime",
+    "Lead improvement projects with the team"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "eng-mechanical",
+     "eng-other"
+    ],
+    "regulated": true
+   },
+   "riasec": {
+    "R": 80,
+    "I": 70,
+    "A": 15,
+    "S": 30,
+    "E": 55,
+    "C": 65
+   },
+   "skills": [
+    {
+     "key": "production-planning",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "manufacturing-processes",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "lean-six-sigma",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "quality-control",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "health-and-safety",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "maintenance",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "ergonomics",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "excel",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "team-leadership",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "textile-processing",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "environmental-officer",
+   "title": "Environmental Officer",
+   "field": "Science",
+   "isco08": "2133",
+   "summary": "Checks the effect of projects and factories on air, water and land, for environmental protection agencies, consultancies, NGOs and industry.",
+   "tasks": [
+    "Prepare environmental assessments of projects",
+    "Sample and test air, water and waste",
+    "Inspect sites against environmental rules",
+    "Write reports and advise on improvements"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "life-sciences",
+     "physical-sciences",
+     "eng-other"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 60,
+    "I": 85,
+    "A": 20,
+    "S": 40,
+    "E": 40,
+    "C": 50
+   },
+   "skills": [
+    {
+     "key": "environmental-impact",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "water-quality",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "waste-management",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "report-writing",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "environmental-chemistry",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "gis",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "climate-change",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "health-and-safety",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "research-methods",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "communication",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "nutritionist",
+   "title": "Nutritionist",
+   "field": "Health",
+   "isco08": "2265",
+   "summary": "Plans diets and gives nutrition advice to patients and communities in hospitals, clinics, schools and the food industry.",
+   "tasks": [
+    "Assess a person’s diet and health needs",
+    "Plan diets for patients and groups",
+    "Counsel patients and families on eating well",
+    "Run nutrition awareness sessions"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "allied-health",
+     "life-sciences",
+     "agriculture"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 30,
+    "I": 80,
+    "A": 25,
+    "S": 90,
+    "E": 40,
+    "C": 40
+   },
+   "skills": [
+    {
+     "key": "nutrition",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "patient-counselling",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "communication",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "biochemistry",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "physiology",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "public-health",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "food-safety",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "empathy",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "record-keeping",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "veterinary-officer",
+   "title": "Veterinary Officer",
+   "field": "Agriculture",
+   "isco08": "2250",
+   "summary": "Diagnoses and treats illness in livestock and pets, vaccinates animals and advises farmers, often for provincial livestock departments.",
+   "tasks": [
+    "Examine and treat sick animals",
+    "Run vaccination and disease control campaigns",
+    "Advise farmers on feeding and breeding",
+    "Keep treatment and disease records"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "veterinary"
+    ],
+    "regulated": true
+   },
+   "riasec": {
+    "R": 85,
+    "I": 85,
+    "A": 15,
+    "S": 50,
+    "E": 30,
+    "C": 40
+   },
+   "skills": [
+    {
+     "key": "veterinary-care",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "animal-husbandry",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "clinical-diagnosis",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "parasitology",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "microbiology",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "surgical-skills",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "farmer-advisory",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "communication",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "record-keeping",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "food-technologist",
+   "title": "Food Technologist",
+   "field": "Science",
+   "isco08": "2145",
+   "summary": "Develops, processes and tests food products in factories and laboratories so they are safe, consistent and meet food standards.",
+   "tasks": [
+    "Check raw materials and products against standards",
+    "Monitor processing lines and hygiene",
+    "Develop and trial new products",
+    "Keep food safety records for audits"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "agriculture",
+     "life-sciences",
+     "eng-other"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 70,
+    "I": 80,
+    "A": 25,
+    "S": 20,
+    "E": 35,
+    "C": 60
+   },
+   "skills": [
+    {
+     "key": "food-processing",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "food-safety",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "quality-control",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "gmp",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "microbiology",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "analytical-chemistry",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "dairy-technology",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "production-planning",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "record-keeping",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "monitoring-evaluation-officer",
+   "title": "Monitoring and Evaluation Officer",
+   "field": "Economics and policy",
+   "isco08": "2422",
+   "summary": "Tracks whether development and government programmes reach their targets, using field data, surveys and reports.",
+   "tasks": [
+    "Set indicators and targets with the project team",
+    "Collect and check field data",
+    "Analyse progress and write reports",
+    "Share findings so the programme can improve"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "social-sciences",
+     "economics",
+     "maths-stats",
+     "general"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 15,
+    "I": 75,
+    "A": 30,
+    "S": 70,
+    "E": 55,
+    "C": 60
+   },
+   "skills": [
+    {
+     "key": "monitoring-evaluation",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "research-methods",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "report-writing",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "survey-methods",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "qualitative-research",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "statistics",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "excel",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "stakeholder-communication",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "proposal-writing",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "community-development",
+     "weight": 0.4,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "credit-analyst",
+   "title": "Credit Analyst",
+   "field": "Finance and accounting",
+   "isco08": "2413",
+   "summary": "Studies the accounts and repayment record of people and businesses who ask a bank for finance, and recommends whether to lend and on what terms.",
+   "tasks": [
+    "Analyse financial statements and cash flow",
+    "Check credit history and collateral",
+    "Write credit proposals with a recommendation",
+    "Review existing loans for early warning signs"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "business",
+     "economics",
+     "maths-stats"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 10,
+    "I": 75,
+    "A": 10,
+    "S": 25,
+    "E": 55,
+    "C": 90
+   },
+   "skills": [
+    {
+     "key": "credit-analysis",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "financial-analysis",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "accounting",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "risk-management",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "banking-operations",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "excel",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "islamic-finance",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "aml-compliance",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "report-writing",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "attention-to-detail",
+     "weight": 0.4,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "medical-physicist",
+   "title": "Medical Physicist",
+   "field": "Health",
+   "isco08": "2111",
+   "summary": "Applies physics in hospitals, mostly in cancer radiotherapy and imaging, to plan treatment doses and keep radiation equipment safe and accurate.",
+   "tasks": [
+    "Calibrate radiotherapy and imaging machines",
+    "Plan radiation doses with the treatment team",
+    "Run quality checks on equipment",
+    "Keep staff and patients safe from radiation"
+   ],
+   "education": {
+    "level": 5,
+    "fields": [
+     "physical-sciences"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 65,
+    "I": 90,
+    "A": 15,
+    "S": 40,
+    "E": 20,
+    "C": 65
+   },
+   "skills": [
+    {
+     "key": "nuclear-physics",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "radiation-safety",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "radiology-imaging",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "lab-instrumentation",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "mathematical-physics",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "computational-physics",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "anatomy",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "attention-to-detail",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "teamwork",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "telecom-engineer",
+   "title": "Telecommunications Engineer",
+   "field": "Engineering",
+   "isco08": "2153",
+   "summary": "Plans, installs and maintains mobile, fibre and microwave networks for telecom operators and their suppliers.",
+   "tasks": [
+    "Plan coverage and capacity for network sites",
+    "Install and commission radio and transmission equipment",
+    "Monitor network performance and fix faults",
+    "Write site and test reports"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "eng-electrical"
+    ],
+    "regulated": true
+   },
+   "riasec": {
+    "R": 80,
+    "I": 80,
+    "A": 15,
+    "S": 20,
+    "E": 35,
+    "C": 55
+   },
+   "skills": [
+    {
+     "key": "telecom",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "rf-antennas",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "networking",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "signals-systems",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "electronics",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "troubleshooting",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "health-and-safety",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "linux",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "report-writing",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "biomedical-engineer",
+   "title": "Biomedical Engineer",
+   "field": "Engineering",
+   "isco08": "2149",
+   "summary": "Installs, maintains and checks medical equipment in hospitals, and supports companies that supply it.",
+   "tasks": [
+    "Install and test medical equipment",
+    "Plan and carry out preventive maintenance",
+    "Find and repair faults",
+    "Train staff to use equipment safely"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "eng-other",
+     "eng-electrical"
+    ],
+    "regulated": true
+   },
+   "riasec": {
+    "R": 80,
+    "I": 80,
+    "A": 15,
+    "S": 40,
+    "E": 30,
+    "C": 50
+   },
+   "skills": [
+    {
+     "key": "biomedical-instrumentation",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "electronics",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "maintenance",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "troubleshooting",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "circuit-analysis",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "anatomy",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "physiology",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "quality-control",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "training-delivery",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "record-keeping",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "aerospace-engineer",
+   "title": "Aerospace Engineer",
+   "field": "Engineering",
+   "isco08": "2144",
+   "summary": "Designs, tests and maintains aircraft, engines and their systems in the aviation, defence and space industries.",
+   "tasks": [
+    "Analyse loads, flow and performance",
+    "Design and test parts and systems",
+    "Support maintenance and repair of aircraft",
+    "Write technical reports"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "eng-other",
+     "eng-mechanical"
+    ],
+    "regulated": true
+   },
+   "riasec": {
+    "R": 80,
+    "I": 90,
+    "A": 25,
+    "S": 15,
+    "E": 30,
+    "C": 55
+   },
+   "skills": [
+    {
+     "key": "aerodynamics",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "aircraft-structures",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "propulsion",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "avionics",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "cad-3d",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "fea",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "cfd",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "materials-science",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "matlab",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "report-writing",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "animator",
+   "title": "Animator and Motion Designer",
+   "field": "Design and media",
+   "isco08": "2166",
+   "summary": "Creates animation, motion graphics and video for advertising, television, games and online channels.",
+   "tasks": [
+    "Plan scenes from a script or storyboard",
+    "Model, animate and render 2D or 3D work",
+    "Edit video and add effects and sound",
+    "Revise work from client feedback"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "arts-design",
+     "computing",
+     "languages-media"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 40,
+    "I": 35,
+    "A": 95,
+    "S": 20,
+    "E": 30,
+    "C": 35
+   },
+   "skills": [
+    {
+     "key": "motion-graphics",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "3d-modelling",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "video-editing",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "storytelling",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "drawing",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "adobe-photoshop",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "colour-theory",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "creativity",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "time-management",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "policy-analyst",
+   "title": "Policy Analyst",
+   "field": "Economics and policy",
+   "isco08": "2422",
+   "summary": "Researches public issues and government policy for ministries, think tanks and development organisations, and writes clear advice on the options.",
+   "tasks": [
+    "Research a policy question and its evidence",
+    "Analyse laws, data and stakeholder views",
+    "Write policy briefs and reports",
+    "Present findings to officials and partners"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "social-sciences",
+     "economics",
+     "law"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 10,
+    "I": 85,
+    "A": 40,
+    "S": 50,
+    "E": 60,
+    "C": 55
+   },
+   "skills": [
+    {
+     "key": "policy-analysis",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "research-methods",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "report-writing",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "political-analysis",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "academic-writing",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "public-administration",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "statistics",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "stakeholder-communication",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "presenting",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "critical-thinking",
+     "weight": 0.4,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "fisheries-officer",
+   "title": "Fisheries Officer",
+   "field": "Agriculture",
+   "isco08": "2132",
+   "summary": "Manages fish farms, hatcheries and natural fish stocks, and advises fish farmers, mostly for provincial fisheries departments and private farms.",
+   "tasks": [
+    "Check water quality and fish health",
+    "Run hatchery and stocking work",
+    "Advise fish farmers on feeding and disease",
+    "Collect catch and stock data"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "life-sciences",
+     "agriculture",
+     "veterinary"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 85,
+    "I": 75,
+    "A": 15,
+    "S": 40,
+    "E": 35,
+    "C": 45
+   },
+   "skills": [
+    {
+     "key": "fisheries",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "water-quality",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "zoology",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "ecology",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "farmer-advisory",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "parasitology",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "research-methods",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "record-keeping",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "communication",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "forest-officer",
+   "title": "Forest Officer",
+   "field": "Agriculture",
+   "isco08": "2132",
+   "summary": "Protects and manages forests, plantations and wildlife habitats, mostly for provincial forest and wildlife departments.",
+   "tasks": [
+    "Survey and map forest areas",
+    "Plan planting, nurseries and harvesting",
+    "Protect forests from fire, disease and illegal cutting",
+    "Work with local communities"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "agriculture",
+     "life-sciences"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 90,
+    "I": 70,
+    "A": 20,
+    "S": 40,
+    "E": 40,
+    "C": 40
+   },
+   "skills": [
+    {
+     "key": "forestry",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "ecology",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "botany",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "gis",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "wildlife",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "surveying",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "climate-change",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "community-development",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "report-writing",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "fashion-designer",
+   "title": "Fashion Designer",
+   "field": "Design and media",
+   "isco08": "2163",
+   "summary": "Designs clothing and accessories for fashion brands, textile mills and their own labels, from first sketch to finished sample.",
+   "tasks": [
+    "Research trends and plan a collection",
+    "Sketch designs and choose fabrics and colours",
+    "Make patterns and work with the sampling team",
+    "Fit and adjust samples"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "arts-design"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 55,
+    "I": 30,
+    "A": 95,
+    "S": 30,
+    "E": 55,
+    "C": 35
+   },
+   "skills": [
+    {
+     "key": "fashion-design",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "pattern-making",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "drawing",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "textile-design",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "colour-theory",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "adobe-illustrator",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "creativity",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "presenting",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "time-management",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "interior-designer",
+   "title": "Interior Designer",
+   "field": "Design and media",
+   "isco08": "3432",
+   "summary": "Plans the layout, finishes, lighting and furniture of homes, offices and shops, and oversees the work on site.",
+   "tasks": [
+    "Meet clients and measure the space",
+    "Prepare layouts, 3D views and material boards",
+    "Draw working details for contractors",
+    "Check the work on site"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "arts-design",
+     "architecture"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 55,
+    "I": 35,
+    "A": 95,
+    "S": 35,
+    "E": 60,
+    "C": 40
+   },
+   "skills": [
+    {
+     "key": "interior-design",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "autocad",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "3d-visualisation",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "colour-theory",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "technical-drawing",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "communication",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "creativity",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "project-management",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "negotiation",
+     "weight": 0.3,
+     "essential": false
+    }
+   ]
+  },
+  {
+   "key": "generative-ai-engineer",
+   "title": "Generative AI Engineer",
+   "field": "Artificial intelligence",
+   "isco08": "2512",
+   "summary": "Builds products that create text, images or code with generative models, from prompts and retrieval to fine-tuning, testing and safe release.",
+   "tasks": [
+    "Build features with language and image models",
+    "Write and test prompts, retrieval and tool calls",
+    "Fine-tune open models on company data when prompts are not enough",
+    "Check quality, cost and safety before each release"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "maths-stats",
+     "eng-electrical",
+     "eng-other",
+     "physical-sciences"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 25,
+    "I": 85,
+    "A": 55,
+    "S": 20,
+    "E": 40,
+    "C": 50
+   },
+   "skills": [
+    {
+     "key": "python",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "llm",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "generative-ai",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "rag",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "prompt-engineering",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "fine-tuning",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "rest-api",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "llm-evaluation",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "hugging-face",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "diffusion-models",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "guardrails",
+     "weight": 0.4,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "applied-scientist",
+   "title": "Applied Scientist (Machine Learning)",
+   "field": "Artificial intelligence",
+   "isco08": "2511",
+   "summary": "Turns machine learning research into models that work in real products, running careful experiments and choosing methods by evidence. Many roles ask for an MS or research experience.",
+   "tasks": [
+    "Frame a business problem as a modelling task",
+    "Design experiments with fair baselines",
+    "Train, tune and evaluate models",
+    "Write up results and hand models over to engineers"
+   ],
+   "education": {
+    "level": 5,
+    "fields": [
+     "computing",
+     "maths-stats",
+     "eng-electrical",
+     "eng-other",
+     "physical-sciences"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 25,
+    "I": 95,
+    "A": 35,
+    "S": 20,
+    "E": 30,
+    "C": 55
+   },
+   "skills": [
+    {
+     "key": "machine-learning",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "python",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "statistics",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "math-for-ml",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "experiment-design",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "deep-learning",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "pytorch",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "scikit-learn",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "gradient-boosting",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "research-methods",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "sql",
+     "weight": 0.4,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "ai-solutions-architect",
+   "title": "AI Solutions Architect",
+   "field": "Artificial intelligence",
+   "isco08": "2511",
+   "summary": "Designs how AI fits into a company’s systems: which models and cloud services to use, how data flows, and how the solution stays secure, reliable and affordable.",
+   "tasks": [
+    "Understand business needs, data and limits",
+    "Design AI system architectures and choose services",
+    "Estimate cost, risk and effort",
+    "Guide engineering teams through delivery"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "maths-stats",
+     "eng-electrical",
+     "eng-other",
+     "physical-sciences"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 30,
+    "I": 80,
+    "A": 30,
+    "S": 40,
+    "E": 65,
+    "C": 60
+   },
+   "skills": [
+    {
+     "key": "system-design",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "cloud",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "llm",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "cloud-ai-services",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "stakeholder-communication",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "rag",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "mlops",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "cloud-security",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "presenting",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "ai-governance",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "rest-api",
+     "weight": 0.4,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "ml-platform-engineer",
+   "title": "ML Platform Engineer",
+   "field": "Artificial intelligence",
+   "isco08": "2512",
+   "summary": "Builds the shared tools and infrastructure that data scientists and AI engineers use to train, serve and monitor models, including GPU machines, pipelines and model registries.",
+   "tasks": [
+    "Run training and serving infrastructure on cloud and GPUs",
+    "Build pipelines, feature stores and model registries",
+    "Automate model deployment and monitoring",
+    "Keep compute costs and reliability under control"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "maths-stats",
+     "eng-electrical",
+     "eng-other",
+     "physical-sciences"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 45,
+    "I": 80,
+    "A": 15,
+    "S": 15,
+    "E": 30,
+    "C": 70
+   },
+   "skills": [
+    {
+     "key": "python",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "mlops",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "kubernetes",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "docker",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "cloud",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "model-serving",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "ml-pipelines",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "infrastructure-as-code",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "monitoring",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "gpu-cuda",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "feature-stores",
+     "weight": 0.4,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "conversational-ai-engineer",
+   "title": "Conversational AI Engineer",
+   "field": "Artificial intelligence",
+   "isco08": "2512",
+   "summary": "Builds chat and voice assistants that understand questions, take actions and hand over to a person when needed, often in English, Urdu and Roman Urdu for local users.",
+   "tasks": [
+    "Design conversation flows and assistant behaviour",
+    "Connect assistants to company data and tools",
+    "Add speech input and output where needed",
+    "Review conversations to improve answers and safety"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "maths-stats",
+     "eng-electrical",
+     "eng-other",
+     "physical-sciences"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 20,
+    "I": 75,
+    "A": 50,
+    "S": 45,
+    "E": 40,
+    "C": 50
+   },
+   "skills": [
+    {
+     "key": "conversational-ai",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "python",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "llm",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "nlp",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "tool-calling",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "rag",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "rest-api",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "speech-ai",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "llm-evaluation",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "guardrails",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "ux-research",
+     "weight": 0.3,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "speech-ml-engineer",
+   "title": "Speech and Audio ML Engineer",
+   "field": "Artificial intelligence",
+   "isco08": "2512",
+   "summary": "Builds models that turn speech into text, text into speech and sound into useful signals, including models for Urdu and regional languages.",
+   "tasks": [
+    "Prepare and clean audio datasets",
+    "Train and fine-tune speech recognition and speech synthesis models",
+    "Measure accuracy across accents and noisy audio",
+    "Deploy speech models for real-time use"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "maths-stats",
+     "eng-electrical",
+     "eng-other",
+     "physical-sciences"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 35,
+    "I": 90,
+    "A": 35,
+    "S": 15,
+    "E": 25,
+    "C": 55
+   },
+   "skills": [
+    {
+     "key": "speech-ai",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "python",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "deep-learning",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "signals-systems",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "pytorch",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "fine-tuning",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "transformers",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "hugging-face",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "math-for-ml",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "model-optimisation",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "data-annotation",
+     "weight": 0.3,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "recommender-systems-engineer",
+   "title": "Recommender Systems Engineer",
+   "field": "Artificial intelligence",
+   "isco08": "2512",
+   "summary": "Builds the ranking and recommendation models that decide which products, videos or posts people see, and tests whether changes really help users.",
+   "tasks": [
+    "Build candidate and ranking models",
+    "Turn user activity into features",
+    "Run A/B tests on recommendation changes",
+    "Keep recommendations fast, fair and up to date"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "maths-stats",
+     "eng-electrical",
+     "eng-other",
+     "physical-sciences"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 25,
+    "I": 85,
+    "A": 25,
+    "S": 20,
+    "E": 40,
+    "C": 60
+   },
+   "skills": [
+    {
+     "key": "recommender-systems",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "python",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "machine-learning",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "sql",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "experiment-design",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "feature-engineering",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "embeddings",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "spark",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "deep-learning",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "gradient-boosting",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "model-serving",
+     "weight": 0.4,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "ai-governance-specialist",
+   "title": "AI Governance Specialist",
+   "field": "Artificial intelligence",
+   "isco08": "2422",
+   "summary": "Helps organisations use AI responsibly by setting policies, assessing risks and checking that AI systems meet laws and standards on privacy, fairness and safety.",
+   "tasks": [
+    "Write AI use policies and approval steps",
+    "Assess AI systems for bias, privacy and safety risks",
+    "Track AI and data protection laws and standards",
+    "Train staff and report to management"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "law",
+     "social-sciences",
+     "business",
+     "economics"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 10,
+    "I": 70,
+    "A": 30,
+    "S": 50,
+    "E": 60,
+    "C": 75
+   },
+   "skills": [
+    {
+     "key": "ai-governance",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "responsible-ai",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "risk-management",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "policy-analysis",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "report-writing",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "stakeholder-communication",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "data-governance",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "it-governance",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "llm-evaluation",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "llm",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "auditing",
+     "weight": 0.3,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "ai-security-specialist",
+   "title": "AI Security Specialist",
+   "field": "Artificial intelligence",
+   "isco08": "2529",
+   "summary": "Tests AI systems the way an attacker would, finding prompt injection, data leaks and unsafe behaviour, and helps teams fix them before release.",
+   "tasks": [
+    "Red team chatbots and AI agents",
+    "Test models and data pipelines for leaks and poisoning",
+    "Design guardrails and monitoring",
+    "Write clear findings and fixes for engineers"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "maths-stats",
+     "eng-electrical",
+     "eng-other",
+     "physical-sciences"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 30,
+    "I": 85,
+    "A": 25,
+    "S": 25,
+    "E": 45,
+    "C": 60
+   },
+   "skills": [
+    {
+     "key": "ai-security",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "cybersecurity",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "llm",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "python",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "guardrails",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "ethical-hacking",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "llm-evaluation",
+     "weight": 0.6,
+     "essential": false
+    },
+    {
+     "key": "report-writing",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "network-security",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "ai-agents",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "cloud-security",
+     "weight": 0.3,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "data-product-manager",
+   "title": "Data Product Manager",
+   "field": "Data and analytics",
+   "isco08": "1330",
+   "summary": "Leads data products such as dashboards, data platforms and machine learning features, deciding what to build from user needs and making sure the data can be trusted.",
+   "tasks": [
+    "Understand what users need from data",
+    "Plan and prioritise the data product roadmap",
+    "Define metrics and data quality rules",
+    "Work with data engineers, analysts and scientists"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "business",
+     "maths-stats",
+     "economics",
+     "eng-other"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 10,
+    "I": 65,
+    "A": 35,
+    "S": 50,
+    "E": 80,
+    "C": 60
+   },
+   "skills": [
+    {
+     "key": "product-management",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "data-analysis",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "stakeholder-communication",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "sql",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "business-metrics",
+     "weight": 0.7,
+     "essential": true
+    },
+    {
+     "key": "data-governance",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "experiment-design",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "data-visualisation",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "agile",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "machine-learning",
+     "weight": 0.3,
+     "essential": false
+    },
+    {
+     "key": "data-warehousing",
+     "weight": 0.3,
+     "essential": false
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "analytics-engineer",
+   "title": "Analytics Engineer",
+   "field": "Data and analytics",
+   "isco08": "2521",
+   "summary": "Sits between data engineering and analysis, turning raw data into clean, tested tables with SQL and dbt so that analysts and dashboards can trust the numbers.",
+   "tasks": [
+    "Model raw data into clean tables",
+    "Write tests and documentation for data models",
+    "Build and schedule data transformations",
+    "Agree metric definitions with analysts"
+   ],
+   "education": {
+    "level": 4,
+    "fields": [
+     "computing",
+     "maths-stats",
+     "eng-electrical",
+     "eng-other",
+     "physical-sciences",
+     "business"
+    ],
+    "regulated": false
+   },
+   "riasec": {
+    "R": 25,
+    "I": 75,
+    "A": 15,
+    "S": 25,
+    "E": 30,
+    "C": 85
+   },
+   "skills": [
+    {
+     "key": "sql",
+     "weight": 1.0,
+     "essential": true
+    },
+    {
+     "key": "dbt",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "data-modelling",
+     "weight": 0.9,
+     "essential": true
+    },
+    {
+     "key": "data-warehousing",
+     "weight": 0.8,
+     "essential": true
+    },
+    {
+     "key": "git",
+     "weight": 0.6,
+     "essential": true
+    },
+    {
+     "key": "etl",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "python",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "business-metrics",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "data-governance",
+     "weight": 0.5,
+     "essential": false
+    },
+    {
+     "key": "workflow-orchestration",
+     "weight": 0.4,
+     "essential": false
+    },
+    {
+     "key": "data-visualisation",
+     "weight": 0.4,
+     "essential": false
+    }
+   ],
+   "new": true
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+/* About Rukh, Terms of Use, Privacy Notice and Credits. */
+
+.rz-gap-18 { gap: 18px; }
+.rz-gap-24 { gap: 24px; }
+.rz-pub__main section[id] { scroll-margin-top: 84px; }
+.rz-about-hero { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 48px; align-items: center; }
+.rz-about-pathcard { padding: 24px 24px 18px 24px; gap: 8px; }
+.rz-about-path { display: block; width: 100%; height: auto; overflow: visible; }
+.rz-about-path__label { font-size: 15px; font-weight: 600; fill: var(--rz-text); font-family: var(--rz-font); }
+.rz-about-why { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 48px; align-items: start; }
+.rz-about-text { font-size: 16px; line-height: 1.6; }
+.rz-about-vision { background: var(--rz-tint); color: #FFFFFF; padding: 30px 32px; gap: 14px; box-shadow: none; }
+.rz-about-vision__kicker { font-size: 13px; font-weight: 600; color: rgba(255, 255, 255, 0.85); }
+.rz-about-mission { padding: 30px 32px; gap: 14px; }
+.rz-about-big { font-size: 24px; line-height: 1.3; font-weight: 600; letter-spacing: -0.015em; }
+.rz-about-feature { gap: 10px; }
+.rz-about-promises { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding: 22px 0; margin: 0; list-style: none; }
+.rz-about-promise { display: flex; flex-direction: column; gap: 6px; padding: 0 22px; }
+.rz-about-promise + .rz-about-promise { border-left: 1px solid var(--rz-sep); }
+.rz-about-founder { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 32px; padding: 30px 32px; align-items: start; }
+.rz-about-founder__text { min-width: 0; }
+.rz-about-photo { width: 96px; height: 96px; flex-shrink: 0; border-radius: 16px; object-fit: cover; display: block; background: var(--rz-fill); }
+.rz-about-photo--lead { width: 220px; height: 220px; border-radius: 18px; }
+.rz-about-photo--initials { display: flex; align-items: center; justify-content: center; background: var(--rz-avatar); color: #FFFFFF;
+  font-size: 30px; font-weight: 700; }
+.rz-about-member { display: flex; flex-direction: column; gap: 14px; }
+.rz-about-bio { margin: 0; font-size: 14.5px; line-height: 1.6; }
+.rz-about-chips { margin-top: 2px; }
+.rz-about-member .rz-about-chips { margin-top: auto; }
+.rz-about-name { font-size: 22px; font-weight: 700; letter-spacing: -0.015em; }
+.rz-about-name--sm { font-size: 17px; }
+.rz-about-role { font-size: 13px; font-weight: 600; color: var(--rz-accent-text); }
+.rz-about-quote { margin: 0; padding: 26px 28px; border-radius: 14px; background: var(--rz-fill2); display: flex; flex-direction: column; gap: 14px; }
+.rz-about-quote__text { margin: 0; font-size: 18px; line-height: 1.5; font-weight: 500; }
+.rz-about-story { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin: 0; padding: 0; list-style: none; }
+.rz-about-story__item { position: relative; display: flex; flex-direction: column; gap: 6px; padding: 0 22px 0 0; }
+.rz-about-story__mark { position: relative; display: flex; align-items: center; height: 16px; margin-bottom: 10px; }
+.rz-about-story__mark::after { content: ''; position: absolute; left: 20px; right: 0; top: 50%; height: 2px; translate: 0 -50%;
+  border-radius: 1px; background: linear-gradient(90deg, var(--rz-tint), var(--rz-accent-soft)); }
+.rz-about-story__item:last-child .rz-about-story__mark::after { display: none; }
+.rz-about-story__dot { width: 12px; height: 12px; border-radius: 50%; background: var(--rz-tint); box-shadow: 0 0 0 4px var(--rz-accent-soft); }
+.rz-about-story__item.is-now .rz-about-story__dot { background: var(--rz-green); animation: rzLive 2s ease-out infinite; }
+.rz-about-story__now { height: 20px; padding: 0 8px; font-size: 11px; }
+@keyframes rzLive { from { box-shadow: 0 0 0 0 rgba(52, 199, 89, 0.45); } to { box-shadow: 0 0 0 12px rgba(52, 199, 89, 0); } }
+.rz-about-social .rz-brand-ico svg { width: 15px; height: 15px; }
+.rz-about-reach { max-width: 420px; }
+.rz-about-contact { gap: 48px; }
+.rz-about-contact__link { color: var(--rz-text); }
+.rz-about-contact__link:hover { color: var(--rz-accent-text); }
+.rz-about-sent { align-items: flex-start; padding: 12px 0; }
+
+@media (max-width: 1000px) {
+  .rz-about-hero, .rz-about-why, .rz-about-founder { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .rz-about-photo--lead { width: 160px; height: 160px; }
+  .rz-about-promises { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 20px; }
+  .rz-about-promise:nth-child(3) { border-left: 0; }
+  .rz-about-story { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 28px; }
+  .rz-about-story__item:nth-child(2n) .rz-about-story__mark::after { display: none; }
+}
+@media (max-width: 560px) {
+  .rz-about-promises { grid-template-columns: minmax(0, 1fr); }
+  .rz-about-promise + .rz-about-promise { border-left: 0; border-top: 1px solid var(--rz-sep); padding-top: 18px; }
+  .rz-about-story { grid-template-columns: minmax(0, 1fr); row-gap: 0; }
+  .rz-about-story__item { padding: 0 0 26px 30px; }
+  .rz-about-story__mark { position: absolute; left: 0; top: 2px; height: auto; margin: 0; }
+  .rz-about-story__item:not(:last-child)::before { content: ''; position: absolute; left: 5px; top: 18px; bottom: 2px; width: 2px;
+    border-radius: 1px; background: linear-gradient(180deg, var(--rz-tint), var(--rz-accent-soft)); opacity: 0.6; }
+  .rz-about-story__mark::after { display: none; }
+  .rz-about-big { font-size: 20px; }
+  .rz-about-vision, .rz-about-mission, .rz-about-founder { padding: 22px 20px; }
+  .rz-about-quote__text { font-size: 16px; }
+}
+.rz-about-contact textarea { min-height: 120px; }
+.rz-site .rz-pub__main { max-width: 1200px; padding-left: clamp(16px, 3vw, 32px); padding-right: clamp(16px, 3vw, 32px); }
+.rz-site .rz-pub__main--doc { max-width: 884px; }

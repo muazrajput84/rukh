@@ -1,0 +1,12 @@
+conceptType,conceptUri,skillType,reuseLevel,preferredLabel,altLabels,hiddenLabels,status,modifiedDate,scopeNote,definition,inScheme,description
+KnowledgeSkillCompetence,http://data.europa.eu/esco/skill/s1,knowledge,cross-sector,SQL,structured query language,,released,2024-01-01,,,,"A query language."
+KnowledgeSkillCompetence,http://data.europa.eu/esco/skill/s2,knowledge,cross-sector,Python (computer programming),"Python
+python programming",,released,2024-01-01,,,,"A programming language."
+KnowledgeSkillCompetence,http://data.europa.eu/esco/skill/s3,skill/competence,sector-specific,perform data cleansing,"data scrubbing
+clean data",,released,2024-01-01,,,,"Detect and correct corrupt records."
+KnowledgeSkillCompetence,http://data.europa.eu/esco/skill/s4,skill/competence,transversal,communicate with stakeholders,"talk to stakeholders",,released,2024-01-01,,,,"Talk with the people involved."
+KnowledgeSkillCompetence,http://data.europa.eu/esco/skill/s5,skill/competence,sector-specific,manage website content,"content management",,released,2024-01-01,,,,"Keep content up to date."
+KnowledgeSkillCompetence,http://data.europa.eu/esco/skill/s6,knowledge,sector-specific,pharmacology,,,released,2024-01-01,,,,"Drugs and their effects."
+KnowledgeSkillCompetence,http://data.europa.eu/esco/skill/s7,skill/competence,sector-specific,dispense medicines,,,released,2024-01-01,,,,"Hand out medicines."
+KnowledgeSkillCompetence,http://data.europa.eu/esco/skill/s8,skill/competence,sector-specific,install electrical wiring,,,released,2024-01-01,,,,"Lay cables."
+KnowledgeSkillCompetence,http://data.europa.eu/esco/skill/s9,skill/competence,transversal,write reports,"report writing",,released,2024-01-01,,,,"Write clear reports."

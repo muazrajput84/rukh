@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Rukh runtime data (database, session storage, secret key)
+var/
+.nicegui/
+.env
+
+# Editors and systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment variables and secrets
+.env.*
+!.env.example
+
+# Runtime databases and generated data
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.log
+logs/
+uploads/
+user_uploads/
+
+# Coverage
+.coverage
+htmlcov/

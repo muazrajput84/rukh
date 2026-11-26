@@ -1,0 +1,858 @@
+{
+ "version": "2026.10.15",
+ "description": "Portfolio project ideas written by the Rukh team. Each lists the skills it practises and a rough time. Careers without ideas here get a project suggested from their missing skills.",
+ "projects": [
+  {
+   "key": "sales-dashboard",
+   "careers": [
+    "data-analyst",
+    "business-analyst",
+    "financial-analyst"
+   ],
+   "title": "Sales dashboard for a local shop",
+   "summary": "Clean a year of sales data, then build a dashboard with monthly trends and top products.",
+   "skills": [
+    "sql",
+    "power-bi",
+    "data-cleaning"
+   ],
+   "hours": 12
+  },
+  {
+   "key": "student-results",
+   "careers": [
+    "data-analyst",
+    "statistical-assistant",
+    "university-lecturer"
+   ],
+   "title": "Student results analysis",
+   "summary": "Compare pass rates across subjects and years from published board results, and present three clear findings.",
+   "skills": [
+    "excel",
+    "statistics",
+    "data-visualisation"
+   ],
+   "hours": 8
+  },
+  {
+   "key": "job-post-tracker",
+   "careers": [
+    "data-analyst",
+    "data-scientist"
+   ],
+   "title": "Job post skills tracker",
+   "summary": "Collect 100 job posts for one career and chart the skills they ask for most.",
+   "skills": [
+    "python",
+    "data-cleaning",
+    "data-visualisation"
+   ],
+   "hours": 10
+  },
+  {
+   "key": "price-predictor",
+   "careers": [
+    "data-scientist"
+   ],
+   "title": "Used car price predictor",
+   "summary": "Train and compare two models that predict used car prices from public listings, and explain which features matter.",
+   "skills": [
+    "python",
+    "machine-learning",
+    "statistics"
+   ],
+   "hours": 16
+  },
+  {
+   "key": "ab-test-writeup",
+   "careers": [
+    "data-scientist",
+    "digital-marketing-specialist"
+   ],
+   "title": "A/B test analysis write-up",
+   "summary": "Analyse a public A/B test data set, test the difference for significance and write a one-page recommendation.",
+   "skills": [
+    "experiment-design",
+    "statistics",
+    "python"
+   ],
+   "hours": 8
+  },
+  {
+   "key": "library-system-requirements",
+   "careers": [
+    "ict-business-analyst",
+    "business-analyst"
+   ],
+   "title": "Requirements for a library system",
+   "summary": "Interview two users, write user stories with acceptance criteria and draw the borrowing process in BPMN.",
+   "skills": [
+    "requirements-gathering",
+    "process-modelling",
+    "report-writing"
+   ],
+   "hours": 10
+  },
+  {
+   "key": "clinic-database",
+   "careers": [
+    "database-administrator",
+    "software-developer"
+   ],
+   "title": "Clinic appointments database",
+   "summary": "Design a normalised schema, load sample data, add indexes and schedule a tested backup.",
+   "skills": [
+    "database-design",
+    "sql",
+    "database-admin"
+   ],
+   "hours": 12
+  },
+  {
+   "key": "expense-tracker-app",
+   "careers": [
+    "software-developer",
+    "web-developer"
+   ],
+   "title": "Expense tracker web app",
+   "summary": "Build a small app with sign-in, a REST API and a database, with tests and a clear README on GitHub.",
+   "skills": [
+    "programming",
+    "rest-api",
+    "git"
+   ],
+   "hours": 25
+  },
+  {
+   "key": "portfolio-site",
+   "careers": [
+    "web-developer",
+    "graphic-designer",
+    "content-writer"
+   ],
+   "title": "Personal portfolio website",
+   "summary": "A fast, responsive site that shows three of your best pieces of work, published for free.",
+   "skills": [
+    "html-css",
+    "javascript",
+    "ui-design"
+   ],
+   "hours": 12
+  },
+  {
+   "key": "prayer-times-app",
+   "careers": [
+    "mobile-app-developer"
+   ],
+   "title": "Prayer times and qibla app",
+   "summary": "A mobile app that shows daily times from a public API, works offline and follows platform design rules.",
+   "skills": [
+    "cross-platform-mobile",
+    "rest-api",
+    "ui-design"
+   ],
+   "hours": 20
+  },
+  {
+   "key": "test-suite",
+   "careers": [
+    "software-qa-engineer"
+   ],
+   "title": "Test suite for a public web app",
+   "summary": "Write test cases for a public demo shop, automate the ten most important ones and report the bugs you find.",
+   "skills": [
+    "software-testing",
+    "test-automation",
+    "report-writing"
+   ],
+   "hours": 12
+  },
+  {
+   "key": "home-lab",
+   "careers": [
+    "cyber-security-analyst",
+    "network-administrator"
+   ],
+   "title": "Home security lab",
+   "summary": "Set up two virtual machines, collect logs, simulate a failed-login attack and write an incident report.",
+   "skills": [
+    "linux",
+    "siem",
+    "incident-response"
+   ],
+   "hours": 15
+  },
+  {
+   "key": "office-network-plan",
+   "careers": [
+    "network-administrator",
+    "it-support-technician"
+   ],
+   "title": "Small office network plan",
+   "summary": "Design and simulate a network for a 20-person office in Packet Tracer, with addressing, VLANs and a firewall.",
+   "skills": [
+    "networking",
+    "network-security",
+    "troubleshooting"
+   ],
+   "hours": 10
+  },
+  {
+   "key": "brand-kit",
+   "careers": [
+    "graphic-designer",
+    "digital-marketing-specialist"
+   ],
+   "title": "Brand kit for a local business",
+   "summary": "Create a logo, colour palette, type choices and five social media templates for a real shop.",
+   "skills": [
+    "branding",
+    "adobe-illustrator",
+    "typography"
+   ],
+   "hours": 12
+  },
+  {
+   "key": "campaign-plan",
+   "careers": [
+    "digital-marketing-specialist",
+    "sales-representative"
+   ],
+   "title": "One-month social media campaign",
+   "summary": "Plan, run and report a small campaign for a student society, with reach and engagement figures.",
+   "skills": [
+    "social-media-marketing",
+    "content-writing",
+    "web-analytics"
+   ],
+   "hours": 12
+  },
+  {
+   "key": "tax-return-walkthrough",
+   "careers": [
+    "accountant"
+   ],
+   "title": "Salaried person tax return walkthrough",
+   "summary": "Prepare a worked example of an income tax return for a salaried person, with a checklist of documents.",
+   "skills": [
+    "taxation",
+    "excel",
+    "financial-reporting"
+   ],
+   "hours": 8
+  },
+  {
+   "key": "company-valuation",
+   "careers": [
+    "financial-analyst",
+    "accountant"
+   ],
+   "title": "Listed company analysis",
+   "summary": "Build a three-year financial model of a listed Pakistani company from its annual reports and value it.",
+   "skills": [
+    "financial-modelling",
+    "financial-analysis",
+    "excel"
+   ],
+   "hours": 15
+  },
+  {
+   "key": "recruitment-toolkit",
+   "careers": [
+    "hr-officer"
+   ],
+   "title": "Recruitment toolkit for a small firm",
+   "summary": "Write a job description, a scoring sheet for interviews and an onboarding checklist that follows labour law.",
+   "skills": [
+    "recruitment",
+    "labour-law",
+    "hr-management"
+   ],
+   "hours": 8
+  },
+  {
+   "key": "house-plan",
+   "careers": [
+    "civil-draughtsperson",
+    "civil-engineer"
+   ],
+   "title": "Five marla house drawings",
+   "summary": "Draw the plan, elevation and section of a small house in AutoCAD, with a bill of quantities.",
+   "skills": [
+    "autocad",
+    "technical-drawing",
+    "quantity-surveying"
+   ],
+   "hours": 15
+  },
+  {
+   "key": "solar-sizing",
+   "careers": [
+    "electrical-engineer",
+    "electrician"
+   ],
+   "title": "Home solar system sizing",
+   "summary": "Size panels, inverter and batteries for a household load profile, with a wiring diagram and safety notes.",
+   "skills": [
+    "solar-installation",
+    "power-systems",
+    "electrical-safety"
+   ],
+   "hours": 10
+  },
+  {
+   "key": "content-series",
+   "careers": [
+    "content-writer",
+    "journalist"
+   ],
+   "title": "Five-article series on one topic",
+   "summary": "Research, write and edit five linked articles, each optimised for one search phrase, published on a free blog.",
+   "skills": [
+    "content-writing",
+    "seo",
+    "editing"
+   ],
+   "hours": 12
+  },
+  {
+   "key": "lesson-unit",
+   "careers": [
+    "school-teacher",
+    "university-lecturer"
+   ],
+   "title": "Two-week teaching unit",
+   "summary": "Plan six lessons with objectives, activities and one assessment, and reflect on how you would adapt it.",
+   "skills": [
+    "lesson-planning",
+    "assessment",
+    "teaching"
+   ],
+   "hours": 10
+  },
+  {
+   "key": "urdu-faq-rag",
+   "careers": [
+    "ai-engineer",
+    "llm-engineer",
+    "forward-deployed-engineer",
+    "nlp-engineer",
+    "ai-consultant"
+   ],
+   "title": "Question answering bot for a university handbook",
+   "summary": "Index your university's handbook, answer student questions with sources, and measure how often answers are right.",
+   "skills": [
+    "rag",
+    "llm",
+    "python",
+    "vector-databases"
+   ],
+   "hours": 20
+  },
+  {
+   "key": "model-api-docker",
+   "careers": [
+    "ai-engineer",
+    "machine-learning-engineer",
+    "mlops-engineer"
+   ],
+   "title": "Serve a trained model as an API in Docker",
+   "summary": "Train a small model, serve it with FastAPI in a container, add tests and a health check, then deploy it.",
+   "skills": [
+    "mlops",
+    "docker",
+    "rest-api",
+    "machine-learning"
+   ],
+   "hours": 14
+  },
+  {
+   "key": "mlops-pipeline",
+   "careers": [
+    "mlops-engineer",
+    "machine-learning-engineer",
+    "devops-engineer"
+   ],
+   "title": "Training pipeline with tracking and CI",
+   "summary": "Track experiments, version data and models, and retrain automatically when new data arrives.",
+   "skills": [
+    "mlops",
+    "ci-cd",
+    "python",
+    "git"
+   ],
+   "hours": 20
+  },
+  {
+   "key": "agent-task-helper",
+   "careers": [
+    "ai-agent-engineer",
+    "ai-engineer",
+    "forward-deployed-engineer",
+    "ai-consultant"
+   ],
+   "title": "An agent that books and tracks study tasks",
+   "summary": "Build an agent that reads a course outline, plans weekly tasks with tool calls, and logs what it did.",
+   "skills": [
+    "ai-agents",
+    "llm",
+    "python",
+    "rest-api"
+   ],
+   "hours": 18
+  },
+  {
+   "key": "llm-eval-suite",
+   "careers": [
+    "ai-safety-evaluation-specialist",
+    "llm-engineer",
+    "prompt-engineer",
+    "ai-research-scientist"
+   ],
+   "title": "Evaluation set for a chatbot",
+   "summary": "Write 100 test questions with expected answers, run two models or prompts, and report accuracy and failure types.",
+   "skills": [
+    "llm-evaluation",
+    "llm",
+    "python",
+    "statistics"
+   ],
+   "hours": 12
+  },
+  {
+   "key": "prompt-library",
+   "careers": [
+    "prompt-engineer",
+    "ai-product-manager"
+   ],
+   "title": "Prompt library with before and after results",
+   "summary": "Improve prompts for five everyday tasks and show measured results for each version.",
+   "skills": [
+    "prompt-engineering",
+    "llm",
+    "llm-evaluation"
+   ],
+   "hours": 8
+  },
+  {
+   "key": "defect-detector",
+   "careers": [
+    "computer-vision-engineer",
+    "machine-learning-engineer",
+    "ai-research-scientist"
+   ],
+   "title": "Fabric defect detector",
+   "summary": "Label photos of fabric, train a detection model, and report precision and recall on new images.",
+   "skills": [
+    "computer-vision",
+    "deep-learning",
+    "pytorch",
+    "data-annotation"
+   ],
+   "hours": 20
+  },
+  {
+   "key": "roman-urdu-sentiment",
+   "careers": [
+    "nlp-engineer",
+    "data-scientist",
+    "ai-research-scientist"
+   ],
+   "title": "Roman Urdu review sentiment",
+   "summary": "Collect public product reviews in Roman Urdu, label a sample, and compare a classic model with a transformer.",
+   "skills": [
+    "nlp",
+    "machine-learning",
+    "python",
+    "data-annotation"
+   ],
+   "hours": 16
+  },
+  {
+   "key": "weather-pipeline",
+   "careers": [
+    "data-engineer",
+    "bi-developer"
+   ],
+   "title": "Daily weather pipeline for five cities",
+   "summary": "Load daily weather data into a small warehouse on a schedule and build a dashboard on top.",
+   "skills": [
+    "etl",
+    "sql",
+    "data-warehousing",
+    "python"
+   ],
+   "hours": 14
+  },
+  {
+   "key": "fullstack-tracker",
+   "careers": [
+    "full-stack-developer",
+    "frontend-developer",
+    "backend-developer"
+   ],
+   "title": "Internship tracker web app",
+   "summary": "Sign-in, a list of applications with stages, and an API with tests, deployed online.",
+   "skills": [
+    "javascript",
+    "react",
+    "rest-api",
+    "sql"
+   ],
+   "hours": 24
+  },
+  {
+   "key": "k8s-deploy",
+   "careers": [
+    "devops-engineer",
+    "cloud-engineer",
+    "site-reliability-engineer"
+   ],
+   "title": "Deploy a web app on Kubernetes with monitoring",
+   "summary": "Containerise an app, deploy it with infrastructure as code, and add dashboards and alerts.",
+   "skills": [
+    "kubernetes",
+    "docker",
+    "infrastructure-as-code",
+    "monitoring"
+   ],
+   "hours": 18
+  },
+  {
+   "key": "home-lab-soc",
+   "careers": [
+    "soc-analyst",
+    "cyber-security-analyst",
+    "penetration-tester"
+   ],
+   "title": "Home security lab with alerts",
+   "summary": "Run a free SIEM on a virtual machine, simulate common attacks, and write incident reports.",
+   "skills": [
+    "siem",
+    "incident-response",
+    "networking",
+    "linux"
+   ],
+   "hours": 16
+  },
+  {
+   "key": "mobile-game",
+   "careers": [
+    "game-developer",
+    "ar-vr-developer"
+   ],
+   "title": "Small mobile game with a leaderboard",
+   "summary": "Build a short 2D game, test it with ten players, and publish a playable build.",
+   "skills": [
+    "game-engines",
+    "csharp",
+    "programming"
+   ],
+   "hours": 24
+  },
+  {
+   "key": "iot-air-monitor",
+   "careers": [
+    "iot-engineer",
+    "embedded-systems-engineer",
+    "robotics-engineer"
+   ],
+   "title": "Classroom air quality monitor",
+   "summary": "Read a low-cost sensor with a microcontroller, send readings online and show alerts on a dashboard.",
+   "skills": [
+    "iot",
+    "embedded-systems",
+    "cpp",
+    "networking"
+   ],
+   "hours": 16
+  },
+  {
+   "key": "ux-case-study",
+   "careers": [
+    "ui-ux-designer",
+    "product-manager",
+    "ai-product-manager"
+   ],
+   "title": "UX case study of a local app",
+   "summary": "Interview five users of a popular local app, find three problems, prototype fixes and test them.",
+   "skills": [
+    "ux-research",
+    "ui-design",
+    "presenting"
+   ],
+   "hours": 14
+  },
+  {
+   "key": "annotation-sprint",
+   "careers": [
+    "data-annotator-ai-trainer"
+   ],
+   "title": "Annotation sprint with a quality report",
+   "summary": "Label 500 items with written guidelines, check agreement with a friend, and report accuracy and speed.",
+   "skills": [
+    "data-annotation",
+    "attention-to-detail"
+   ],
+   "hours": 8
+  },
+  {
+   "key": "api-docs-rewrite",
+   "careers": [
+    "technical-writer"
+   ],
+   "title": "Rewrite the docs of an open-source tool",
+   "summary": "Pick a small open-source project, rewrite its getting-started guide, and open a pull request.",
+   "skills": [
+    "technical-writing",
+    "git"
+   ],
+   "hours": 10
+  },
+  {
+   "key": "certificate-verify",
+   "careers": [
+    "blockchain-developer"
+   ],
+   "title": "Degree certificate check on a test network",
+   "summary": "Write a smart contract that stores certificate fingerprints, build a small page to verify one, and test it on a free test network.",
+   "skills": [
+    "blockchain",
+    "javascript",
+    "git"
+   ],
+   "hours": 16
+  },
+  {
+   "key": "cloud-landing-zone",
+   "careers": [
+    "cloud-solutions-architect",
+    "cloud-security-engineer",
+    "cloud-engineer"
+   ],
+   "title": "Secure cloud setup for a small startup",
+   "summary": "Design accounts, networks and access rules with infrastructure as code on a free tier, then write a one-page architecture note.",
+   "skills": [
+    "cloud",
+    "cloud-security",
+    "infrastructure-as-code",
+    "system-design"
+   ],
+   "hours": 16
+  },
+  {
+   "key": "server-hardening",
+   "careers": [
+    "systems-administrator",
+    "it-auditor",
+    "cyber-security-analyst"
+   ],
+   "title": "Harden and audit a Linux server",
+   "summary": "Set up a server, apply a public hardening checklist with scripts, and write an audit report of what passed and failed.",
+   "skills": [
+    "linux",
+    "shell-scripting",
+    "it-governance",
+    "cybersecurity"
+   ],
+   "hours": 12
+  },
+  {
+   "key": "erp-shop",
+   "careers": [
+    "erp-consultant",
+    "it-project-manager",
+    "business-analyst"
+   ],
+   "title": "Free ERP set-up for a small shop",
+   "summary": "Gather requirements from a local shop, configure inventory and sales in a free ERP, and run a short training session.",
+   "skills": [
+    "erp-systems",
+    "requirements-gathering",
+    "business-analysis"
+   ],
+   "hours": 14
+  },
+  {
+   "key": "genai-brand-studio",
+   "careers": [
+    "generative-ai-engineer",
+    "ai-engineer"
+   ],
+   "title": "Product photo and caption studio for a small shop",
+   "summary": "Generate product images and captions from a short brief, with a review step before anything is published.",
+   "skills": [
+    "generative-ai",
+    "diffusion-models",
+    "prompt-engineering"
+   ],
+   "hours": 16
+  },
+  {
+   "key": "urdu-finetune",
+   "careers": [
+    "generative-ai-engineer",
+    "llm-engineer",
+    "applied-scientist"
+   ],
+   "title": "Fine-tune a small model on Urdu customer questions",
+   "summary": "Fine-tune an open model with LoRA on a small, labelled set of Urdu and Roman Urdu questions, and compare it with prompting alone.",
+   "skills": [
+    "fine-tuning",
+    "hugging-face",
+    "llm-evaluation"
+   ],
+   "hours": 24
+  },
+  {
+   "key": "churn-baseline",
+   "careers": [
+    "applied-scientist",
+    "data-scientist"
+   ],
+   "title": "Customer churn model with fair baselines",
+   "summary": "Predict which customers will leave, compare a simple baseline with gradient boosting, and explain the result in one page.",
+   "skills": [
+    "scikit-learn",
+    "gradient-boosting",
+    "experiment-design"
+   ],
+   "hours": 14
+  },
+  {
+   "key": "helpdesk-architecture",
+   "careers": [
+    "ai-solutions-architect",
+    "forward-deployed-engineer"
+   ],
+   "title": "Architecture for a university help desk assistant",
+   "summary": "Design the full system for an assistant that answers student questions: data flow, model choice, cloud services, security and monthly cost.",
+   "skills": [
+    "system-design",
+    "cloud-ai-services",
+    "rag"
+   ],
+   "hours": 10
+  },
+  {
+   "key": "mini-ml-platform",
+   "careers": [
+    "ml-platform-engineer",
+    "mlops-engineer"
+   ],
+   "title": "A small ML platform on your laptop",
+   "summary": "Track experiments, register the best model and serve it on a local Kubernetes cluster with monitoring.",
+   "skills": [
+    "experiment-tracking",
+    "model-serving",
+    "kubernetes"
+   ],
+   "hours": 20
+  },
+  {
+   "key": "clinic-assistant",
+   "careers": [
+    "conversational-ai-engineer",
+    "ai-agent-engineer"
+   ],
+   "title": "Appointment assistant for a local clinic",
+   "summary": "Build a chat assistant that answers clinic questions from its own information and books appointments through a tool, handing over to staff when unsure.",
+   "skills": [
+    "conversational-ai",
+    "tool-calling",
+    "rag"
+   ],
+   "hours": 18
+  },
+  {
+   "key": "urdu-asr-benchmark",
+   "careers": [
+    "speech-ml-engineer"
+   ],
+   "title": "Urdu speech-to-text test set and model comparison",
+   "summary": "Record and transcribe a small Urdu test set with different accents, then compare open speech models by word error rate.",
+   "skills": [
+    "speech-ai",
+    "fine-tuning",
+    "python"
+   ],
+   "hours": 20
+  },
+  {
+   "key": "course-recommender",
+   "careers": [
+    "recommender-systems-engineer",
+    "data-scientist"
+   ],
+   "title": "Course recommender for university students",
+   "summary": "Recommend elective courses from past enrolments and course descriptions, and test it against a simple popularity baseline.",
+   "skills": [
+    "recommender-systems",
+    "embeddings",
+    "experiment-design"
+   ],
+   "hours": 16
+  },
+  {
+   "key": "ai-policy-pack",
+   "careers": [
+    "ai-governance-specialist",
+    "ai-product-manager"
+   ],
+   "title": "AI use policy and risk register for a small company",
+   "summary": "Write a short AI use policy, a risk register for three AI tools the company uses, and an approval checklist.",
+   "skills": [
+    "ai-governance",
+    "responsible-ai",
+    "report-writing"
+   ],
+   "hours": 10
+  },
+  {
+   "key": "chatbot-red-team",
+   "careers": [
+    "ai-security-specialist",
+    "ai-safety-evaluation-specialist"
+   ],
+   "title": "Red team report on a demo chatbot",
+   "summary": "Attack a demo chatbot you built with prompt injection and data leak tests, then add guardrails and show the before and after results.",
+   "skills": [
+    "ai-security",
+    "guardrails",
+    "llm-evaluation"
+   ],
+   "hours": 12
+  },
+  {
+   "key": "transport-data-brief",
+   "careers": [
+    "data-product-manager",
+    "product-manager"
+   ],
+   "title": "Data product brief for a city transport dashboard",
+   "summary": "Interview a few likely users, define the key metrics and data quality rules, and write a product brief with a first release plan.",
+   "skills": [
+    "product-management",
+    "business-metrics",
+    "data-governance"
+   ],
+   "hours": 8
+  },
+  {
+   "key": "shop-dbt-project",
+   "careers": [
+    "analytics-engineer",
+    "bi-developer",
+    "data-engineer"
+   ],
+   "title": "dbt project for an online shop’s sales data",
+   "summary": "Model raw orders, customers and products into clean, tested tables with dbt, and document the metrics.",
+   "skills": [
+    "dbt",
+    "data-modelling",
+    "sql"
+   ],
+   "hours": 14
+  }
+ ]
+}

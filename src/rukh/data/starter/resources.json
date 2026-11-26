@@ -1,0 +1,1382 @@
+{
+ "version": "2026.10.15",
+ "description": "Hand-picked free learning resources, one or more per skill. Hours are rough estimates for the basics. Administrators can add, edit, deactivate and link-check resources in the admin console. Skills without an entry get search links, labelled as not reviewed.",
+ "resources": [
+  {
+   "key": "sqlbolt",
+   "skill": "sql",
+   "title": "Interactive SQL lessons",
+   "provider": "SQLBolt",
+   "url": "https://sqlbolt.com/",
+   "kind": "practice",
+   "hours": 5
+  },
+  {
+   "key": "khan-sql",
+   "skill": "sql",
+   "title": "Intro to SQL: querying and managing data",
+   "provider": "Khan Academy",
+   "url": "https://www.khanacademy.org/computing/computer-programming/sql",
+   "kind": "course",
+   "hours": 6
+  },
+  {
+   "key": "python-tutorial",
+   "skill": "python",
+   "title": "The Python Tutorial",
+   "provider": "Python.org",
+   "url": "https://docs.python.org/3/tutorial/",
+   "kind": "docs",
+   "hours": 10
+  },
+  {
+   "key": "kaggle-python",
+   "skill": "python",
+   "title": "Python",
+   "provider": "Kaggle Learn",
+   "url": "https://www.kaggle.com/learn/python",
+   "kind": "course",
+   "hours": 5
+  },
+  {
+   "key": "w3-excel",
+   "skill": "excel",
+   "title": "Excel tutorial",
+   "provider": "W3Schools",
+   "url": "https://www.w3schools.com/excel/",
+   "kind": "course",
+   "hours": 4
+  },
+  {
+   "key": "ms-excel-help",
+   "skill": "excel",
+   "title": "Excel help and learning",
+   "provider": "Microsoft Support",
+   "url": "https://support.microsoft.com/en-us/excel",
+   "kind": "docs",
+   "hours": 3
+  },
+  {
+   "key": "ms-power-bi",
+   "skill": "power-bi",
+   "title": "Power BI documentation and training",
+   "provider": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/en-us/power-bi/",
+   "kind": "course",
+   "hours": 8
+  },
+  {
+   "key": "tableau-training",
+   "skill": "tableau",
+   "title": "Free training videos",
+   "provider": "Tableau",
+   "url": "https://www.tableau.com/learn/training",
+   "kind": "video",
+   "hours": 6
+  },
+  {
+   "key": "kaggle-dataviz",
+   "skill": "data-visualisation",
+   "title": "Data Visualization",
+   "provider": "Kaggle Learn",
+   "url": "https://www.kaggle.com/learn/data-visualization",
+   "kind": "course",
+   "hours": 4
+  },
+  {
+   "key": "kaggle-cleaning",
+   "skill": "data-cleaning",
+   "title": "Data Cleaning",
+   "provider": "Kaggle Learn",
+   "url": "https://www.kaggle.com/learn/data-cleaning",
+   "kind": "course",
+   "hours": 4
+  },
+  {
+   "key": "kaggle-pandas",
+   "skill": "data-cleaning",
+   "title": "Pandas",
+   "provider": "Kaggle Learn",
+   "url": "https://www.kaggle.com/learn/pandas",
+   "kind": "course",
+   "hours": 4
+  },
+  {
+   "key": "khan-stats",
+   "skill": "statistics",
+   "title": "Statistics and probability",
+   "provider": "Khan Academy",
+   "url": "https://www.khanacademy.org/math/statistics-probability",
+   "kind": "course",
+   "hours": 20
+  },
+  {
+   "key": "kaggle-learn",
+   "skill": "data-analysis",
+   "title": "Free micro-courses in data analysis",
+   "provider": "Kaggle Learn",
+   "url": "https://www.kaggle.com/learn",
+   "kind": "course",
+   "hours": 8
+  },
+  {
+   "key": "kaggle-ml",
+   "skill": "machine-learning",
+   "title": "Intro to Machine Learning",
+   "provider": "Kaggle Learn",
+   "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+   "kind": "course",
+   "hours": 3
+  },
+  {
+   "key": "google-mlcc",
+   "skill": "machine-learning",
+   "title": "Machine Learning Crash Course",
+   "provider": "Google for Developers",
+   "url": "https://developers.google.com/machine-learning/crash-course",
+   "kind": "course",
+   "hours": 15
+  },
+  {
+   "key": "kaggle-dl",
+   "skill": "deep-learning",
+   "title": "Intro to Deep Learning",
+   "provider": "Kaggle Learn",
+   "url": "https://www.kaggle.com/learn/intro-to-deep-learning",
+   "kind": "course",
+   "hours": 4
+  },
+  {
+   "key": "khan-significance",
+   "skill": "experiment-design",
+   "title": "Significance tests",
+   "provider": "Khan Academy",
+   "url": "https://www.khanacademy.org/math/statistics-probability/significance-tests-one-sample",
+   "kind": "course",
+   "hours": 6
+  },
+  {
+   "key": "r4ds",
+   "skill": "r-programming",
+   "title": "R for Data Science (free book)",
+   "provider": "Hadley Wickham and others",
+   "url": "https://r4ds.hadley.nz/",
+   "kind": "docs",
+   "hours": 15
+  },
+  {
+   "key": "pro-git",
+   "skill": "git",
+   "title": "Pro Git (free book)",
+   "provider": "git-scm.com",
+   "url": "https://git-scm.com/book/en/v2",
+   "kind": "docs",
+   "hours": 6
+  },
+  {
+   "key": "cs50x",
+   "skill": "programming",
+   "title": "CS50x: Introduction to Computer Science",
+   "provider": "Harvard University",
+   "url": "https://cs50.harvard.edu/x/",
+   "kind": "course",
+   "hours": 60
+  },
+  {
+   "key": "python-classes",
+   "skill": "oop",
+   "title": "Classes, from the Python Tutorial",
+   "provider": "Python.org",
+   "url": "https://docs.python.org/3/tutorial/classes.html",
+   "kind": "docs",
+   "hours": 3
+  },
+  {
+   "key": "open-data-structures",
+   "skill": "data-structures",
+   "title": "Open Data Structures (free book)",
+   "provider": "Pat Morin",
+   "url": "https://opendatastructures.org/",
+   "kind": "docs",
+   "hours": 20
+  },
+  {
+   "key": "dev-java",
+   "skill": "java",
+   "title": "Learn Java",
+   "provider": "dev.java",
+   "url": "https://dev.java/learn/",
+   "kind": "docs",
+   "hours": 20
+  },
+  {
+   "key": "ms-csharp",
+   "skill": "csharp",
+   "title": "C# documentation and tutorials",
+   "provider": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/en-us/dotnet/csharp/",
+   "kind": "docs",
+   "hours": 20
+  },
+  {
+   "key": "mdn-learn",
+   "skill": "html-css",
+   "title": "Learn web development",
+   "provider": "MDN Web Docs",
+   "url": "https://developer.mozilla.org/en-US/docs/Learn",
+   "kind": "course",
+   "hours": 20
+  },
+  {
+   "key": "freecodecamp",
+   "skill": "html-css",
+   "title": "Responsive web design and more",
+   "provider": "freeCodeCamp",
+   "url": "https://www.freecodecamp.org/learn",
+   "kind": "practice",
+   "hours": 30
+  },
+  {
+   "key": "javascript-info",
+   "skill": "javascript",
+   "title": "The Modern JavaScript Tutorial",
+   "provider": "javascript.info",
+   "url": "https://javascript.info/",
+   "kind": "docs",
+   "hours": 20
+  },
+  {
+   "key": "react-learn",
+   "skill": "react",
+   "title": "Learn React",
+   "provider": "react.dev",
+   "url": "https://react.dev/learn",
+   "kind": "docs",
+   "hours": 10
+  },
+  {
+   "key": "node-learn",
+   "skill": "nodejs",
+   "title": "Learn Node.js",
+   "provider": "nodejs.org",
+   "url": "https://nodejs.org/en/learn",
+   "kind": "docs",
+   "hours": 8
+  },
+  {
+   "key": "fastapi-tutorial",
+   "skill": "rest-api",
+   "title": "FastAPI tutorial: build a REST API in Python",
+   "provider": "FastAPI",
+   "url": "https://fastapi.tiangolo.com/tutorial/",
+   "kind": "docs",
+   "hours": 6
+  },
+  {
+   "key": "flutter-docs",
+   "skill": "cross-platform-mobile",
+   "title": "Flutter documentation and codelabs",
+   "provider": "Flutter",
+   "url": "https://docs.flutter.dev/",
+   "kind": "docs",
+   "hours": 15
+  },
+  {
+   "key": "android-compose",
+   "skill": "android",
+   "title": "Android Basics with Compose",
+   "provider": "Android Developers",
+   "url": "https://developer.android.com/courses/android-basics-compose/course",
+   "kind": "course",
+   "hours": 30
+  },
+  {
+   "key": "selenium-docs",
+   "skill": "test-automation",
+   "title": "Selenium documentation",
+   "provider": "Selenium",
+   "url": "https://www.selenium.dev/documentation/",
+   "kind": "docs",
+   "hours": 6
+  },
+  {
+   "key": "playwright-python",
+   "skill": "test-automation",
+   "title": "Playwright for Python",
+   "provider": "Playwright",
+   "url": "https://playwright.dev/python/docs/intro",
+   "kind": "docs",
+   "hours": 5
+  },
+  {
+   "key": "scrum-guide",
+   "skill": "agile",
+   "title": "The Scrum Guide",
+   "provider": "Scrum.org and Scrum Inc.",
+   "url": "https://scrumguides.org/scrum-guide.html",
+   "kind": "docs",
+   "hours": 2
+  },
+  {
+   "key": "tlcl",
+   "skill": "linux",
+   "title": "The Linux Command Line (free book)",
+   "provider": "LinuxCommand.org",
+   "url": "https://linuxcommand.org/tlcl.php",
+   "kind": "docs",
+   "hours": 12
+  },
+  {
+   "key": "aws-skill-builder",
+   "skill": "cloud",
+   "title": "Free cloud fundamentals courses",
+   "provider": "AWS Skill Builder",
+   "url": "https://skillbuilder.aws/",
+   "kind": "course",
+   "hours": 8
+  },
+  {
+   "key": "docker-get-started",
+   "skill": "docker",
+   "title": "Get started with Docker",
+   "provider": "Docker Docs",
+   "url": "https://docs.docker.com/get-started/",
+   "kind": "docs",
+   "hours": 4
+  },
+  {
+   "key": "postgres-tutorial",
+   "skill": "database-design",
+   "title": "PostgreSQL tutorial",
+   "provider": "PostgreSQL",
+   "url": "https://www.postgresql.org/docs/current/tutorial.html",
+   "kind": "docs",
+   "hours": 6
+  },
+  {
+   "key": "postgres-admin",
+   "skill": "database-admin",
+   "title": "Server administration guide",
+   "provider": "PostgreSQL",
+   "url": "https://www.postgresql.org/docs/current/admin.html",
+   "kind": "docs",
+   "hours": 10
+  },
+  {
+   "key": "use-the-index",
+   "skill": "performance-tuning",
+   "title": "Use The Index, Luke: SQL indexing and tuning",
+   "provider": "Markus Winand",
+   "url": "https://use-the-index-luke.com/",
+   "kind": "docs",
+   "hours": 8
+  },
+  {
+   "key": "owasp-top-ten",
+   "skill": "database-security",
+   "title": "OWASP Top 10 web application risks",
+   "provider": "OWASP",
+   "url": "https://owasp.org/www-project-top-ten/",
+   "kind": "docs",
+   "hours": 3
+  },
+  {
+   "key": "netacad-networking",
+   "skill": "networking",
+   "title": "Networking courses",
+   "provider": "Cisco Networking Academy",
+   "url": "https://www.netacad.com/",
+   "kind": "course",
+   "hours": 20
+  },
+  {
+   "key": "netacad-security",
+   "skill": "cybersecurity",
+   "title": "Introduction to Cybersecurity",
+   "provider": "Cisco Networking Academy",
+   "url": "https://www.netacad.com/",
+   "kind": "course",
+   "hours": 15
+  },
+  {
+   "key": "tryhackme",
+   "skill": "ethical-hacking",
+   "title": "Free hands-on security rooms",
+   "provider": "TryHackMe",
+   "url": "https://tryhackme.com/",
+   "kind": "practice",
+   "hours": 10
+  },
+  {
+   "key": "cisco-network-defense",
+   "skill": "network-security",
+   "title": "Network Defense",
+   "provider": "Cisco Networking Academy",
+   "url": "https://www.netacad.com/courses/network-defense",
+   "kind": "course",
+   "hours": 27
+  },
+  {
+   "key": "canva-design-school",
+   "skill": "graphic-design",
+   "title": "Design School",
+   "provider": "Canva",
+   "url": "https://www.canva.com/designschool/",
+   "kind": "course",
+   "hours": 6
+  },
+  {
+   "key": "digiskills-graphic",
+   "skill": "graphic-design",
+   "title": "Graphic Design course (batches open a few times a year)",
+   "provider": "DigiSkills.pk",
+   "url": "https://digiskills.pk/",
+   "kind": "course",
+   "hours": 30,
+   "pakistan": true
+  },
+  {
+   "key": "adobe-photoshop",
+   "skill": "adobe-photoshop",
+   "title": "Photoshop tutorials",
+   "provider": "Adobe",
+   "url": "https://helpx.adobe.com/photoshop/tutorials.html",
+   "kind": "video",
+   "hours": 8
+  },
+  {
+   "key": "adobe-illustrator",
+   "skill": "adobe-illustrator",
+   "title": "Illustrator tutorials",
+   "provider": "Adobe",
+   "url": "https://helpx.adobe.com/illustrator/tutorials.html",
+   "kind": "video",
+   "hours": 8
+  },
+  {
+   "key": "figma-learn",
+   "skill": "ui-design",
+   "title": "Figma Learn",
+   "provider": "Figma",
+   "url": "https://help.figma.com/hc/en-us",
+   "kind": "docs",
+   "hours": 6
+  },
+  {
+   "key": "skillshop",
+   "skill": "digital-marketing",
+   "title": "Google Skillshop courses",
+   "provider": "Google",
+   "url": "https://skillshop.withgoogle.com/",
+   "kind": "course",
+   "hours": 8
+  },
+  {
+   "key": "digiskills-marketing",
+   "skill": "digital-marketing",
+   "title": "Digital Marketing course (batches open a few times a year)",
+   "provider": "DigiSkills.pk",
+   "url": "https://digiskills.pk/",
+   "kind": "course",
+   "hours": 30,
+   "pakistan": true
+  },
+  {
+   "key": "hubspot-academy",
+   "skill": "email-marketing",
+   "title": "Free marketing courses",
+   "provider": "HubSpot Academy",
+   "url": "https://academy.hubspot.com/",
+   "kind": "course",
+   "hours": 6
+  },
+  {
+   "key": "google-seo-guide",
+   "skill": "seo",
+   "title": "SEO Starter Guide",
+   "provider": "Google Search Central",
+   "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+   "kind": "docs",
+   "hours": 3
+  },
+  {
+   "key": "meta-blueprint",
+   "skill": "social-media-marketing",
+   "title": "Meta Blueprint free courses",
+   "provider": "Meta",
+   "url": "https://www.facebook.com/business/learn",
+   "kind": "course",
+   "hours": 6
+  },
+  {
+   "key": "skillshop-ads",
+   "skill": "google-ads",
+   "title": "Google Ads training",
+   "provider": "Google Skillshop",
+   "url": "https://skillshop.withgoogle.com/",
+   "kind": "course",
+   "hours": 6
+  },
+  {
+   "key": "skillshop-analytics",
+   "skill": "web-analytics",
+   "title": "Google Analytics training",
+   "provider": "Google Skillshop",
+   "url": "https://skillshop.withgoogle.com/",
+   "kind": "course",
+   "hours": 5
+  },
+  {
+   "key": "hubspot-content-marketing",
+   "skill": "content-writing",
+   "title": "Content Marketing Certification Course",
+   "provider": "HubSpot Academy",
+   "url": "https://academy.hubspot.com/content-marketing-training",
+   "kind": "course",
+   "hours": 8.5
+  },
+  {
+   "key": "digiskills-freelancing",
+   "skill": "freelancing",
+   "title": "Freelancing course (batches open a few times a year)",
+   "provider": "DigiSkills.pk",
+   "url": "https://digiskills.pk/",
+   "kind": "course",
+   "hours": 20,
+   "pakistan": true
+  },
+  {
+   "key": "digiskills-wordpress",
+   "skill": "wordpress",
+   "title": "WordPress course (batches open a few times a year)",
+   "provider": "DigiSkills.pk",
+   "url": "https://digiskills.pk/",
+   "kind": "course",
+   "hours": 20,
+   "pakistan": true
+  },
+  {
+   "key": "openstax-accounting",
+   "skill": "accounting",
+   "title": "Principles of Accounting, Volume 1 (free book)",
+   "provider": "OpenStax",
+   "url": "https://openstax.org/details/books/principles-financial-accounting",
+   "kind": "docs",
+   "hours": 25
+  },
+  {
+   "key": "openstax-accounting-reporting",
+   "skill": "financial-reporting",
+   "title": "Principles of Accounting, Volume 1 (free book)",
+   "provider": "OpenStax",
+   "url": "https://openstax.org/details/books/principles-financial-accounting",
+   "kind": "docs",
+   "hours": 15
+  },
+  {
+   "key": "fbr-pakistan",
+   "skill": "taxation",
+   "title": "Tax laws, guides and forms",
+   "provider": "Federal Board of Revenue",
+   "url": "https://www.fbr.gov.pk/",
+   "kind": "docs",
+   "hours": 6,
+   "pakistan": true
+  },
+  {
+   "key": "digiskills-quickbooks",
+   "skill": "accounting-software",
+   "title": "QuickBooks course (batches open a few times a year)",
+   "provider": "DigiSkills.pk",
+   "url": "https://digiskills.pk/",
+   "kind": "course",
+   "hours": 20,
+   "pakistan": true
+  },
+  {
+   "key": "khan-finance",
+   "skill": "financial-analysis",
+   "title": "Finance and capital markets",
+   "provider": "Khan Academy",
+   "url": "https://www.khanacademy.org/economics-finance-domain/core-finance",
+   "kind": "course",
+   "hours": 15
+  },
+  {
+   "key": "khan-macro",
+   "skill": "economics",
+   "title": "Macroeconomics",
+   "provider": "Khan Academy",
+   "url": "https://www.khanacademy.org/economics-finance-domain/macroeconomics",
+   "kind": "course",
+   "hours": 15
+  },
+  {
+   "key": "econometrics-r",
+   "skill": "econometrics",
+   "title": "Introduction to Econometrics with R (free book)",
+   "provider": "Hanck and others",
+   "url": "https://www.econometrics-with-r.org/",
+   "kind": "docs",
+   "hours": 20
+  },
+  {
+   "key": "pmi-kickoff",
+   "skill": "project-management",
+   "title": "KICKOFF: project management basics",
+   "provider": "Project Management Institute (PMI)",
+   "url": "https://www.pmi.org/kickoff",
+   "kind": "course",
+   "hours": 1
+  },
+  {
+   "key": "british-council",
+   "skill": "english-communication",
+   "title": "LearnEnglish",
+   "provider": "British Council",
+   "url": "https://learnenglish.britishcouncil.org/",
+   "kind": "practice",
+   "hours": 20
+  },
+  {
+   "key": "autodesk-learn",
+   "skill": "autocad",
+   "title": "Autodesk learning and tutorials",
+   "provider": "Autodesk",
+   "url": "https://www.autodesk.com/learn",
+   "kind": "course",
+   "hours": 15
+  },
+  {
+   "key": "openwho-ipc",
+   "skill": "infection-control",
+   "title": "Infection prevention and control courses",
+   "provider": "OpenWHO (World Health Organization)",
+   "url": "https://openwho.org/",
+   "kind": "course",
+   "hours": 4
+  },
+  {
+   "key": "openlearn-teaching",
+   "skill": "teaching",
+   "title": "Free courses in education and teaching",
+   "provider": "OpenLearn (The Open University)",
+   "url": "https://www.open.edu/openlearn/",
+   "kind": "course",
+   "hours": 10
+  },
+  {
+   "key": "openlearn-research",
+   "skill": "research-methods",
+   "title": "Free courses on research skills",
+   "provider": "OpenLearn (The Open University)",
+   "url": "https://www.open.edu/openlearn/",
+   "kind": "course",
+   "hours": 10
+  },
+  {
+   "key": "pakistan-code",
+   "skill": "legal-research",
+   "title": "Federal laws of Pakistan",
+   "provider": "Pakistan Code",
+   "url": "https://pakistancode.gov.pk/",
+   "kind": "docs",
+   "hours": 6,
+   "pakistan": true
+  },
+  {
+   "key": "fao-elearning",
+   "skill": "crop-management",
+   "title": "Free agriculture courses",
+   "provider": "FAO eLearning Academy",
+   "url": "https://elearning.fao.org/",
+   "kind": "course",
+   "hours": 10
+  },
+  {
+   "key": "navttc",
+   "skill": "electrical-wiring",
+   "title": "Vocational training programmes",
+   "provider": "NAVTTC",
+   "url": "https://navttc.gov.pk/",
+   "kind": "course",
+   "hours": 40,
+   "pakistan": true
+  },
+  {
+   "key": "pytorch-basics",
+   "skill": "pytorch",
+   "title": "Learn the Basics",
+   "provider": "PyTorch Tutorials",
+   "url": "https://pytorch.org/tutorials/beginner/basics/intro.html",
+   "kind": "docs",
+   "hours": 6
+  },
+  {
+   "key": "tensorflow-tutorials",
+   "skill": "tensorflow",
+   "title": "TensorFlow tutorials",
+   "provider": "TensorFlow",
+   "url": "https://www.tensorflow.org/tutorials",
+   "kind": "docs",
+   "hours": 8
+  },
+  {
+   "key": "kaggle-cv",
+   "skill": "computer-vision",
+   "title": "Computer Vision",
+   "provider": "Kaggle Learn",
+   "url": "https://www.kaggle.com/learn/computer-vision",
+   "kind": "course",
+   "hours": 4
+  },
+  {
+   "key": "spacy-course",
+   "skill": "nlp",
+   "title": "Advanced NLP with spaCy",
+   "provider": "spaCy",
+   "url": "https://course.spacy.io/en/",
+   "kind": "course",
+   "hours": 6
+  },
+  {
+   "key": "hf-llm-course",
+   "skill": "llm",
+   "title": "LLM Course",
+   "provider": "Hugging Face",
+   "url": "https://huggingface.co/learn/llm-course",
+   "kind": "course",
+   "hours": 20
+  },
+  {
+   "key": "hf-advanced-rag",
+   "skill": "rag",
+   "title": "Advanced RAG on Hugging Face documentation",
+   "provider": "Hugging Face Cookbook",
+   "url": "https://huggingface.co/learn/cookbook/advanced_rag",
+   "kind": "practice",
+   "hours": 4
+  },
+  {
+   "key": "prompting-guide",
+   "skill": "prompt-engineering",
+   "title": "Prompt Engineering Guide",
+   "provider": "DAIR.AI",
+   "url": "https://www.promptingguide.ai/",
+   "kind": "docs",
+   "hours": 5
+  },
+  {
+   "key": "hf-agents-course",
+   "skill": "ai-agents",
+   "title": "AI Agents Course",
+   "provider": "Hugging Face",
+   "url": "https://huggingface.co/learn/agents-course",
+   "kind": "course",
+   "hours": 15
+  },
+  {
+   "key": "pinecone-learn",
+   "skill": "vector-databases",
+   "title": "Vector databases and RAG articles",
+   "provider": "Pinecone Learn",
+   "url": "https://www.pinecone.io/learn/",
+   "kind": "docs",
+   "hours": 4
+  },
+  {
+   "key": "made-with-ml",
+   "skill": "mlops",
+   "title": "Made With ML",
+   "provider": "Made With ML",
+   "url": "https://madewithml.com/",
+   "kind": "course",
+   "hours": 20
+  },
+  {
+   "key": "mlops-zoomcamp",
+   "skill": "mlops",
+   "title": "MLOps Zoomcamp",
+   "provider": "DataTalks.Club",
+   "url": "https://github.com/DataTalksClub/mlops-zoomcamp",
+   "kind": "course",
+   "hours": 30
+  },
+  {
+   "key": "hf-evaluate",
+   "skill": "llm-evaluation",
+   "title": "Evaluate library guide",
+   "provider": "Hugging Face",
+   "url": "https://huggingface.co/docs/evaluate/index",
+   "kind": "docs",
+   "hours": 3
+  },
+  {
+   "key": "ethics-of-ai",
+   "skill": "responsible-ai",
+   "title": "Ethics of AI",
+   "provider": "University of Helsinki",
+   "url": "https://ethics-of-ai.mooc.fi/",
+   "kind": "course",
+   "hours": 15
+  },
+  {
+   "key": "label-studio-guide",
+   "skill": "data-annotation",
+   "title": "Label Studio guide",
+   "provider": "Label Studio",
+   "url": "https://labelstud.io/guide/",
+   "kind": "docs",
+   "hours": 3
+  },
+  {
+   "key": "mml-book",
+   "skill": "math-for-ml",
+   "title": "Mathematics for Machine Learning (free book)",
+   "provider": "Cambridge University Press",
+   "url": "https://mml-book.github.io/",
+   "kind": "docs",
+   "hours": 30
+  },
+  {
+   "key": "khan-linear-algebra",
+   "skill": "math-for-ml",
+   "title": "Linear algebra",
+   "provider": "Khan Academy",
+   "url": "https://www.khanacademy.org/math/linear-algebra",
+   "kind": "video",
+   "hours": 20
+  },
+  {
+   "key": "k8s-basics",
+   "skill": "kubernetes",
+   "title": "Kubernetes Basics",
+   "provider": "Kubernetes",
+   "url": "https://kubernetes.io/docs/tutorials/kubernetes-basics/",
+   "kind": "docs",
+   "hours": 4
+  },
+  {
+   "key": "github-actions-docs",
+   "skill": "ci-cd",
+   "title": "GitHub Actions documentation",
+   "provider": "GitHub Docs",
+   "url": "https://docs.github.com/en/actions",
+   "kind": "docs",
+   "hours": 4
+  },
+  {
+   "key": "terraform-tutorials",
+   "skill": "infrastructure-as-code",
+   "title": "Terraform tutorials",
+   "provider": "HashiCorp Developer",
+   "url": "https://developer.hashicorp.com/terraform/tutorials",
+   "kind": "course",
+   "hours": 6
+  },
+  {
+   "key": "prometheus-start",
+   "skill": "monitoring",
+   "title": "Getting started with Prometheus",
+   "provider": "Prometheus",
+   "url": "https://prometheus.io/docs/prometheus/latest/getting_started/",
+   "kind": "docs",
+   "hours": 3
+  },
+  {
+   "key": "system-design-primer",
+   "skill": "system-design",
+   "title": "The System Design Primer",
+   "provider": "Donne Martin (GitHub)",
+   "url": "https://github.com/donnemartin/system-design-primer",
+   "kind": "docs",
+   "hours": 20
+  },
+  {
+   "key": "de-zoomcamp",
+   "skill": "data-warehousing",
+   "title": "Data Engineering Zoomcamp",
+   "provider": "DataTalks.Club",
+   "url": "https://github.com/DataTalksClub/data-engineering-zoomcamp",
+   "kind": "course",
+   "hours": 40
+  },
+  {
+   "key": "ts-handbook",
+   "skill": "typescript",
+   "title": "The TypeScript Handbook",
+   "provider": "TypeScript",
+   "url": "https://www.typescriptlang.org/docs/handbook/intro.html",
+   "kind": "docs",
+   "hours": 8
+  },
+  {
+   "key": "django-tutorial",
+   "skill": "python-web",
+   "title": "Writing your first Django app",
+   "provider": "Django",
+   "url": "https://docs.djangoproject.com/en/stable/intro/tutorial01/",
+   "kind": "docs",
+   "hours": 6
+  },
+  {
+   "key": "unity-learn",
+   "skill": "game-engines",
+   "title": "Unity Learn",
+   "provider": "Unity",
+   "url": "https://learn.unity.com/",
+   "kind": "course",
+   "hours": 20
+  },
+  {
+   "key": "godot-first-2d",
+   "skill": "game-engines",
+   "title": "Your first 2D game",
+   "provider": "Godot Engine",
+   "url": "https://docs.godotengine.org/en/stable/getting_started/first_2d_game/index.html",
+   "kind": "docs",
+   "hours": 6
+  },
+  {
+   "key": "ethereum-learning",
+   "skill": "blockchain",
+   "title": "Developer learning tools",
+   "provider": "ethereum.org",
+   "url": "https://ethereum.org/en/developers/learning-tools/",
+   "kind": "docs",
+   "hours": 8
+  },
+  {
+   "key": "arcore-develop",
+   "skill": "ar-vr",
+   "title": "Build AR apps with ARCore",
+   "provider": "Google for Developers",
+   "url": "https://developers.google.com/ar/develop",
+   "kind": "docs",
+   "hours": 5
+  },
+  {
+   "key": "arduino-learn",
+   "skill": "embedded-systems",
+   "title": "Arduino learning guides",
+   "provider": "Arduino Docs",
+   "url": "https://docs.arduino.cc/learn/",
+   "kind": "docs",
+   "hours": 6
+  },
+  {
+   "key": "raspberrypi-projects",
+   "skill": "iot",
+   "title": "Raspberry Pi projects",
+   "provider": "Raspberry Pi Foundation",
+   "url": "https://projects.raspberrypi.org/en",
+   "kind": "practice",
+   "hours": 6
+  },
+  {
+   "key": "ros2-tutorials",
+   "skill": "robotics",
+   "title": "ROS 2 tutorials",
+   "provider": "Open Robotics",
+   "url": "https://docs.ros.org/en/rolling/Tutorials.html",
+   "kind": "docs",
+   "hours": 10
+  },
+  {
+   "key": "nngroup-articles",
+   "skill": "ux-research",
+   "title": "UX research articles",
+   "provider": "Nielsen Norman Group",
+   "url": "https://www.nngroup.com/articles/",
+   "kind": "docs",
+   "hours": 6
+  },
+  {
+   "key": "atlassian-pm",
+   "skill": "product-management",
+   "title": "Product management guide",
+   "provider": "Atlassian",
+   "url": "https://www.atlassian.com/agile/product-management",
+   "kind": "docs",
+   "hours": 4
+  },
+  {
+   "key": "ms-sc900",
+   "skill": "cloud-security",
+   "title": "Security, compliance and identity fundamentals",
+   "provider": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/en-us/training/paths/describe-concepts-of-security-compliance-identity/",
+   "kind": "course",
+   "hours": 4
+  },
+  {
+   "key": "nist-csf",
+   "skill": "it-governance",
+   "title": "NIST Cybersecurity Framework 2.0",
+   "provider": "NIST",
+   "url": "https://www.nist.gov/cyberframework",
+   "kind": "docs",
+   "hours": 4
+  },
+  {
+   "key": "odoo-elearning",
+   "skill": "erp-systems",
+   "title": "Odoo eLearning courses",
+   "provider": "Odoo",
+   "url": "https://www.odoo.com/slides",
+   "kind": "course",
+   "hours": 10
+  },
+  {
+   "key": "google-tech-writing",
+   "skill": "technical-writing",
+   "title": "Technical Writing courses",
+   "provider": "Google for Developers",
+   "url": "https://developers.google.com/tech-writing",
+   "kind": "course",
+   "hours": 6
+  },
+  {
+   "key": "lc-shell-scripts",
+   "skill": "shell-scripting",
+   "title": "Writing shell scripts",
+   "provider": "LinuxCommand.org",
+   "url": "https://linuxcommand.org/lc3_writing_shell_scripts.php",
+   "kind": "docs",
+   "hours": 5
+  },
+  {
+   "key": "portswigger-academy",
+   "skill": "ethical-hacking",
+   "title": "Web Security Academy",
+   "provider": "PortSwigger",
+   "url": "https://portswigger.net/web-security",
+   "kind": "practice",
+   "hours": 30
+  },
+  {
+   "key": "otw-bandit",
+   "skill": "linux",
+   "title": "Bandit wargame",
+   "provider": "OverTheWire",
+   "url": "https://overthewire.org/wargames/bandit/",
+   "kind": "practice",
+   "hours": 10
+  },
+  {
+   "key": "fastai-course",
+   "skill": "deep-learning",
+   "title": "Practical Deep Learning for Coders",
+   "provider": "fast.ai",
+   "url": "https://course.fast.ai/",
+   "kind": "course",
+   "hours": 30
+  },
+  {
+   "key": "cs50-ai",
+   "skill": "artificial-intelligence",
+   "title": "CS50's Introduction to AI with Python",
+   "provider": "Harvard CS50",
+   "url": "https://cs50.harvard.edu/ai/",
+   "kind": "course",
+   "hours": 30
+  },
+  {
+   "key": "gcsb-intro-genai",
+   "skill": "generative-ai",
+   "title": "Introduction to Generative AI",
+   "provider": "Google Cloud Skills Boost",
+   "url": "https://www.cloudskillsboost.google/course_templates/536",
+   "kind": "course",
+   "hours": 1
+  },
+  {
+   "key": "illustrated-transformer",
+   "skill": "transformers",
+   "title": "The Illustrated Transformer",
+   "provider": "Jay Alammar",
+   "url": "https://jalammar.github.io/illustrated-transformer/",
+   "kind": "docs",
+   "hours": 2
+  },
+  {
+   "key": "hf-transformers-docs",
+   "skill": "hugging-face",
+   "title": "Transformers documentation",
+   "provider": "Hugging Face",
+   "url": "https://huggingface.co/docs/transformers/index",
+   "kind": "docs",
+   "hours": 6
+  },
+  {
+   "key": "langchain-academy",
+   "skill": "langchain",
+   "title": "LangChain Academy courses",
+   "provider": "LangChain",
+   "url": "https://academy.langchain.com/",
+   "kind": "course",
+   "hours": 8
+  },
+  {
+   "key": "llamaindex-docs",
+   "skill": "llamaindex",
+   "title": "LlamaIndex documentation and starter tutorial",
+   "provider": "LlamaIndex",
+   "url": "https://docs.llamaindex.ai/",
+   "kind": "docs",
+   "hours": 5
+  },
+  {
+   "key": "mcp-docs",
+   "skill": "tool-calling",
+   "title": "Model Context Protocol documentation",
+   "provider": "Model Context Protocol",
+   "url": "https://modelcontextprotocol.io/",
+   "kind": "docs",
+   "hours": 4
+  },
+  {
+   "key": "sbert-docs",
+   "skill": "embeddings",
+   "title": "Sentence Transformers documentation",
+   "provider": "SBERT",
+   "url": "https://sbert.net/",
+   "kind": "docs",
+   "hours": 4
+  },
+  {
+   "key": "hf-peft-docs",
+   "skill": "fine-tuning",
+   "title": "PEFT: parameter-efficient fine-tuning",
+   "provider": "Hugging Face",
+   "url": "https://huggingface.co/docs/peft/index",
+   "kind": "docs",
+   "hours": 6
+  },
+  {
+   "key": "hf-trl-docs",
+   "skill": "rlhf",
+   "title": "TRL: training with human preferences",
+   "provider": "Hugging Face",
+   "url": "https://huggingface.co/docs/trl/index",
+   "kind": "docs",
+   "hours": 6
+  },
+  {
+   "key": "owasp-llm-top10",
+   "skill": "ai-security",
+   "title": "OWASP Top 10 for LLM Applications",
+   "provider": "OWASP GenAI Security Project",
+   "url": "https://genai.owasp.org/",
+   "kind": "docs",
+   "hours": 4
+  },
+  {
+   "key": "hf-diffusion-course",
+   "skill": "diffusion-models",
+   "title": "Diffusion Models Course",
+   "provider": "Hugging Face",
+   "url": "https://huggingface.co/learn/diffusion-course",
+   "kind": "course",
+   "hours": 12
+  },
+  {
+   "key": "tesseract-docs",
+   "skill": "ocr",
+   "title": "Tesseract OCR documentation",
+   "provider": "Tesseract",
+   "url": "https://tesseract-ocr.github.io/",
+   "kind": "docs",
+   "hours": 3
+  },
+  {
+   "key": "sklearn-user-guide",
+   "skill": "scikit-learn",
+   "title": "scikit-learn User Guide",
+   "provider": "scikit-learn",
+   "url": "https://scikit-learn.org/stable/user_guide.html",
+   "kind": "docs",
+   "hours": 10
+  },
+  {
+   "key": "xgboost-tutorials",
+   "skill": "gradient-boosting",
+   "title": "XGBoost tutorials",
+   "provider": "XGBoost",
+   "url": "https://xgboost.readthedocs.io/en/stable/tutorials/index.html",
+   "kind": "docs",
+   "hours": 5
+  },
+  {
+   "key": "jax-docs",
+   "skill": "jax",
+   "title": "JAX documentation and tutorials",
+   "provider": "JAX",
+   "url": "https://docs.jax.dev/en/latest/",
+   "kind": "docs",
+   "hours": 8
+  },
+  {
+   "key": "pandas-10-minutes",
+   "skill": "pandas",
+   "title": "10 minutes to pandas",
+   "provider": "pandas",
+   "url": "https://pandas.pydata.org/docs/user_guide/10min.html",
+   "kind": "docs",
+   "hours": 2
+  },
+  {
+   "key": "bentoml-docs",
+   "skill": "model-serving",
+   "title": "BentoML documentation",
+   "provider": "BentoML",
+   "url": "https://docs.bentoml.com/en/latest/",
+   "kind": "docs",
+   "hours": 5
+  },
+  {
+   "key": "vllm-docs",
+   "skill": "llm-serving",
+   "title": "vLLM documentation",
+   "provider": "vLLM",
+   "url": "https://docs.vllm.ai/",
+   "kind": "docs",
+   "hours": 5
+  },
+  {
+   "key": "onnxruntime-docs",
+   "skill": "model-optimisation",
+   "title": "ONNX Runtime documentation",
+   "provider": "ONNX Runtime",
+   "url": "https://onnxruntime.ai/docs/",
+   "kind": "docs",
+   "hours": 5
+  },
+  {
+   "key": "litert-docs",
+   "skill": "edge-ai",
+   "title": "LiteRT for on-device AI",
+   "provider": "Google AI Edge",
+   "url": "https://ai.google.dev/edge/litert",
+   "kind": "docs",
+   "hours": 5
+  },
+  {
+   "key": "mlflow-docs",
+   "skill": "experiment-tracking",
+   "title": "MLflow documentation",
+   "provider": "MLflow",
+   "url": "https://mlflow.org/docs/latest/",
+   "kind": "docs",
+   "hours": 5
+  },
+  {
+   "key": "kubeflow-pipelines",
+   "skill": "ml-pipelines",
+   "title": "Kubeflow Pipelines documentation",
+   "provider": "Kubeflow",
+   "url": "https://www.kubeflow.org/docs/components/pipelines/",
+   "kind": "docs",
+   "hours": 6
+  },
+  {
+   "key": "airflow-tutorial",
+   "skill": "workflow-orchestration",
+   "title": "Airflow tutorial",
+   "provider": "Apache Airflow",
+   "url": "https://airflow.apache.org/docs/apache-airflow/stable/tutorial/index.html",
+   "kind": "docs",
+   "hours": 5
+  },
+  {
+   "key": "spark-quick-start",
+   "skill": "spark",
+   "title": "Spark quick start",
+   "provider": "Apache Spark",
+   "url": "https://spark.apache.org/docs/latest/quick-start.html",
+   "kind": "docs",
+   "hours": 4
+  },
+  {
+   "key": "dbt-learn",
+   "skill": "dbt",
+   "title": "dbt Fundamentals and other courses",
+   "provider": "dbt Learn",
+   "url": "https://learn.getdbt.com/",
+   "kind": "course",
+   "hours": 6
+  },
+  {
+   "key": "kafka-quickstart",
+   "skill": "data-streaming",
+   "title": "Kafka quickstart",
+   "provider": "Apache Kafka",
+   "url": "https://kafka.apache.org/quickstart",
+   "kind": "docs",
+   "hours": 3
+  },
+  {
+   "key": "feast-docs",
+   "skill": "feature-stores",
+   "title": "Feast documentation",
+   "provider": "Feast",
+   "url": "https://docs.feast.dev/",
+   "kind": "docs",
+   "hours": 4
+  },
+  {
+   "key": "ms-learn-ai-900",
+   "skill": "cloud-ai-services",
+   "title": "Azure AI Fundamentals study material",
+   "provider": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/",
+   "kind": "course",
+   "hours": 10
+  },
+  {
+   "key": "cuda-guide",
+   "skill": "gpu-cuda",
+   "title": "CUDA C++ Programming Guide",
+   "provider": "NVIDIA",
+   "url": "https://docs.nvidia.com/cuda/cuda-c-programming-guide/",
+   "kind": "docs",
+   "hours": 12
+  },
+  {
+   "key": "pytorch-distributed",
+   "skill": "distributed-training",
+   "title": "Distributed training overview",
+   "provider": "PyTorch",
+   "url": "https://pytorch.org/tutorials/beginner/dist_overview.html",
+   "kind": "docs",
+   "hours": 4
+  },
+  {
+   "key": "rasa-docs",
+   "skill": "conversational-ai",
+   "title": "Rasa documentation",
+   "provider": "Rasa",
+   "url": "https://rasa.com/docs/",
+   "kind": "docs",
+   "hours": 6
+  },
+  {
+   "key": "nist-ai-rmf",
+   "skill": "ai-governance",
+   "title": "AI Risk Management Framework",
+   "provider": "NIST",
+   "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+   "kind": "docs",
+   "hours": 4
+  },
+  {
+   "key": "streamlit-docs",
+   "skill": "ai-app-prototyping",
+   "title": "Streamlit documentation",
+   "provider": "Streamlit",
+   "url": "https://docs.streamlit.io/",
+   "kind": "docs",
+   "hours": 3
+  }
+ ]
+}

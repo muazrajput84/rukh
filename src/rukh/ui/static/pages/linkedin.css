@@ -1,0 +1,49 @@
+/* Resume page: the Editor, Templates and LinkedIn tabs, the template gallery and the LinkedIn profile check. */
+
+.rz-rt-tabs { width: 360px; max-width: 100%; flex-shrink: 0; }
+.rz-rt-tabs .rz-seg__opt { height: 32px; }
+.rz-rt-bar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px 16px; margin-top: -6px; }
+@media (max-width: 720px) { .rz-rt-tabs { width: 100%; } }
+
+/* Template gallery */
+.rz-rt-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.rz-rt-card { padding: 12px; gap: 12px; transition: box-shadow 180ms ease; }
+.rz-rt-card.is-on { box-shadow: 0 0 0 2px var(--rz-tint); }
+.rz-rt-thumb { position: relative; height: 420px; overflow: hidden; border-radius: 10px; background: var(--rz-fill2); padding: 16px 16px 0 16px;
+  cursor: pointer; box-sizing: border-box; }
+.rz-rt-thumb .rz-paper { min-height: 0; pointer-events: none; -webkit-mask-image: linear-gradient(to bottom, #000 72%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 72%, transparent 100%); }
+.rz-rt-card:not(.is-on) .rz-rt-thumb:hover { background: var(--rz-hover); }
+.rz-rt-card__foot { display: flex; align-items: center; gap: 10px; padding: 0 4px 2px 4px; min-height: 36px; }
+.rz-rt-card .rz-pill > .rz-ico, .rz-li-keywords .rz-pill > .rz-ico { order: -1; }
+@media (max-width: 1100px) { .rz-rt-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 720px) {
+  .rz-rt-gallery { grid-template-columns: minmax(0, 1fr); }
+  .rz-rt-thumb { height: 340px; padding: 12px 12px 0 12px; }
+}
+
+/* LinkedIn profile check */
+.rz-li-form { gap: 16px; }
+.rz-li-area--about .q-field__native { min-height: 168px; }
+.rz-li-empty { min-height: 320px; justify-content: center; }
+.rz-li-score { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 18px; padding: 20px 22px; }
+.rz-li-ring { position: relative; width: 84px; height: 84px; flex-shrink: 0; }
+.rz-li-ring__num { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: 700; }
+.rz-li-found { gap: 4px; }
+.rz-li-rule { display: flex; align-items: flex-start; gap: 12px; padding: 10px 0; }
+.rz-li-rule + .rz-li-rule { border-top: 1px solid var(--rz-sep); }
+.rz-li-tick { position: relative; width: 20px; height: 20px; flex-shrink: 0; margin-top: 1px; border-radius: 50%; display: flex;
+  align-items: center; justify-content: center; color: #FFFFFF; }
+.rz-li-tick--ok { background: var(--rz-green); }
+.rz-li-tick--info { background: var(--rz-tint); }
+.rz-li-tick--warn { background: var(--rz-orange); }
+.rz-li-rule__head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.rz-li-rule__title { font-size: 14px; font-weight: 600; line-height: 1.35; }
+.rz-li-suggest { display: flex; flex-direction: column; gap: 4px; margin-top: 6px; padding: 9px 12px; border-radius: 10px; background: var(--rz-fill2); }
+.rz-li-suggest__label { font-size: 12px; font-weight: 600; color: var(--rz-text2); }
+.rz-li-suggest__text { font-size: 13.5px; line-height: 1.45; overflow-wrap: anywhere; }
+.rz-li-keywords { gap: 10px; }
+.rz-pill.rz-li-missing { background: var(--rz-fill); color: var(--rz-text); font-weight: 500; }
+@media (max-width: 520px) {
+  .rz-li-score { grid-template-columns: minmax(0, 1fr); justify-items: start; gap: 12px; padding: 18px; }
+}

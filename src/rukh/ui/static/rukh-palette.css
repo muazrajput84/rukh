@@ -1,0 +1,128 @@
+/* Rukh blue palette and motion. One family of blues, from navy to sky, gives sections their own colour while the
+   app stays calm and professional. Loaded after rukh.css and rukh-patterns.css, before the page stylesheets. */
+
+:root {
+  --rz-navy: #13204A;
+  --rz-navy-soft: rgba(19, 32, 74, 0.08);
+  --rz-royal: #2457D6;
+  --rz-royal-soft: rgba(36, 87, 214, 0.1);
+  --rz-blue: #0071E3;
+  --rz-blue-soft: rgba(0, 113, 227, 0.1);
+  --rz-sky: #0A84C6;
+  --rz-sky-soft: rgba(14, 165, 233, 0.12);
+  --rz-indigo: #4C51D6;
+  --rz-indigo-soft: rgba(76, 81, 214, 0.1);
+  --rz-cyan: #0B7F99;
+  --rz-cyan-soft: rgba(8, 145, 178, 0.11);
+  --rz-ice: #EEF5FF;
+  --rz-brand-gradient: linear-gradient(120deg, #13204A 0%, #2457D6 52%, #0A84C6 100%);
+  --rz-button-gradient: linear-gradient(180deg, #1A82F0 0%, #0071E3 100%);
+  --rz-avatar: linear-gradient(135deg, #2457D6 0%, #0A84C6 100%);
+  --rz-fit-strong: #1E9E5A;
+  --rz-fit-good: #0071E3;
+  --rz-fit-building: #86B4EC;
+}
+body.body--dark {
+  --rz-navy: #9DB0E3;
+  --rz-navy-soft: rgba(157, 176, 227, 0.14);
+  --rz-royal: #7EA2FF;
+  --rz-royal-soft: rgba(126, 162, 255, 0.16);
+  --rz-blue: #3D9BFF;
+  --rz-blue-soft: rgba(61, 155, 255, 0.16);
+  --rz-sky: #54C4F5;
+  --rz-sky-soft: rgba(84, 196, 245, 0.15);
+  --rz-indigo: #A3A7FF;
+  --rz-indigo-soft: rgba(163, 167, 255, 0.15);
+  --rz-cyan: #52D0E6;
+  --rz-cyan-soft: rgba(82, 208, 230, 0.14);
+  --rz-ice: #0D1424;
+  --rz-brand-gradient: linear-gradient(120deg, #0B1430 0%, #1B3D9E 55%, #0A6EA6 100%);
+  --rz-button-gradient: linear-gradient(180deg, #2E8BFF 0%, #0A84FF 100%);
+  --rz-avatar: linear-gradient(135deg, #2B4FB8 0%, #0A6EA6 100%);
+  --rz-fit-strong: #30D158;
+  --rz-fit-good: #3D9BFF;
+  --rz-fit-building: #5C7FA8;
+}
+
+/* Colour boxes for icons, in the blue family */
+.rz-box--navy { background: var(--rz-navy-soft); color: var(--rz-navy); }
+.rz-box--royal { background: var(--rz-royal-soft); color: var(--rz-royal); }
+.rz-box--sky { background: var(--rz-sky-soft); color: var(--rz-sky); }
+.rz-box--indigo { background: var(--rz-indigo-soft); color: var(--rz-indigo); }
+.rz-box--cyan { background: var(--rz-cyan-soft); color: var(--rz-cyan); }
+.rz-pill--indigo { background: var(--rz-indigo-soft); color: var(--rz-indigo); }
+.rz-pill--sky { background: var(--rz-sky-soft); color: var(--rz-sky); }
+
+/* Buttons: one light blue for every main action, with a soft depth */
+.rz-btn--primary { background: var(--rz-button-gradient); box-shadow: 0 1px 2px rgba(0, 63, 140, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.16); }
+.rz-btn--primary:hover { filter: none; box-shadow: 0 4px 12px rgba(0, 113, 227, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.16); transform: translateY(-1px); }
+.rz-btn--primary:active { transform: scale(.98); }
+
+/* Sidebar: the page you are on is marked in blue */
+.rz-nav__item { transition: background-color 160ms ease, color 160ms ease; }
+.rz-nav__item.is-active { background: var(--rz-blue-soft); color: var(--rz-accent-text); }
+body.body--dark .rz-nav__item.is-active { color: #FFFFFF; }
+.rz-nav__item > .rz-ico { transition: transform 200ms cubic-bezier(.34, 1.56, .64, 1); }
+.rz-nav__item:hover > .rz-ico { transform: scale(1.12); }
+
+/* Home: profile banner, readiness figures and application stages */
+.rz-kpiband > .rz-kpiband__item:nth-child(2) .rz-big:not(.rz-big--empty) { color: var(--rz-royal); }
+.rz-kpiband > .rz-kpiband__item:nth-child(3) .rz-big:not(.rz-big--empty) { color: var(--rz-sky); }
+.rz-kpiband > .rz-kpiband__item:nth-child(4) .rz-big:not(.rz-big--empty) { color: var(--rz-indigo); }
+.rz-kpiband > .rz-kpiband__item:nth-child(5) .rz-big:not(.rz-big--empty) { color: var(--rz-cyan); }
+.rz-kpiband__item { transition: background-color 180ms ease; border-radius: 0; }
+.rz-kpiband__item:hover { background: var(--rz-fill2); }
+.rz-home-stages > .rz-mini:nth-child(1) { background: var(--rz-blue-soft); }
+.rz-home-stages > .rz-mini:nth-child(2) { background: var(--rz-indigo-soft); }
+.rz-home-stages > .rz-mini:nth-child(3) { background: var(--rz-sky-soft); }
+.rz-home-stages > .rz-mini:nth-child(4) { background: var(--rz-royal-soft); }
+.rz-home-stages > .rz-mini:nth-child(1) .rz-num { color: var(--rz-blue); }
+.rz-home-stages > .rz-mini:nth-child(2) .rz-num { color: var(--rz-indigo); }
+.rz-home-stages > .rz-mini:nth-child(3) .rz-num { color: var(--rz-sky); }
+.rz-home-stages > .rz-mini:nth-child(4) .rz-num { color: var(--rz-royal); }
+.rz-home-ask { background: linear-gradient(135deg, var(--rz-ice) 0%, var(--rz-surface) 70%); }
+
+/* Motion. Everything here stops for reduced motion (see the rules at the end of rukh.css). */
+.rz-item { transition: background-color 160ms ease; }
+.rz-item .rz-item__box { transition: transform 220ms cubic-bezier(.34, 1.56, .64, 1); }
+.rz-item:hover .rz-item__box { transform: scale(1.08); }
+.rz-item:hover > .rz-ico:last-child { transform: translateX(3px); }
+.rz-item > .rz-ico:last-child { transition: transform 180ms ease; }
+.rz-card { transition: box-shadow 220ms ease, transform 220ms ease; }
+.rz-page > * { animation: rzIn 460ms var(--rz-ease) both; }
+.rz-page > *:nth-child(2) { animation-delay: 60ms; }
+.rz-page > *:nth-child(3) { animation-delay: 120ms; }
+.rz-page > *:nth-child(4) { animation-delay: 180ms; }
+.rz-page > *:nth-child(5) { animation-delay: 240ms; }
+.rz-page > *:nth-child(n+6) { animation-delay: 300ms; }
+.rz-fill:not(.rz-fill--orange):not(.rz-fill--green):not(.rz-fill--neutral) { background: linear-gradient(90deg, var(--rz-sky), var(--rz-blue)); }
+
+/* Empty figures stay calm and grey rather than taking a section colour */
+.rz-big--empty { color: var(--rz-text2); font-weight: 600; }
+
+/* Match Score bands, used the same way on Home, Matches and Explore:
+   strong fit (75 and above) green, good fit (50 to 74) blue, still building (below 50) light blue. */
+.rz-fill--strong { background: var(--rz-fit-strong) !important; }
+.rz-fill--good { background: linear-gradient(90deg, var(--rz-sky), var(--rz-fit-good)) !important; }
+.rz-fill--building { background: var(--rz-fit-building) !important; }
+.rz-fit--strong { color: var(--rz-fit-strong); }
+.rz-fit--good { color: var(--rz-fit-good); }
+.rz-fit--building { color: var(--rz-text2); }
+.rz-fit-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 12px; color: var(--rz-text2); }
+.rz-fit-legend > span { display: inline-flex; align-items: center; gap: 6px; }
+.rz-fit-legend i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+.rz-fit-pill--strong { background: rgba(30, 158, 90, 0.12); color: var(--rz-fit-strong); }
+.rz-fit-pill--good { background: var(--rz-blue-soft); color: var(--rz-accent-text); }
+.rz-fit-pill--building { background: var(--rz-fill); color: var(--rz-text2); }
+
+/* Best Next Skill on Matches: a suggestion, so it takes the blue family rather than a warning colour */
+.rz-whatif { background: linear-gradient(135deg, var(--rz-blue-soft) 0%, var(--rz-sky-soft) 100%); }
+.rz-whatif__badge { background: var(--rz-button-gradient); }
+.rz-whatif__kicker { font-size: 12px; font-weight: 600; color: var(--rz-accent-text); }
+.rz-dot--indigo { background: var(--rz-indigo); }
+/* Explore list scores take their fit colour too; the selected row stays white on blue. */
+.rz-career-btn__end .rz-num.rz-fit--strong { color: var(--rz-fit-strong); }
+.rz-career-btn__end .rz-num.rz-fit--good { color: var(--rz-fit-good); }
+.rz-career-btn__end .rz-num.rz-fit--building { color: var(--rz-text2); }
+/* Reasons that keep points from a Match Score stay orange in dark mode as well. */
+body.body--dark .rz-factor .rz-factor__sign.rz-factor__sign--minus { background: var(--rz-orange); border-color: var(--rz-orange); }

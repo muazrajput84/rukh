@@ -1,0 +1,136 @@
+{
+ "version": "2026.10.10",
+ "description": "Short help articles that Ask Rukh can cite, written by the Rukh team. Career facts come from the catalogue itself.",
+ "articles": [
+  {
+   "key": "match-score",
+   "title": "How the Match Score works",
+   "text": "The Match Score runs from 0 to 100 and shows how well a career fits you. It combines Skill fit (the weighted share of the career's skills you list), Interest fit (how closely your RIASEC interest scores follow the career's profile) and Education fit (your level and field against the usual entry level). By default skills count 55 percent, interests 30 percent and education 15 percent. You can move the balance between skills and interests on the Matches page. The score shows fit, not the chance of getting a job."
+  },
+  {
+   "key": "best-next-skill",
+   "title": "Best Next Skill",
+   "text": "The Best Next Skill is the missing skill that would raise a career's Match Score the most. Rukh finds it by scoring the career again with each missing skill added and keeping the one with the largest gain. You can preview the new score before you add it, and it appears first in your Roadmap."
+  },
+  {
+   "key": "interest-test",
+   "title": "The Interest Test",
+   "text": "The Interest Test has 30 statements about work activities, five for each Holland (RIASEC) area: Realistic, Investigative, Artistic, Social, Enterprising and Conventional. Your three strongest areas form your interest code. There are no right or wrong answers, and you can retake the test at any time."
+  },
+  {
+   "key": "roadmap",
+   "title": "Using the Roadmap",
+   "text": "The Roadmap turns the missing skills of your target career into steps, with free resources and a time estimate based on the hours you have each week. When you mark a learning step done, the skill is added to your profile and your matches update. The last stage covers job readiness: a portfolio project, your resume, an ATS check and interview practice."
+  },
+  {
+   "key": "ats",
+   "title": "What an ATS check does",
+   "text": "Many employers use applicant tracking systems (ATS) to read and filter resumes. Rukh's ATS Check compares your resume with a job post using six fixed rules: keyword match, parsing and format, sections, experience relevance, job title match and measurable results. It is an estimate, not any employer's own system. Add only the missing keywords you can honestly back up."
+  },
+  {
+   "key": "resume-tips",
+   "title": "Resume tips for fresh graduates",
+   "text": "Keep a fresh graduate resume to one page. Put a short summary and your skills near the top, then projects and any internships, then education. Start each bullet with an action verb and add a number where you can, such as how many records you cleaned or how much time you saved. Use one date style throughout and a simple single-column layout so tracking systems can read it."
+  },
+  {
+   "key": "cover-letter-tips",
+   "title": "Cover letter tips",
+   "text": "A good cover letter is short: three or four paragraphs. Name the role, show one or two pieces of evidence from your resume that match the job, and say why you want to work for this company. Rukh leaves gaps in square brackets where only you know the answer, such as why this company. Fill them before you send the letter."
+  },
+  {
+   "key": "interview-star",
+   "title": "Answering interview questions with STAR",
+   "text": "For questions that start with 'Tell me about a time', use the STAR method: Situation (the background), Task (what you had to do), Action (what you did yourself) and Result (what changed, with a number if possible). Aim for about one to two minutes when spoken, or 80 to 200 words when written."
+  },
+  {
+   "key": "internships-pakistan",
+   "title": "Finding internships in Pakistan",
+   "text": "Good places to look include your university's career or placement office, company career pages, LinkedIn job search with the internship filter, and government programmes when they are announced. Apply early, tailor your resume to each post with the ATS Check, and ask your teachers about industry contacts. Rukh does not list live vacancies."
+  },
+  {
+   "key": "digiskills",
+   "title": "DigiSkills.pk",
+   "text": "DigiSkills.pk is a free online training programme of the Government of Pakistan, run by the Virtual University with the Ministry of IT and Telecom. It offers courses such as Freelancing, Digital Marketing, Graphic Design and WordPress in batches that open a few times a year. Check the website for the current course list and dates."
+  },
+  {
+   "key": "navttc",
+   "title": "Technical and vocational training",
+   "text": "For skilled trades such as electrician or technician roles, the National Vocational and Technical Training Commission (NAVTTC) and the provincial technical education authorities offer training and certification. Check their websites for current programmes."
+  },
+  {
+   "key": "higher-study",
+   "title": "Master's degree or a job first",
+   "text": "For many careers in data, business and IT a bachelor's degree is the usual entry level, and a job first gives experience and helps you choose a specialisation. Some careers, such as university teaching, economics research and some psychology roles, usually need an MS or MPhil. Check the Education fit and the reasons on each career in Matches."
+  },
+  {
+   "key": "regulated",
+   "title": "Regulated professions",
+   "text": "Some professions in Pakistan are regulated and need a specific degree and registration, for example medicine, pharmacy, nursing, law and engineering. Rukh gives these careers an Education fit of 0 unless your education is in the required field, and says so in the reasons."
+  },
+  {
+   "key": "privacy",
+   "title": "Privacy in Rukh",
+   "text": "Rukh keeps your profile in its own database. Passwords are stored as Argon2 hashes. Guest sessions are deleted after 24 hours. When Ask Rukh uses a cloud AI model, names, emails, phone numbers and similar details are removed first, and Local-only mode keeps everything on the Rukh server. You can export or delete your data in Settings."
+  },
+  {
+   "key": "career-office",
+   "title": "Getting personal advice",
+   "text": "Rukh gives general guidance and can make mistakes. For personal advice about your situation, visit your university's career office or speak to a teacher you trust."
+  },
+  {
+   "key": "scholarship-fit",
+   "title": "How scholarship fit works",
+   "text": "The Scholarships page compares your study details with each programme's published rules: nationality, degree stage, English test, other tests, age and work experience. “You can apply” means you meet the published rules today. “Nearly” means one or two things you can still do, such as taking an English test or finishing your degree. “Not yet” means a rule you cannot meet now, such as needing a master's degree or several years of work. Fit says nothing about your chance of winning. Rules change every year, so confirm each one on the programme's official website before you apply. Months shown are the usual opening months, not exact dates."
+  },
+  {
+   "key": "documents-checklist",
+   "title": "Your documents checklist",
+   "text": "Documents keeps one checklist for every application: CV, transcripts, degree or final-year letter, matric and intermediate certificates, photo, medium of instruction letter, statement of purpose, motivation letter, reference letters and English test result. Academic files can be uploaded once as PDF, JPG or PNG files of up to 10 MB and reused. CNIC, passport and medical certificate are tracked by status and expiry date only: Rukh never stores copies or numbers of them. Keep your passport valid for your whole course, and remember that English test results are usually accepted for two years."
+  },
+  {
+   "key": "statement-of-purpose",
+   "title": "Writing a statement of purpose",
+   "text": "A strong statement of purpose answers five questions: what your goal is, why this subject, what you have already done, why this programme, and what you will do after you finish. Open with something specific rather than a line such as “Since childhood I have been passionate about…”. Give evidence: projects, results with numbers, tools you used. Name the right country and programme, and stay within the word limit, often 800 to 1000 words. Rukh gives feedback on your words in SOP and Letters but never writes the statement for you."
+  },
+  {
+   "key": "reference-letters",
+   "title": "Asking for reference letters",
+   "text": "Ask two teachers who know your work, such as your final year project supervisor, at least six weeks before the deadline. Send each a short, polite request with the programmes and their usual months, and a one-page summary of your degree, CGPA, projects and the points they may mention. The Referee Kit in SOP and Letters prepares the message and the summary for you to send yourself. Referees write their own letters: Rukh never writes reference letters for anyone."
+  },
+  {
+   "key": "english-tests",
+   "title": "Choosing an English test",
+   "text": "Most scholarships accept IELTS Academic or TOEFL iBT, and many also accept PTE Academic or the Duolingo English Test. Some universities accept a medium of instruction letter from your university instead, but many scholarships do not. Results are usually accepted for two years from the test date. Check what each of your programmes asks for before you book, and book early enough to retake the test if needed. The Guides page compares the tests."
+  },
+  {
+   "key": "attestation",
+   "title": "Getting documents attested",
+   "text": "For study abroad, Pakistani degrees usually follow this order: your university, then HEC degree attestation, then the Ministry of Foreign Affairs for an apostille, and the embassy only where a country still asks for it. School certificates go through IBCC. The Apostille Convention came into force for Pakistan on 9 March 2023, so many countries now accept a MOFA apostille. Processes and timings change, so confirm them with HEC, IBCC and MOFA. Rukh does not attest documents."
+  },
+  {
+   "key": "scholarship-scams",
+   "title": "Avoiding scholarship and visa scams",
+   "text": "Warning signs include a fee to confirm an award, promises of a guaranteed visa or admission, requests for CNIC or passport copies or bank details early, payment through Easypaisa, JazzCash or a personal account, pressure to act within hours, and contact only through WhatsApp. Real scholarships do not charge you to receive an award. Keep the evidence, stop paying and report fraud to the National Cyber Crime Investigation Agency. The Guides page can check a pasted message for warning signs."
+  },
+  {
+   "key": "interview-room",
+   "title": "Practising in the Interview Room",
+   "text": "The Interview Room is a practice interview with Rukh Recruiter. Choose a role, HR and behavioural or technical questions, 5, 8 or 10 questions and your level. Answer in writing; Rukh may ask one follow-up, then gives a report with scores for technical accuracy, structure, relevance, evidence and clarity. Use the STAR method for behavioural questions and add a number or a result. Questions never touch religion, sect, caste, marital status or family plans. Scores are practice feedback and can be wrong."
+  },
+  {
+   "key": "job-applications",
+   "title": "Tracking job applications",
+   "text": "The Applications page is a board with five stages: Saved, Applied, Interview, Offer and Closed. Add each role you find, with the next step and a date, and move it along as things happen. Follow up politely about a week after applying if you hear nothing. Rukh never applies or contacts employers for you."
+  },
+  {
+   "key": "linkedin-profile",
+   "title": "Improving your LinkedIn profile",
+   "text": "Recruiters read the headline first, so name the job you want and two or three skills rather than only “Student” or your university’s name. Keep your phone number out of About. Write an About of around 80 to 200 words with real projects and numbers, make the dates match your resume, and describe experience with action verbs and results. The LinkedIn tab in Resume checks pasted text against these rules and the keywords for your target role. Rukh is not affiliated with LinkedIn and never logs in for you."
+  },
+  {
+   "key": "ai-careers",
+   "title": "New careers shaped by AI",
+   "text": "Rukh's catalogue includes careers that grew with AI, such as AI Engineer, Machine Learning Engineer, MLOps Engineer, LLM Engineer, AI Agent Engineer, Forward Deployed Engineer, Prompt Engineer, AI Safety and Evaluation Specialist and Data Annotator or AI Trainer. Most ask for Python, machine learning and software engineering basics, then specialise: LLM and RAG work, deployment and monitoring, or working closely with clients. Explore Careers shows the skills and tasks for each."
+  }
+ ]
+}

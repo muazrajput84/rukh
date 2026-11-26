@@ -1,0 +1,333 @@
+/* Rukh's chat, in the style of iOS Messages: Ask Rukh, the Talk to Rukh button and panel, and the message box shared
+   with Home and the Interview Room. Blue bubbles are the student's, grey bubbles are Rukh's, each with a tail.
+   --rz-level (0 to 1) is the microphone level, set by rukh-voice.js on the element with data-voice-target. */
+
+:root {
+  --rz-chat-bg: #FFFFFF;
+  --rz-chat-bar: rgba(249, 249, 251, 0.88);
+  --rz-chat-line: rgba(60, 60, 67, 0.18);
+  --rz-me-top: #2B95FF;
+  --rz-me: #007AFF;
+  --rz-them: #E9E9EB;
+  --rz-them-text: #111113;
+  --rz-spring: cubic-bezier(.34, 1.3, .64, 1);
+  --rz-sheet-ease: cubic-bezier(.32, .72, 0, 1);
+}
+body.body--dark {
+  --rz-chat-bg: #000000;
+  --rz-chat-bar: rgba(22, 22, 24, 0.88);
+  --rz-chat-line: rgba(84, 84, 88, 0.6);
+  --rz-me-top: #3A9EFF;
+  --rz-me: #0A84FF;
+  --rz-them: #262629;
+  --rz-them-text: #F5F5F7;
+}
+
+/* Rukh's picture */
+
+.rz-chat-avatar { flex-shrink: 0; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center;
+  background: linear-gradient(140deg, #2457D6 0%, #0A84C6 100%); box-shadow: inset 0 0 0 0.5px rgba(255, 255, 255, 0.2); }
+.rz-chat-avatar--sm { width: 30px; height: 30px; }
+.rz-chat-avatar--md { width: 36px; height: 36px; }
+.rz-chat-avatar--lg { width: 52px; height: 52px; }
+
+/* Messages */
+
+.rz-msg { display: flex; animation: rzBubbleIn 340ms var(--rz-spring) both; }
+.rz-msg--user { justify-content: flex-end; }
+.rz-msg--bot { justify-content: flex-start; }
+.rz-msg__col { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; min-width: 0; max-width: min(82%, 600px); }
+.rz-bubble { position: relative; box-sizing: border-box; margin: 0; padding: 8px 13px; border-radius: 19px; font-size: 15px;
+  line-height: 1.42; overflow-wrap: anywhere; }
+.rz-bubble--user { max-width: min(82%, 600px); margin-right: 6px; color: #FFFFFF; white-space: pre-wrap;
+  background: linear-gradient(180deg, var(--rz-me-top) 0%, var(--rz-me) 100%); }
+.rz-bubble--bot { margin-left: 6px; color: var(--rz-them-text); background: var(--rz-them); display: flex; flex-direction: column;
+  gap: 8px; }
+/* The tails: a curve in the bubble's colour, trimmed by a shape in the chat's own background. */
+.rz-bubble--user::before, .rz-bubble--user::after, .rz-bubble--bot::before, .rz-bubble--bot::after {
+  content: ''; position: absolute; bottom: 0; height: 20px; pointer-events: none; }
+.rz-bubble--user::before { right: -7px; width: 20px; background: var(--rz-me); border-bottom-left-radius: 16px 14px; }
+.rz-bubble--user::after { right: -26px; width: 26px; background: var(--rz-chat-bg); border-bottom-left-radius: 10px; }
+.rz-bubble--bot::before { left: -7px; width: 20px; background: var(--rz-them); border-bottom-right-radius: 16px 14px; }
+.rz-bubble--bot::after { left: -26px; width: 26px; background: var(--rz-chat-bg); border-bottom-right-radius: 10px; }
+.rz-bubble__para { margin: 0; }
+.rz-bubble__list { display: flex; flex-direction: column; gap: 5px; margin: 0; padding: 0; list-style: none; }
+.rz-bubble__list li { position: relative; padding-left: 16px; }
+.rz-bubble__list li::before { content: ''; position: absolute; left: 4px; top: 9px; width: 5px; height: 5px; border-radius: 50%;
+  background: currentColor; opacity: 0.55; }
+/* A question typed in Urdu reads right to left, in an Urdu typeface the device already has. */
+.rz-bubble[dir='rtl'] { font-family: 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', 'Urdu Typesetting', 'Noto Naskh Arabic',
+  'Segoe UI', 'Geeza Pro', Tahoma, sans-serif; line-height: 1.9; }
+.rz-cite { display: inline-flex; align-items: center; justify-content: center; min-width: 16px; height: 16px; margin: 0 1px;
+  padding: 0 4px; box-sizing: border-box; border-radius: 5px; background: rgba(0, 122, 255, 0.14); color: var(--rz-accent-text);
+  font-size: 10.5px; font-weight: 700; vertical-align: 1px; font-family: var(--rz-font-num); }
+.rz-action, a.rz-action { display: inline-flex; align-items: center; gap: 4px; align-self: flex-start; height: 28px; padding: 0 12px;
+  border-radius: 999px; background: var(--rz-chat-bg); color: var(--rz-accent-text); font-size: 13px; font-weight: 600;
+  text-decoration: none; box-shadow: 0 0 0 0.5px var(--rz-chat-line); transition: transform 140ms ease; }
+.rz-action:hover { transform: translateX(2px); }
+.rz-msg__meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; padding-left: 12px; }
+.rz-msg__meta:empty { display: none; }
+.rz-msg__by { margin-left: 4px; }
+.rz-source { display: inline-flex; align-items: center; gap: 6px; height: 24px; margin: 0; padding: 0 9px 0 4px; border: none;
+  border-radius: 999px; background: var(--rz-fill2); color: var(--rz-text2); font-size: 12px; text-decoration: none; cursor: pointer;
+  transition: background-color 140ms ease, color 140ms ease; }
+.rz-source:hover { background: var(--rz-fill); color: var(--rz-text); }
+.rz-source__n { min-width: 16px; height: 16px; padding: 0 3px; box-sizing: border-box; border-radius: 50%; background: var(--rz-chat-bg);
+  display: inline-flex; align-items: center; justify-content: center; font-size: 10.5px; font-weight: 700; }
+.rz-typing { flex-direction: row; gap: 5px; align-items: center; padding: 13px 15px; }
+.rz-typing__dot { width: 8px; height: 8px; border-radius: 50%; background: var(--rz-text2); opacity: 0.35;
+  animation: rzDot 1.2s ease-in-out infinite; }
+.rz-typing__dot:nth-child(2) { animation-delay: 0.15s; }
+.rz-typing__dot:nth-child(3) { animation-delay: 0.3s; }
+@keyframes rzDot { 0%, 80%, 100% { opacity: 0.3; transform: none; } 40% { opacity: 0.9; transform: translateY(-3px); } }
+@keyframes rzBubbleIn { from { opacity: 0; transform: translateY(10px) scale(0.96); } to { opacity: 1; transform: none; } }
+.rz-msg--user .rz-bubble { transform-origin: bottom right; }
+.rz-msg--bot .rz-bubble { transform-origin: bottom left; }
+
+/* The welcome: a colourful card, Rukh's first messages as if typed, then suggested questions */
+
+.rz-hello { display: flex; flex-direction: column; gap: 14px; width: 100%; max-width: 580px; margin: auto; padding: 6px 0; }
+.rz-hello__hero { position: relative; isolation: isolate; overflow: hidden; padding: 22px 22px 20px; border-radius: 24px;
+  color: #FFFFFF; background: linear-gradient(135deg, #13204A 0%, #2457D6 52%, #0A84C6 100%);
+  box-shadow: 0 14px 34px rgba(36, 87, 214, 0.26); animation: rzHeroIn 620ms var(--rz-sheet-ease) both; }
+.rz-hello__hero::before, .rz-hello__hero::after { content: ''; position: absolute; z-index: -1; border-radius: 50%;
+  pointer-events: none; }
+.rz-hello__hero::before { width: 240px; height: 240px; right: -70px; top: -110px;
+  background: radial-gradient(circle, rgba(84, 196, 245, 0.75) 0%, rgba(84, 196, 245, 0) 68%);
+  animation: rzAurora 9s ease-in-out infinite alternate; }
+.rz-hello__hero::after { width: 260px; height: 260px; left: -90px; bottom: -150px;
+  background: radial-gradient(circle, rgba(163, 167, 255, 0.6) 0%, rgba(163, 167, 255, 0) 68%);
+  animation: rzAurora 12s ease-in-out infinite alternate-reverse; }
+.rz-hello__badge { width: 52px; height: 52px; margin-bottom: 14px; border-radius: 16px; display: flex; align-items: center;
+  justify-content: center; background: rgba(255, 255, 255, 0.16); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.24); }
+.rz-hello__title { margin: 0; font-size: 22px; font-weight: 700; line-height: 1.2; letter-spacing: -0.02em; color: #FFFFFF; }
+.rz-hello__sub { margin: 4px 0 0; font-size: 14px; color: rgba(255, 255, 255, 0.84); }
+.rz-hello__thread { display: grid; gap: 8px; align-items: start; }
+.rz-hello__typing, .rz-hello__line--first { grid-row: 1; grid-column: 1; }
+.rz-hello__typing { opacity: 0; animation: rzTypingFlash 760ms ease 380ms both; }
+.rz-hello__line { animation: rzBubbleIn 420ms var(--rz-spring) calc(1080ms + var(--i, 0) * 520ms) both; }
+.rz-hello__chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.rz-hello__chips > li { animation: rzChipIn 380ms var(--rz-spring) calc(1980ms + var(--i, 0) * 80ms) both; }
+.rz-ask-chip { display: inline-flex; align-items: center; gap: 8px; height: 36px; margin: 0; padding: 0 14px 0 5px; box-sizing: border-box;
+  border: 1px solid var(--rz-chat-line); border-radius: 999px; background: var(--rz-chat-bg); color: var(--rz-text); font: inherit;
+  font-size: 13.5px; font-weight: 500; white-space: nowrap; cursor: pointer;
+  transition: background-color 160ms ease, border-color 160ms ease, transform 160ms ease; }
+.rz-ask-chip:hover { background: var(--rz-accent-soft); border-color: rgba(0, 122, 255, 0.35); transform: translateY(-1px); }
+.rz-ask-chip:focus-visible { outline: 3px solid var(--rz-focus); outline-offset: 2px; }
+.rz-ask-chip__icon { width: 26px; height: 26px; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+@keyframes rzHeroIn { from { opacity: 0; transform: translateY(14px) scale(0.97); } to { opacity: 1; transform: none; } }
+@keyframes rzAurora { from { transform: translate(0, 0) scale(1); } to { transform: translate(-26px, 20px) scale(1.18); } }
+@keyframes rzTypingFlash { 0% { opacity: 0; transform: scale(0.9); } 18% { opacity: 1; transform: none; } 82% { opacity: 1; }
+  100% { opacity: 0; } }
+@keyframes rzChipIn { from { opacity: 0; transform: translateY(6px) scale(0.94); } to { opacity: 1; transform: none; } }
+
+/* The message box */
+
+.rz-composer { display: flex; align-items: center; gap: 4px; min-height: 38px; box-sizing: border-box; padding: 3px 3px 3px 4px;
+  border-radius: 20px; background: var(--rz-chat-bg); border: 1px solid var(--rz-chat-line);
+  transition: border-color 160ms ease, box-shadow 160ms ease; }
+.rz-composer:focus-within { border-color: rgba(0, 122, 255, 0.55); box-shadow: 0 0 0 3px rgba(0, 122, 255, 0.14); }
+.rz-composer--home { background: var(--rz-surface); }
+.rz-composer__field.q-field .q-field__control { height: 32px; min-height: 32px; padding: 0 10px; background: transparent; }
+.rz-composer__field.q-field--focused .q-field__control { box-shadow: none; }
+.rz-composer__field .q-field__native { min-height: 32px; font-size: 15px; }
+.rz-send { width: 30px; height: 30px; flex-shrink: 0; margin: 0; padding: 0; border: none; border-radius: 50%; cursor: pointer;
+  display: flex; align-items: center; justify-content: center; color: #FFFFFF;
+  background: linear-gradient(180deg, var(--rz-me-top) 0%, var(--rz-me) 100%);
+  transition: transform 140ms ease, opacity 140ms ease; animation: rzChipIn 200ms var(--rz-spring) backwards; }
+.rz-send:hover { transform: scale(1.06); }
+.rz-send:active { transform: scale(0.92); }
+.rz-send:disabled { opacity: 0.35; cursor: default; transform: none; }
+.rz-send:focus-visible, .rz-mic:focus-visible { outline: 3px solid var(--rz-focus); outline-offset: 2px; }
+.rz-mic { position: relative; width: 30px; height: 30px; flex-shrink: 0; margin: 0; padding: 0; border: 0; border-radius: 50%;
+  cursor: pointer; display: flex; align-items: center; justify-content: center; color: var(--rz-text2); background: transparent;
+  transition: background-color 160ms ease, color 160ms ease, box-shadow 90ms linear; animation: rzChipIn 200ms var(--rz-spring) backwards; }
+.rz-mic:hover:not([disabled]) { background: var(--rz-fill); color: var(--rz-me); }
+.rz-mic[disabled] { cursor: default; opacity: 0.4; }
+/* As in Messages: the microphone while the box is empty, the send button once something is typed. */
+.rz-composer.has-mic:has(.q-field__native:placeholder-shown) .rz-send { display: none; }
+.rz-composer.has-mic:has(.q-field__native:not(:placeholder-shown)) .rz-mic { display: none; }
+
+/* While Rukh listens, writes down or speaks, a voice bar takes the field's place. */
+.rz-voicebar { display: none; flex: 1 1 auto; min-width: 0; min-height: 32px; align-items: center; gap: 10px; padding: 0 6px 0 10px;
+  font-size: 13.5px; font-weight: 500; color: var(--rz-text); }
+.rz-voicebar__text { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rz-voicebar__clock { flex-shrink: 0; font-size: 13px; font-weight: 600; color: var(--rz-me); font-variant-numeric: tabular-nums; }
+.rz-composer.is-listening, .rz-composer.is-transcribing, .rz-composer.is-speaking { border-color: rgba(0, 122, 255, 0.5);
+  background: var(--rz-accent-soft); }
+.rz-composer.is-listening .rz-voicebar, .rz-composer.is-transcribing .rz-voicebar, .rz-composer.is-speaking .rz-voicebar { display: flex; }
+.rz-composer.is-listening .rz-composer__field, .rz-composer.is-transcribing .rz-composer__field,
+.rz-composer.is-speaking .rz-composer__field, .rz-composer.is-listening .rz-send, .rz-composer.is-transcribing .rz-send,
+.rz-composer.is-speaking .rz-send { display: none; }
+.rz-composer.is-transcribing .rz-voice__wave, .rz-composer.is-transcribing .rz-voicebar__clock,
+.rz-composer.is-speaking .rz-voicebar__clock { display: none; }
+.rz-composer.is-transcribing .rz-voicebar__text { animation: rzBreathe 1.2s ease-in-out infinite; }
+.rz-composer.is-listening .rz-mic, .rz-composer.is-speaking .rz-mic { color: #FFFFFF;
+  background: linear-gradient(180deg, var(--rz-me-top) 0%, var(--rz-me) 100%); }
+.rz-composer.is-listening .rz-mic { box-shadow: 0 0 0 calc(2px + var(--rz-level, 0) * 9px) rgba(0, 122, 255, 0.2); }
+.rz-composer.is-listening .rz-mic::before { content: ''; position: absolute; inset: 0; border-radius: 50%;
+  border: 2px solid var(--rz-me); animation: rzMicPulse 1.8s ease-out infinite; }
+.rz-composer.is-hearing .rz-mic::before { animation: none; opacity: 0; }
+.rz-composer.is-transcribing .rz-mic { color: var(--rz-me); animation: rzBreathe 1.2s ease-in-out infinite; }
+@keyframes rzMicPulse { from { opacity: 0.8; transform: scale(1); } to { opacity: 0; transform: scale(1.7); } }
+@keyframes rzBreathe { 50% { opacity: 0.5; } }
+
+/* A small wave: follows the microphone while listening, moves on its own while Rukh speaks. */
+.rz-voice__wave { display: inline-flex; flex-shrink: 0; align-items: center; gap: 3px; height: 20px; }
+.rz-voice__wave i { display: block; width: 3px; height: 4px; border-radius: 2px; background: var(--rz-me); transition: height 90ms linear; }
+.is-listening .rz-voice__wave i:nth-child(1) { height: calc(4px + var(--rz-level, 0) * 7px); }
+.is-listening .rz-voice__wave i:nth-child(2) { height: calc(4px + var(--rz-level, 0) * 13px); }
+.is-listening .rz-voice__wave i:nth-child(3) { height: calc(4px + var(--rz-level, 0) * 16px); }
+.is-listening .rz-voice__wave i:nth-child(4) { height: calc(4px + var(--rz-level, 0) * 11px); }
+.is-listening .rz-voice__wave i:nth-child(5) { height: calc(4px + var(--rz-level, 0) * 6px); }
+.is-speaking .rz-voice__wave i { animation: rzWave 1s ease-in-out infinite; }
+.is-speaking .rz-voice__wave i:nth-child(2) { animation-delay: 0.12s; }
+.is-speaking .rz-voice__wave i:nth-child(3) { animation-delay: 0.24s; }
+.is-speaking .rz-voice__wave i:nth-child(4) { animation-delay: 0.36s; }
+.is-speaking .rz-voice__wave i:nth-child(5) { animation-delay: 0.48s; }
+@keyframes rzWave { 0%, 100% { height: 4px; } 50% { height: 17px; } }
+
+/* Suggested questions under a conversation, and on Home */
+
+.rz-prompts { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.rz-prompt { height: 32px; margin: 0; padding: 0 14px; border: 1px solid var(--rz-chat-line); border-radius: 999px;
+  background: var(--rz-chat-bg); color: var(--rz-text); font: inherit; font-size: 13px; font-weight: 500; cursor: pointer;
+  white-space: nowrap; transition: background-color 160ms ease, border-color 160ms ease; }
+.rz-prompt:hover { background: var(--rz-accent-soft); border-color: rgba(0, 122, 255, 0.35); }
+
+/* Ask Rukh */
+
+.rz-chat { display: grid; width: 100%; grid-template-columns: 300px minmax(0, 1fr); height: calc(100vh - 52px);
+  height: calc(100dvh - 52px); }
+.rz-chat__side { display: flex; flex-direction: column; min-height: 0; background: var(--rz-bg);
+  border-right: 0.5px solid var(--rz-chat-line); }
+.rz-chat__side-head { display: flex; align-items: center; justify-content: space-between; padding: 18px 12px 10px 18px; }
+.rz-chat__side-title { margin: 0; font-size: 26px; font-weight: 700; letter-spacing: -0.025em; }
+.rz-chat__threads { flex-grow: 1; min-height: 0; overflow-y: auto; padding: 0 8px; }
+.rz-chat__foot { margin: 0 8px; padding: 12px 10px 16px; border-top: 0.5px solid var(--rz-chat-line); }
+.rz-thread { display: flex; align-items: flex-start; gap: 10px; width: 100%; box-sizing: border-box; margin: 0; padding: 10px;
+  border: none; border-radius: 12px; background: transparent; color: var(--rz-text); text-align: left; font: inherit; cursor: pointer;
+  transition: background-color 140ms ease; }
+.rz-thread:hover { background: var(--rz-hover); }
+.rz-thread .rz-chat-avatar { margin-top: 1px; }
+.rz-thread__text { display: flex; flex-direction: column; gap: 2px; flex: 1 1 auto; min-width: 0; }
+.rz-thread__top { display: flex; align-items: baseline; gap: 8px; min-width: 0; }
+.rz-thread__title { flex-grow: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 14.5px;
+  font-weight: 600; }
+.rz-thread__when { flex-shrink: 0; font-size: 12px; color: var(--rz-text2); }
+.rz-thread__preview { overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; font-size: 13px;
+  line-height: 1.35; color: var(--rz-text2); }
+.rz-thread[aria-current='true'] { background: var(--rz-me); color: #FFFFFF; }
+.rz-thread[aria-current='true'] .rz-thread__when, .rz-thread[aria-current='true'] .rz-thread__preview { color: rgba(255, 255, 255, 0.85); }
+.rz-chat__main { display: flex; flex-direction: column; min-width: 0; min-height: 0; background: var(--rz-chat-bg); }
+.rz-chat__bar { position: relative; z-index: 2; display: flex; align-items: center; gap: 12px; min-height: 62px; box-sizing: border-box;
+  padding: 10px 20px; background: var(--rz-chat-bar); -webkit-backdrop-filter: saturate(180%) blur(20px);
+  backdrop-filter: saturate(180%) blur(20px); border-bottom: 0.5px solid var(--rz-chat-line); }
+.rz-chat__title { margin: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 15.5px; font-weight: 600; }
+.rz-chat__status { min-width: 0; }
+.rz-chat__status > span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rz-chat__history-btn { display: none; }
+.rz-chat__log { flex-grow: 1; min-height: 0; overflow-y: auto; background: var(--rz-chat-bg); }
+.rz-chat__inner { box-sizing: border-box; max-width: 780px; min-height: 100%; margin: 0 auto; padding: 24px 24px 16px;
+  display: flex; flex-direction: column; gap: 10px; }
+.rz-text-large .rz-chat__inner, .rz-text-large .rz-chat__threads { zoom: 1.08; }
+.rz-text-larger .rz-chat__inner, .rz-text-larger .rz-chat__threads { zoom: 1.16; }
+.rz-chat__compose { box-sizing: border-box; width: 100%; max-width: 780px; margin: 0 auto; padding: 8px 24px 12px;
+  display: flex; flex-direction: column; gap: 8px; }
+.rz-chat__note { margin: 0; text-align: center; }
+@media (max-width: 900px) {
+  .rz-chat { grid-template-columns: minmax(0, 1fr); }
+  .rz-chat__side { display: none; }
+  .rz-chat__history-btn { display: inline-flex; }
+  .rz-chat__bar { padding: 10px 12px 10px 14px; }
+  .rz-chat__inner { padding: 18px 14px 12px; }
+  .rz-chat__compose { padding: 8px 12px 10px; }
+}
+
+/* Talk to Rukh: the floating button */
+
+.rz-voice-fab { position: fixed; right: 24px; bottom: 24px; z-index: 2000; width: 48px; height: 48px; padding: 0; border: 0;
+  border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; font: inherit; color: #FFFFFF;
+  background: linear-gradient(140deg, #2457D6 0%, #0A84C6 100%);
+  box-shadow: 0 10px 24px rgba(36, 87, 214, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+  transition: transform 220ms var(--rz-spring), box-shadow 180ms ease, opacity 180ms ease; }
+.rz-voice-fab::after { content: ''; position: absolute; inset: 0; border-radius: 50%; pointer-events: none;
+  animation: rzFabHalo 1800ms ease-out 1600ms 2; }
+@keyframes rzFabHalo { from { box-shadow: 0 0 0 0 rgba(36, 87, 214, 0.4); } to { box-shadow: 0 0 0 14px rgba(36, 87, 214, 0); } }
+.rz-voice-fab:hover { transform: translateY(-2px) scale(1.04); box-shadow: 0 14px 30px rgba(36, 87, 214, 0.4); }
+.rz-voice-fab:active { transform: scale(0.94); }
+.rz-voice-fab:focus-visible { outline: 3px solid var(--rz-focus); outline-offset: 3px; }
+.rz-voice-fab__icon { display: flex; align-items: center; justify-content: center; }
+/* The name shows beside the button only on hover or keyboard focus, so the button stays small. */
+.rz-voice-fab__label { position: absolute; right: calc(100% + 10px); top: 50%; translate: 6px -50%; padding: 6px 12px;
+  border-radius: 999px; font-size: 13px; font-weight: 600; white-space: nowrap; color: #FFFFFF; background: rgba(19, 32, 74, 0.94);
+  box-shadow: 0 6px 16px rgba(15, 27, 61, 0.22); opacity: 0; pointer-events: none; transition: opacity 160ms ease, translate 160ms ease; }
+.rz-voice-fab:hover .rz-voice-fab__label, .rz-voice-fab:focus-visible .rz-voice-fab__label { opacity: 1; translate: 0 -50%; }
+.rz-voice-fab.is-open { opacity: 0; pointer-events: none; transform: scale(0.8); }
+
+/* Talk to Rukh: the panel */
+
+.rz-voice { position: fixed; right: 24px; bottom: 24px; z-index: 2001; width: 392px; max-width: calc(100vw - 32px);
+  height: min(660px, calc(100vh - 48px)); display: flex; flex-direction: column; overflow: hidden; border-radius: 26px;
+  background: var(--rz-chat-bg); box-shadow: 0 30px 70px rgba(15, 27, 61, 0.26), 0 0 0 0.5px rgba(0, 0, 0, 0.08);
+  transform-origin: bottom right; animation: rzPanelIn 440ms var(--rz-sheet-ease) both; }
+body.body--dark .rz-voice { box-shadow: 0 30px 70px rgba(0, 0, 0, 0.7), 0 0 0 0.5px rgba(255, 255, 255, 0.14); }
+@keyframes rzPanelIn { from { opacity: 0; transform: translateY(18px) scale(0.92); } to { opacity: 1; transform: none; } }
+.rz-voice__head { position: relative; z-index: 3; display: flex; align-items: center; gap: 10px; padding: 12px 12px 12px 14px;
+  background: var(--rz-chat-bar); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px);
+  border-bottom: 0.5px solid var(--rz-chat-line); }
+.rz-voice__who { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 1px; }
+.rz-voice__title { margin: 0; font-size: 16px; font-weight: 650; letter-spacing: -0.01em; color: var(--rz-text); }
+.rz-voice__subtitle { display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--rz-text2); }
+.rz-live-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--rz-green);
+  box-shadow: 0 0 0 2px rgba(52, 199, 89, 0.18); }
+.rz-voice__hbtn.rz-icon-btn { width: 30px; height: 30px; flex-shrink: 0; border-radius: 50%; background: var(--rz-fill2);
+  color: var(--rz-text); transition: background-color 140ms ease, color 140ms ease; }
+.rz-voice__hbtn.rz-icon-btn:hover { background: var(--rz-fill); }
+.rz-voice__hbtn.is-pressed { background: var(--rz-accent-soft); color: var(--rz-me); }
+.rz-voice__menu { position: absolute; top: 58px; right: 12px; z-index: 6; width: 268px; box-sizing: border-box; padding: 4px 0;
+  border-radius: 14px; background: var(--rz-menu); box-shadow: var(--rz-menu-shadow);
+  -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px); animation: rzSheetDown 200ms var(--rz-ease) both; }
+.rz-voice__option { display: flex; align-items: center; gap: 12px; padding: 10px 14px; }
+.rz-voice__option + .rz-voice__option { border-top: 0.5px solid var(--rz-chat-line); }
+.rz-voice__option-label { font-size: 14px; font-weight: 500; color: var(--rz-text); }
+.rz-voice__body { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 16px 14px 12px;
+  display: flex; flex-direction: column; gap: 8px; background: var(--rz-chat-bg); }
+.rz-voice__thread { flex: 1 0 auto; display: flex; flex-direction: column; gap: 8px; }
+.rz-voice__extra:empty { display: none; }
+.rz-voice__body .rz-hello { margin: auto 0; }
+.rz-voice__body .rz-hello__hero { padding: 18px 18px 16px; border-radius: 22px; }
+.rz-voice__body .rz-hello__title { font-size: 19px; }
+.rz-voice__body .rz-bubble { font-size: 14.5px; }
+.rz-voice__body .rz-msg__col, .rz-voice__body .rz-bubble--user { max-width: 86%; }
+.rz-voice__consent { display: flex; flex-direction: column; gap: 10px; padding: 14px 16px; border-radius: 18px;
+  background: var(--rz-bg); box-shadow: inset 0 0 0 0.5px var(--rz-chat-line); animation: rzBubbleIn 340ms var(--rz-spring) both; }
+.rz-voice__consent h3 { margin: 0; font-size: 15px; }
+.rz-voice__consent p { margin: 0; }
+.rz-voice__consent-icon { width: 30px; height: 30px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  color: #FFFFFF; background: linear-gradient(180deg, var(--rz-me-top), var(--rz-me)); }
+.rz-voice__foot { flex-shrink: 0; display: flex; flex-direction: column; gap: 8px; padding: 8px 12px 12px; background: var(--rz-chat-bar);
+  -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px);
+  border-top: 0.5px solid var(--rz-chat-line); }
+.rz-voice__foot > .rz-col:empty { display: none; }
+.rz-voice__note { display: flex; align-items: flex-start; gap: 8px; padding: 8px 10px; border-radius: 12px; font-size: 12.5px;
+  line-height: 1.45; background: var(--rz-accent-soft); color: var(--rz-text); }
+.rz-voice__note .rz-ico { flex-shrink: 0; margin-top: 2px; color: var(--rz-me); }
+.rz-voice__foot .rz-alert { margin: 0; font-size: 12.5px; }
+
+@media (max-width: 640px) {
+  .rz-voice-fab { right: 16px; bottom: 16px; }
+  .rz-voice-fab__label { display: none; }
+  .rz-voice { right: 0; bottom: 0; width: 100vw; max-width: 100vw; height: min(88vh, 700px); height: min(88dvh, 700px);
+    border-radius: 22px 22px 0 0; transform-origin: bottom center; }
+  .rz-voice__head { padding-top: 18px; }
+  .rz-voice__head::before { content: ''; position: absolute; top: 6px; left: 50%; width: 36px; height: 5px; translate: -50% 0;
+    border-radius: 3px; background: var(--rz-fill); }
+  .rz-hello__chips { flex-direction: column; align-items: stretch; }
+  .rz-ask-chip { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rz-hello__typing { display: none; }
+}
+body.rz-reduce .rz-hello__typing { display: none; }
+@media print { .rz-voice-fab, .rz-voice { display: none !important; } }

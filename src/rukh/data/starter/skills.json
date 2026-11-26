@@ -1,0 +1,6716 @@
+{
+ "version": "2026.10.15",
+ "description": "Starter skill list for Rukh. Labels are in English; aliases add common spellings, tool names, Roman Urdu and Urdu script. 'related' gives partial credit: owning the skill counts towards the listed skills at the given strength.",
+ "skills": [
+  {
+   "key": "sql",
+   "label": "SQL",
+   "aliases": [
+    "structured query language",
+    "sql queries",
+    "mysql",
+    "postgresql",
+    "postgres",
+    "sql server",
+    "t-sql",
+    "pl/sql",
+    "sqlite",
+    "ایس کیو ایل"
+   ],
+   "related": {
+    "database-design": 0.3
+   }
+  },
+  {
+   "key": "python",
+   "label": "Python",
+   "proper": true,
+   "aliases": [
+    "python3",
+    "python programming",
+    "پائتھن",
+    "پائیتھن",
+    "jupyter",
+    "jupyter notebooks"
+   ],
+   "related": {
+    "programming": 0.9,
+    "r-programming": 0.3
+   }
+  },
+  {
+   "key": "r-programming",
+   "label": "R programming",
+   "proper": true,
+   "aliases": [
+    "r language",
+    "rstudio",
+    "r studio",
+    "tidyverse",
+    "ggplot2"
+   ],
+   "related": {
+    "programming": 0.6,
+    "stat-software": 0.5
+   }
+  },
+  {
+   "key": "excel",
+   "label": "Microsoft Excel",
+   "proper": true,
+   "aliases": [
+    "excel",
+    "ms excel",
+    "spreadsheets",
+    "spreadsheet",
+    "google sheets",
+    "vlookup",
+    "xlookup",
+    "pivot tables",
+    "ایکسل"
+   ]
+  },
+  {
+   "key": "power-bi",
+   "label": "Power BI",
+   "proper": true,
+   "aliases": [
+    "powerbi",
+    "power bi desktop",
+    "dax",
+    "power query",
+    "پاور بی آئی"
+   ],
+   "related": {
+    "tableau": 0.6,
+    "data-visualisation": 0.5
+   }
+  },
+  {
+   "key": "tableau",
+   "label": "Tableau",
+   "proper": true,
+   "aliases": [
+    "tableau desktop",
+    "tableau public"
+   ],
+   "related": {
+    "power-bi": 0.6,
+    "data-visualisation": 0.5
+   }
+  },
+  {
+   "key": "data-visualisation",
+   "label": "Data visualisation",
+   "aliases": [
+    "data visualization",
+    "dashboards",
+    "dashboard design",
+    "charts",
+    "matplotlib",
+    "seaborn",
+    "plotly",
+    "ڈیٹا ویژولائزیشن"
+   ]
+  },
+  {
+   "key": "data-cleaning",
+   "label": "Data cleaning",
+   "aliases": [
+    "data wrangling",
+    "data preparation",
+    "data cleansing",
+    "data preprocessing",
+    "cleaning data"
+   ]
+  },
+  {
+   "key": "statistics",
+   "label": "Statistics",
+   "aliases": [
+    "statistical analysis",
+    "descriptive statistics",
+    "stats",
+    "شماریات",
+    "shumariyat",
+    "ihsaiyat"
+   ]
+  },
+  {
+   "key": "data-analysis",
+   "label": "Data analysis",
+   "aliases": [
+    "analytics",
+    "data analytics",
+    "analysing data",
+    "analyzing data",
+    "data interpretation",
+    "ڈیٹا تجزیہ",
+    "ڈیٹا کا تجزیہ",
+    "data ka tajzia",
+    "data ka tajziya",
+    "tajzia"
+   ]
+  },
+  {
+   "key": "machine-learning",
+   "label": "Machine learning",
+   "aliases": [
+    "ml",
+    "predictive modelling",
+    "predictive modeling",
+    "مشین لرننگ",
+    "supervised learning",
+    "unsupervised learning",
+    "classification models",
+    "clustering",
+    "random forest",
+    "decision trees",
+    "k-means"
+   ],
+   "related": {
+    "data-analysis": 0.4,
+    "statistics": 0.3
+   }
+  },
+  {
+   "key": "deep-learning",
+   "label": "Deep learning",
+   "aliases": [
+    "neural networks",
+    "cnn",
+    "rnn",
+    "lstm",
+    "gru",
+    "autoencoders",
+    "convolutional neural networks",
+    "recurrent neural networks",
+    "backpropagation",
+    "ڈیپ لرننگ"
+   ],
+   "related": {
+    "machine-learning": 0.6
+   }
+  },
+  {
+   "key": "data-modelling",
+   "label": "Data modelling",
+   "aliases": [
+    "data modeling",
+    "data model",
+    "dimensional modelling",
+    "dimensional modeling",
+    "star schema"
+   ]
+  },
+  {
+   "key": "experiment-design",
+   "label": "Experiment design",
+   "aliases": [
+    "a/b testing",
+    "ab testing",
+    "split testing",
+    "experimentation",
+    "design of experiments"
+   ]
+  },
+  {
+   "key": "big-data",
+   "label": "Big data tools",
+   "aliases": [
+    "big data",
+    "hadoop",
+    "hdfs",
+    "mapreduce",
+    "trino",
+    "apache hive"
+   ]
+  },
+  {
+   "key": "etl",
+   "label": "ETL pipelines",
+   "aliases": [
+    "etl",
+    "data pipelines",
+    "data integration",
+    "ssis",
+    "data engineering",
+    "informatica",
+    "talend",
+    "fivetran",
+    "airbyte"
+   ]
+  },
+  {
+   "key": "business-metrics",
+   "label": "Business metrics and KPIs",
+   "aliases": [
+    "kpi",
+    "kpis",
+    "key performance indicators",
+    "business metrics"
+   ]
+  },
+  {
+   "key": "survey-methods",
+   "label": "Survey methods",
+   "aliases": [
+    "surveys",
+    "questionnaire design",
+    "data collection",
+    "field survey",
+    "سروے"
+   ]
+  },
+  {
+   "key": "stat-software",
+   "label": "SPSS or Stata",
+   "aliases": [
+    "spss",
+    "ibm spss",
+    "stata",
+    "eviews",
+    "statistical software"
+   ],
+   "related": {
+    "statistics": 0.4
+   }
+  },
+  {
+   "key": "data-entry",
+   "label": "Data entry",
+   "aliases": [
+    "typing",
+    "data input",
+    "fast typing",
+    "ڈیٹا انٹری",
+    "data entry operator"
+   ]
+  },
+  {
+   "key": "programming",
+   "label": "Programming",
+   "aliases": [
+    "coding",
+    "computer programming",
+    "software programming",
+    "پروگرامنگ",
+    "coding karna"
+   ]
+  },
+  {
+   "key": "java",
+   "label": "Java",
+   "proper": true,
+   "aliases": [
+    "java programming",
+    "spring boot",
+    "spring framework",
+    "jdk"
+   ],
+   "related": {
+    "programming": 0.9,
+    "oop": 0.5
+   }
+  },
+  {
+   "key": "javascript",
+   "label": "JavaScript",
+   "aliases": [
+    "js",
+    "es6",
+    "ts",
+    "vanilla js"
+   ],
+   "related": {
+    "programming": 0.8
+   }
+  },
+  {
+   "key": "csharp",
+   "label": "C#",
+   "aliases": [
+    "c sharp",
+    ".net",
+    "dotnet",
+    "asp.net",
+    "asp net core"
+   ],
+   "related": {
+    "programming": 0.9,
+    "oop": 0.5
+   }
+  },
+  {
+   "key": "cpp",
+   "label": "C++",
+   "aliases": [
+    "c plus plus",
+    "cpp"
+   ],
+   "related": {
+    "programming": 0.9,
+    "oop": 0.4,
+    "data-structures": 0.3
+   }
+  },
+  {
+   "key": "php",
+   "label": "PHP",
+   "aliases": [
+    "laravel",
+    "codeigniter",
+    "php development"
+   ],
+   "related": {
+    "programming": 0.7
+   }
+  },
+  {
+   "key": "html-css",
+   "label": "HTML and CSS",
+   "aliases": [
+    "html",
+    "css",
+    "html5",
+    "css3",
+    "tailwind",
+    "bootstrap",
+    "web design basics"
+   ]
+  },
+  {
+   "key": "react",
+   "label": "React",
+   "proper": true,
+   "aliases": [
+    "react.js",
+    "reactjs",
+    "next.js",
+    "nextjs",
+    "redux"
+   ],
+   "related": {
+    "javascript": 0.6,
+    "html-css": 0.4
+   }
+  },
+  {
+   "key": "nodejs",
+   "label": "Node.js",
+   "proper": true,
+   "aliases": [
+    "node",
+    "nodejs",
+    "express",
+    "express.js",
+    "nestjs"
+   ],
+   "related": {
+    "javascript": 0.6,
+    "rest-api": 0.4
+   }
+  },
+  {
+   "key": "wordpress",
+   "label": "WordPress",
+   "aliases": [
+    "wp",
+    "elementor",
+    "woocommerce",
+    "wordpress development"
+   ]
+  },
+  {
+   "key": "rest-api",
+   "label": "REST APIs",
+   "aliases": [
+    "api",
+    "apis",
+    "restful",
+    "api development",
+    "api integration",
+    "fastapi",
+    "django rest framework"
+   ]
+  },
+  {
+   "key": "git",
+   "label": "Git",
+   "proper": true,
+   "aliases": [
+    "github",
+    "gitlab",
+    "version control",
+    "bitbucket"
+   ]
+  },
+  {
+   "key": "oop",
+   "label": "Object-oriented programming",
+   "aliases": [
+    "oop",
+    "object oriented programming",
+    "oops"
+   ]
+  },
+  {
+   "key": "data-structures",
+   "label": "Data structures and algorithms",
+   "aliases": [
+    "dsa",
+    "algorithms",
+    "data structures",
+    "leetcode"
+   ]
+  },
+  {
+   "key": "cross-platform-mobile",
+   "label": "Flutter or React Native",
+   "proper": true,
+   "aliases": [
+    "flutter",
+    "dart",
+    "react native",
+    "cross platform apps",
+    "mobile app development",
+    "app development",
+    "ایپ ڈویلپمنٹ"
+   ],
+   "related": {
+    "android": 0.4,
+    "ios": 0.4,
+    "programming": 0.7
+   }
+  },
+  {
+   "key": "android",
+   "label": "Android development",
+   "proper": true,
+   "aliases": [
+    "android",
+    "kotlin",
+    "android studio",
+    "jetpack compose"
+   ],
+   "related": {
+    "cross-platform-mobile": 0.5,
+    "programming": 0.7
+   }
+  },
+  {
+   "key": "ios",
+   "label": "iOS development",
+   "aliases": [
+    "ios",
+    "swift",
+    "swiftui",
+    "xcode"
+   ],
+   "related": {
+    "cross-platform-mobile": 0.5,
+    "programming": 0.7
+   }
+  },
+  {
+   "key": "software-testing",
+   "label": "Software testing",
+   "aliases": [
+    "manual testing",
+    "qa",
+    "qa testing",
+    "software qa",
+    "test cases",
+    "bug reporting",
+    "sqa"
+   ]
+  },
+  {
+   "key": "test-automation",
+   "label": "Test automation",
+   "aliases": [
+    "selenium",
+    "cypress",
+    "playwright",
+    "automated testing",
+    "pytest",
+    "junit",
+    "appium"
+   ],
+   "related": {
+    "software-testing": 0.6,
+    "programming": 0.4
+   }
+  },
+  {
+   "key": "agile",
+   "label": "Agile and Scrum",
+   "proper": true,
+   "aliases": [
+    "scrum",
+    "agile",
+    "kanban",
+    "jira",
+    "sprint planning"
+   ]
+  },
+  {
+   "key": "linux",
+   "label": "Linux",
+   "proper": true,
+   "aliases": [
+    "ubuntu",
+    "command line",
+    "terminal",
+    "red hat"
+   ]
+  },
+  {
+   "key": "cloud",
+   "label": "Cloud platforms",
+   "aliases": [
+    "aws",
+    "azure",
+    "google cloud",
+    "gcp",
+    "cloud computing",
+    "کلاؤڈ"
+   ]
+  },
+  {
+   "key": "docker",
+   "label": "Docker and containers",
+   "proper": true,
+   "aliases": [
+    "docker",
+    "containers",
+    "containerisation",
+    "containerization",
+    "docker compose",
+    "dockerfile",
+    "podman"
+   ],
+   "related": {
+    "kubernetes": 0.4
+   }
+  },
+  {
+   "key": "database-design",
+   "label": "Database design",
+   "aliases": [
+    "normalisation",
+    "normalization",
+    "erd",
+    "er diagrams",
+    "schema design",
+    "database modelling"
+   ]
+  },
+  {
+   "key": "database-admin",
+   "label": "Database administration",
+   "aliases": [
+    "dba",
+    "backup and recovery",
+    "database maintenance",
+    "oracle dba",
+    "database management"
+   ],
+   "related": {
+    "sql": 0.6
+   }
+  },
+  {
+   "key": "performance-tuning",
+   "label": "Database performance tuning",
+   "aliases": [
+    "query optimisation",
+    "query optimization",
+    "indexing",
+    "database tuning"
+   ]
+  },
+  {
+   "key": "database-security",
+   "label": "Database security",
+   "aliases": [
+    "database access control",
+    "data security",
+    "database auditing"
+   ]
+  },
+  {
+   "key": "networking",
+   "label": "Computer networking",
+   "aliases": [
+    "tcp/ip",
+    "ccna",
+    "routing and switching",
+    "lan",
+    "wan",
+    "networking",
+    "networks",
+    "نیٹ ورکنگ"
+   ]
+  },
+  {
+   "key": "network-security",
+   "label": "Network security",
+   "aliases": [
+    "firewalls",
+    "firewall",
+    "vpn",
+    "ids",
+    "ips",
+    "fortinet"
+   ],
+   "related": {
+    "cybersecurity": 0.6,
+    "networking": 0.4
+   }
+  },
+  {
+   "key": "cybersecurity",
+   "label": "Cyber security fundamentals",
+   "aliases": [
+    "security",
+    "information security",
+    "infosec",
+    "cyber security",
+    "cybersecurity",
+    "سائبر سیکیورٹی",
+    "comptia security+"
+   ]
+  },
+  {
+   "key": "siem",
+   "label": "Security monitoring (SIEM)",
+   "aliases": [
+    "siem",
+    "splunk",
+    "soc",
+    "log analysis",
+    "security operations",
+    "wazuh"
+   ],
+   "related": {
+    "cybersecurity": 0.5
+   }
+  },
+  {
+   "key": "incident-response",
+   "label": "Incident response",
+   "aliases": [
+    "incident handling",
+    "threat hunting"
+   ]
+  },
+  {
+   "key": "ethical-hacking",
+   "label": "Penetration testing",
+   "aliases": [
+    "ethical hacking",
+    "pentesting",
+    "pen testing",
+    "kali linux",
+    "vulnerability assessment",
+    "burp suite"
+   ],
+   "related": {
+    "cybersecurity": 0.6
+   }
+  },
+  {
+   "key": "troubleshooting",
+   "label": "Troubleshooting",
+   "aliases": [
+    "fault finding",
+    "diagnosing problems",
+    "fault diagnosis",
+    "خرابی دور کرنا"
+   ]
+  },
+  {
+   "key": "hardware",
+   "label": "Computer hardware",
+   "aliases": [
+    "pc assembly",
+    "hardware repair",
+    "hardware",
+    "computer repair",
+    "laptop repair",
+    "کمپیوٹر ہارڈویئر"
+   ]
+  },
+  {
+   "key": "windows-admin",
+   "label": "Windows administration",
+   "proper": true,
+   "aliases": [
+    "active directory",
+    "windows server",
+    "group policy",
+    "microsoft 365 admin",
+    "office 365 admin"
+   ]
+  },
+  {
+   "key": "customer-support",
+   "label": "Technical support",
+   "aliases": [
+    "help desk",
+    "helpdesk",
+    "it support",
+    "user support",
+    "ticketing"
+   ]
+  },
+  {
+   "key": "ui-design",
+   "label": "UI design",
+   "aliases": [
+    "user interface design",
+    "figma",
+    "adobe xd",
+    "wireframing",
+    "prototyping",
+    "ux design",
+    "ui/ux"
+   ]
+  },
+  {
+   "key": "graphic-design",
+   "label": "Graphic design",
+   "aliases": [
+    "graphic designing",
+    "designing",
+    "canva",
+    "گرافک ڈیزائن",
+    "graphic designer"
+   ],
+   "related": {
+    "typography": 0.3
+   }
+  },
+  {
+   "key": "adobe-photoshop",
+   "label": "Adobe Photoshop",
+   "proper": true,
+   "aliases": [
+    "photoshop",
+    "photo editing",
+    "image editing"
+   ],
+   "related": {
+    "graphic-design": 0.5
+   }
+  },
+  {
+   "key": "adobe-illustrator",
+   "label": "Adobe Illustrator",
+   "proper": true,
+   "aliases": [
+    "illustrator",
+    "vector design",
+    "vector graphics",
+    "coreldraw",
+    "corel draw"
+   ],
+   "related": {
+    "graphic-design": 0.5
+   }
+  },
+  {
+   "key": "typography",
+   "label": "Typography",
+   "aliases": [
+    "fonts",
+    "type design",
+    "layout design"
+   ]
+  },
+  {
+   "key": "branding",
+   "label": "Branding",
+   "aliases": [
+    "brand identity",
+    "logo design",
+    "brand design",
+    "logo"
+   ]
+  },
+  {
+   "key": "video-editing",
+   "label": "Video editing",
+   "aliases": [
+    "premiere pro",
+    "after effects",
+    "capcut",
+    "final cut",
+    "davinci resolve",
+    "ویڈیو ایڈیٹنگ"
+   ]
+  },
+  {
+   "key": "photography",
+   "label": "Photography",
+   "aliases": [
+    "camera work",
+    "photographer",
+    "فوٹوگرافی"
+   ]
+  },
+  {
+   "key": "accounting",
+   "label": "Accounting",
+   "aliases": [
+    "bookkeeping",
+    "book keeping",
+    "financial accounting",
+    "journal entries",
+    "accounts",
+    "حساب کتاب",
+    "hisab kitab",
+    "اکاؤنٹنگ"
+   ]
+  },
+  {
+   "key": "financial-reporting",
+   "label": "Financial reporting",
+   "aliases": [
+    "ifrs",
+    "financial statements",
+    "balance sheet",
+    "income statement",
+    "month end closing"
+   ]
+  },
+  {
+   "key": "taxation",
+   "label": "Taxation",
+   "aliases": [
+    "tax",
+    "income tax",
+    "sales tax",
+    "fbr",
+    "tax returns",
+    "withholding tax",
+    "ٹیکس"
+   ]
+  },
+  {
+   "key": "auditing",
+   "label": "Auditing",
+   "aliases": [
+    "audit",
+    "internal audit",
+    "external audit",
+    "audit procedures"
+   ],
+   "related": {
+    "accounting": 0.5
+   }
+  },
+  {
+   "key": "accounting-software",
+   "label": "Accounting software",
+   "aliases": [
+    "quickbooks",
+    "sage",
+    "xero",
+    "peachtree",
+    "tally",
+    "odoo accounting"
+   ],
+   "related": {
+    "accounting": 0.4
+   }
+  },
+  {
+   "key": "financial-modelling",
+   "label": "Financial modelling",
+   "aliases": [
+    "financial modeling",
+    "dcf",
+    "valuation",
+    "financial model"
+   ],
+   "related": {
+    "financial-analysis": 0.5,
+    "excel": 0.4
+   }
+  },
+  {
+   "key": "financial-analysis",
+   "label": "Financial analysis",
+   "aliases": [
+    "ratio analysis"
+   ]
+  },
+  {
+   "key": "budgeting",
+   "label": "Budgeting and forecasting",
+   "aliases": [
+    "budgeting",
+    "budgets",
+    "forecasting",
+    "بجٹ"
+   ]
+  },
+  {
+   "key": "digital-marketing",
+   "label": "Digital marketing",
+   "aliases": [
+    "online marketing",
+    "internet marketing",
+    "ڈیجیٹل مارکیٹنگ",
+    "digital marketer"
+   ]
+  },
+  {
+   "key": "seo",
+   "label": "SEO",
+   "aliases": [
+    "search engine optimisation",
+    "search engine optimization",
+    "keyword research",
+    "on page seo",
+    "off page seo"
+   ],
+   "related": {
+    "digital-marketing": 0.5
+   }
+  },
+  {
+   "key": "social-media-marketing",
+   "label": "Social media marketing",
+   "aliases": [
+    "smm",
+    "facebook ads",
+    "instagram marketing",
+    "meta ads",
+    "social media",
+    "tiktok marketing",
+    "سوشل میڈیا"
+   ],
+   "related": {
+    "digital-marketing": 0.6
+   }
+  },
+  {
+   "key": "google-ads",
+   "label": "Google Ads",
+   "proper": true,
+   "aliases": [
+    "sem",
+    "ppc",
+    "pay per click",
+    "adwords",
+    "search ads"
+   ],
+   "related": {
+    "digital-marketing": 0.5
+   }
+  },
+  {
+   "key": "content-writing",
+   "label": "Content writing",
+   "aliases": [
+    "blog writing",
+    "article writing",
+    "content creation",
+    "کانٹینٹ رائٹنگ",
+    "content writer"
+   ],
+   "related": {
+    "editing": 0.3
+   }
+  },
+  {
+   "key": "web-analytics",
+   "label": "Web analytics",
+   "aliases": [
+    "google analytics",
+    "ga4",
+    "analytics tools",
+    "google tag manager"
+   ]
+  },
+  {
+   "key": "email-marketing",
+   "label": "Email marketing",
+   "aliases": [
+    "mailchimp",
+    "newsletters",
+    "email campaigns"
+   ],
+   "related": {
+    "digital-marketing": 0.4
+   }
+  },
+  {
+   "key": "market-research",
+   "label": "Market research",
+   "aliases": [
+    "competitor analysis",
+    "consumer research",
+    "market analysis"
+   ]
+  },
+  {
+   "key": "freelancing",
+   "label": "Freelancing",
+   "aliases": [
+    "fiverr",
+    "upwork",
+    "freelance",
+    "freelancer",
+    "فری لانسنگ",
+    "freelancing karna"
+   ]
+  },
+  {
+   "key": "sales",
+   "label": "Sales",
+   "aliases": [
+    "selling",
+    "b2b sales",
+    "closing deals",
+    "lead generation",
+    "سیلز",
+    "field sales"
+   ]
+  },
+  {
+   "key": "negotiation",
+   "label": "Negotiation",
+   "kind": "soft",
+   "aliases": [
+    "negotiating",
+    "bargaining",
+    "مذاکرات"
+   ]
+  },
+  {
+   "key": "crm",
+   "label": "CRM software",
+   "aliases": [
+    "crm",
+    "salesforce",
+    "hubspot",
+    "zoho crm"
+   ]
+  },
+  {
+   "key": "customer-service",
+   "label": "Customer service",
+   "kind": "soft",
+   "aliases": [
+    "customer care",
+    "client service",
+    "call handling",
+    "handling complaints",
+    "کسٹمر سروس"
+   ]
+  },
+  {
+   "key": "recruitment",
+   "label": "Recruitment",
+   "aliases": [
+    "hiring",
+    "talent acquisition",
+    "recruiting",
+    "interviewing candidates",
+    "shortlisting cvs",
+    "بھرتی"
+   ]
+  },
+  {
+   "key": "labour-law",
+   "label": "Labour law",
+   "aliases": [
+    "employment law",
+    "labor law",
+    "labour laws"
+   ]
+  },
+  {
+   "key": "payroll",
+   "label": "Payroll",
+   "aliases": [
+    "salary processing",
+    "payroll management",
+    "eobi"
+   ]
+  },
+  {
+   "key": "hr-management",
+   "label": "Human resource management",
+   "aliases": [
+    "hrm",
+    "hr",
+    "human resources",
+    "employee relations",
+    "hr administration"
+   ],
+   "related": {
+    "recruitment": 0.4
+   }
+  },
+  {
+   "key": "training-delivery",
+   "label": "Training delivery",
+   "aliases": [
+    "conducting training",
+    "workshops",
+    "facilitation",
+    "staff training"
+   ],
+   "related": {
+    "teaching": 0.4,
+    "presenting": 0.4
+   }
+  },
+  {
+   "key": "business-analysis",
+   "label": "Business analysis",
+   "aliases": [
+    "business analyst skills",
+    "gap analysis",
+    "swot analysis"
+   ],
+   "related": {
+    "requirements-gathering": 0.4
+   }
+  },
+  {
+   "key": "requirements-gathering",
+   "label": "Requirements gathering",
+   "aliases": [
+    "requirements elicitation",
+    "requirements analysis",
+    "user stories",
+    "srs",
+    "use cases"
+   ],
+   "related": {
+    "software-requirements": 0.5
+   }
+  },
+  {
+   "key": "process-modelling",
+   "label": "Business process modelling",
+   "aliases": [
+    "bpmn",
+    "process mapping",
+    "process modeling",
+    "flowcharts",
+    "visio"
+   ],
+   "related": {
+    "business-analysis": 0.3
+   }
+  },
+  {
+   "key": "project-management",
+   "label": "Project management",
+   "aliases": [
+    "pmp",
+    "project planning",
+    "ms project",
+    "project coordination",
+    "پروجیکٹ مینجمنٹ"
+   ]
+  },
+  {
+   "key": "stakeholder-communication",
+   "label": "Stakeholder communication",
+   "kind": "soft",
+   "aliases": [
+    "stakeholder management",
+    "client communication",
+    "stakeholders"
+   ]
+  },
+  {
+   "key": "economics",
+   "label": "Economic analysis",
+   "aliases": [
+    "economics",
+    "معاشیات",
+    "maashiyat"
+   ]
+  },
+  {
+   "key": "econometrics",
+   "label": "Econometrics",
+   "aliases": [
+    "panel data"
+   ],
+   "related": {
+    "statistics": 0.6
+   }
+  },
+  {
+   "key": "policy-analysis",
+   "label": "Policy analysis",
+   "aliases": [
+    "public policy",
+    "policy research",
+    "policy writing"
+   ]
+  },
+  {
+   "key": "ms-office",
+   "label": "Microsoft Office",
+   "proper": true,
+   "aliases": [
+    "ms office",
+    "microsoft word",
+    "ms word",
+    "powerpoint",
+    "ms powerpoint",
+    "outlook",
+    "office"
+   ]
+  },
+  {
+   "key": "record-keeping",
+   "label": "Record keeping",
+   "aliases": [
+    "filing",
+    "documentation",
+    "record management",
+    "records",
+    "ریکارڈ"
+   ]
+  },
+  {
+   "key": "report-writing",
+   "label": "Report writing",
+   "kind": "soft",
+   "aliases": [
+    "writing reports",
+    "رپورٹ لکھنا",
+    "report likhna"
+   ]
+  },
+  {
+   "key": "presenting",
+   "label": "Presenting findings",
+   "kind": "soft",
+   "aliases": [
+    "presentation",
+    "presentations",
+    "presentation skills",
+    "پریزنٹیشن"
+   ]
+  },
+  {
+   "key": "communication",
+   "label": "Communication",
+   "kind": "soft",
+   "aliases": [
+    "communication skills",
+    "verbal communication",
+    "بات چیت",
+    "baat cheet",
+    "interpersonal skills"
+   ]
+  },
+  {
+   "key": "english-communication",
+   "label": "English communication",
+   "kind": "soft",
+   "proper": true,
+   "aliases": [
+    "english",
+    "spoken english",
+    "english speaking",
+    "written english",
+    "انگریزی",
+    "angrezi"
+   ]
+  },
+  {
+   "key": "urdu-writing",
+   "label": "Urdu writing",
+   "kind": "soft",
+   "proper": true,
+   "aliases": [
+    "urdu",
+    "اردو",
+    "urdu typing",
+    "urdu composing",
+    "inpage"
+   ]
+  },
+  {
+   "key": "team-leadership",
+   "label": "Team leadership",
+   "kind": "soft",
+   "aliases": [
+    "leadership",
+    "leading a team",
+    "team lead",
+    "supervising",
+    "supervision",
+    "قیادت"
+   ]
+  },
+  {
+   "key": "time-management",
+   "label": "Time management",
+   "kind": "soft",
+   "aliases": [
+    "meeting deadlines",
+    "waqt ki pabandi",
+    "وقت کی پابندی",
+    "prioritisation",
+    "prioritization"
+   ]
+  },
+  {
+   "key": "problem-solving",
+   "label": "Problem solving",
+   "kind": "soft",
+   "aliases": [
+    "problem-solving",
+    "solving problems",
+    "مسئلہ حل کرنا",
+    "masla hal karna"
+   ]
+  },
+  {
+   "key": "teamwork",
+   "label": "Teamwork",
+   "kind": "soft",
+   "aliases": [
+    "team player",
+    "collaboration",
+    "working in teams",
+    "ٹیم ورک"
+   ]
+  },
+  {
+   "key": "attention-to-detail",
+   "label": "Attention to detail",
+   "kind": "soft",
+   "aliases": [
+    "detail oriented",
+    "detail-oriented",
+    "accuracy",
+    "carefulness"
+   ]
+  },
+  {
+   "key": "critical-thinking",
+   "label": "Critical thinking",
+   "kind": "soft",
+   "aliases": [
+    "analytical thinking",
+    "reasoning",
+    "logical thinking"
+   ]
+  },
+  {
+   "key": "creativity",
+   "label": "Creativity",
+   "kind": "soft",
+   "aliases": [
+    "creative thinking",
+    "innovation",
+    "تخلیقی صلاحیت",
+    "creative"
+   ]
+  },
+  {
+   "key": "empathy",
+   "label": "Empathy",
+   "kind": "soft",
+   "aliases": [
+    "compassion",
+    "patience with people",
+    "active listening",
+    "ہمدردی"
+   ]
+  },
+  {
+   "key": "autocad",
+   "label": "AutoCAD",
+   "aliases": [
+    "auto cad",
+    "cad",
+    "drafting software",
+    "آٹو کیڈ",
+    "civil 3d"
+   ],
+   "related": {
+    "technical-drawing": 0.5
+   }
+  },
+  {
+   "key": "technical-drawing",
+   "label": "Technical drawing",
+   "aliases": [
+    "blueprints",
+    "engineering drawing",
+    "reading drawings",
+    "drawing interpretation",
+    "draftsman"
+   ]
+  },
+  {
+   "key": "structural-analysis",
+   "label": "Structural analysis",
+   "aliases": [
+    "structural design"
+   ]
+  },
+  {
+   "key": "surveying",
+   "label": "Land surveying",
+   "aliases": [
+    "surveying",
+    "total station",
+    "levelling",
+    "leveling",
+    "gps survey"
+   ]
+  },
+  {
+   "key": "construction-management",
+   "label": "Construction management",
+   "aliases": [
+    "site supervision",
+    "site management",
+    "construction supervision",
+    "site engineer"
+   ]
+  },
+  {
+   "key": "quantity-surveying",
+   "label": "Quantity surveying",
+   "aliases": [
+    "boq",
+    "bill of quantities",
+    "cost estimation",
+    "estimation",
+    "rate analysis"
+   ]
+  },
+  {
+   "key": "building-codes",
+   "label": "Building codes",
+   "aliases": [
+    "building code of pakistan",
+    "bcp",
+    "aci code",
+    "design codes"
+   ]
+  },
+  {
+   "key": "circuit-analysis",
+   "label": "Circuit analysis",
+   "aliases": [
+    "electric circuits",
+    "circuit design",
+    "circuit theory"
+   ]
+  },
+  {
+   "key": "power-systems",
+   "label": "Power systems",
+   "aliases": [
+    "power distribution",
+    "transmission lines",
+    "electrical power",
+    "grid stations",
+    "switchgear"
+   ]
+  },
+  {
+   "key": "plc",
+   "label": "PLC programming",
+   "aliases": [
+    "plc",
+    "scada",
+    "industrial automation",
+    "hmi",
+    "automation"
+   ]
+  },
+  {
+   "key": "matlab",
+   "label": "MATLAB",
+   "aliases": [
+    "simulink"
+   ]
+  },
+  {
+   "key": "electrical-wiring",
+   "label": "Electrical wiring",
+   "aliases": [
+    "house wiring",
+    "wiring",
+    "بجلی کی وائرنگ",
+    "wiring karna",
+    "electrical installation"
+   ]
+  },
+  {
+   "key": "electrical-safety",
+   "label": "Electrical safety",
+   "aliases": [
+    "lockout tagout",
+    "earthing",
+    "electrical safety procedures"
+   ]
+  },
+  {
+   "key": "solar-installation",
+   "label": "Solar PV installation",
+   "aliases": [
+    "solar panels",
+    "solar installation",
+    "solar system",
+    "solar pv",
+    "سولر",
+    "solar inverter"
+   ]
+  },
+  {
+   "key": "mechanical-design",
+   "label": "Mechanical design",
+   "aliases": [
+    "machine design"
+   ]
+  },
+  {
+   "key": "thermodynamics",
+   "label": "Thermodynamics",
+   "aliases": [
+    "thermal engineering"
+   ]
+  },
+  {
+   "key": "hvac",
+   "label": "HVAC systems",
+   "aliases": [
+    "hvac",
+    "air conditioning",
+    "refrigeration",
+    "ac repair",
+    "اے سی"
+   ]
+  },
+  {
+   "key": "manufacturing-processes",
+   "label": "Manufacturing processes",
+   "aliases": [
+    "manufacturing",
+    "production engineering"
+   ]
+  },
+  {
+   "key": "maintenance",
+   "label": "Maintenance planning",
+   "aliases": [
+    "preventive maintenance",
+    "plant maintenance",
+    "maintenance"
+   ]
+  },
+  {
+   "key": "quality-control",
+   "label": "Quality control",
+   "aliases": [
+    "qc",
+    "quality control",
+    "quality assurance",
+    "iso 9001",
+    "inspection"
+   ]
+  },
+  {
+   "key": "health-and-safety",
+   "label": "Health and safety",
+   "aliases": [
+    "hse",
+    "occupational safety",
+    "osha",
+    "nebosh",
+    "workplace safety"
+   ]
+  },
+  {
+   "key": "pharmacology",
+   "label": "Pharmacology",
+   "aliases": [
+    "drug knowledge",
+    "pharmaceutical sciences",
+    "pharmacy practice",
+    "ادویات"
+   ]
+  },
+  {
+   "key": "dispensing",
+   "label": "Dispensing medicines",
+   "aliases": [
+    "dispensing",
+    "prescription handling",
+    "medicine dispensing"
+   ]
+  },
+  {
+   "key": "patient-counselling",
+   "label": "Patient counselling",
+   "aliases": [
+    "patient counseling",
+    "patient education",
+    "medication counselling"
+   ],
+   "related": {
+    "counselling": 0.3
+   }
+  },
+  {
+   "key": "lab-testing",
+   "label": "Laboratory testing",
+   "aliases": [
+    "lab tests",
+    "clinical laboratory",
+    "pathology tests",
+    "blood tests",
+    "lab work",
+    "لیبارٹری"
+   ]
+  },
+  {
+   "key": "microscopy",
+   "label": "Microscopy",
+   "aliases": [
+    "microscope",
+    "slide preparation"
+   ]
+  },
+  {
+   "key": "sample-collection",
+   "label": "Sample collection",
+   "aliases": [
+    "phlebotomy",
+    "blood sampling",
+    "specimen collection"
+   ]
+  },
+  {
+   "key": "lab-safety",
+   "label": "Laboratory safety",
+   "aliases": [
+    "biosafety",
+    "lab safety"
+   ]
+  },
+  {
+   "key": "infection-control",
+   "label": "Infection control",
+   "aliases": [
+    "sterilisation",
+    "sterilization",
+    "hygiene protocols",
+    "infection prevention"
+   ]
+  },
+  {
+   "key": "patient-care",
+   "label": "Patient care",
+   "aliases": [
+    "bedside care",
+    "nursing care",
+    "مریض کی دیکھ بھال",
+    "caring for patients"
+   ]
+  },
+  {
+   "key": "vital-signs",
+   "label": "Vital signs monitoring",
+   "aliases": [
+    "vitals",
+    "blood pressure",
+    "bp monitoring",
+    "temperature and pulse"
+   ]
+  },
+  {
+   "key": "medication-administration",
+   "label": "Medication administration",
+   "aliases": [
+    "giving injections",
+    "iv cannulation",
+    "injections",
+    "drip"
+   ]
+  },
+  {
+   "key": "first-aid",
+   "label": "First aid and BLS",
+   "aliases": [
+    "first aid",
+    "bls",
+    "cpr",
+    "basic life support",
+    "ابتدائی طبی امداد"
+   ]
+  },
+  {
+   "key": "clinical-diagnosis",
+   "label": "Clinical diagnosis",
+   "aliases": [
+    "diagnosis",
+    "clinical examination"
+   ]
+  },
+  {
+   "key": "medical-knowledge",
+   "label": "Medical knowledge",
+   "aliases": [
+    "medicine",
+    "clinical medicine",
+    "general medicine"
+   ]
+  },
+  {
+   "key": "medical-records",
+   "label": "Medical records",
+   "aliases": [
+    "patient records",
+    "emr",
+    "hmis",
+    "health records"
+   ]
+  },
+  {
+   "key": "teaching",
+   "label": "Teaching",
+   "aliases": [
+    "tutoring",
+    "instruction",
+    "classroom teaching",
+    "پڑھانا",
+    "parhana",
+    "tuition",
+    "tuitions"
+   ],
+   "related": {
+    "training-delivery": 0.6,
+    "presenting": 0.4
+   }
+  },
+  {
+   "key": "lesson-planning",
+   "label": "Lesson planning",
+   "aliases": [
+    "lesson plans",
+    "curriculum planning",
+    "course design",
+    "scheme of work"
+   ]
+  },
+  {
+   "key": "classroom-management",
+   "label": "Classroom management",
+   "aliases": [
+    "class discipline",
+    "managing a class"
+   ]
+  },
+  {
+   "key": "assessment",
+   "label": "Student assessment",
+   "aliases": [
+    "grading",
+    "exam design",
+    "assessment design",
+    "marking papers",
+    "paper checking"
+   ]
+  },
+  {
+   "key": "research-methods",
+   "label": "Research methods",
+   "aliases": [
+    "research",
+    "academic research",
+    "research methodology",
+    "تحقیق",
+    "tehqeeq",
+    "literature review"
+   ]
+  },
+  {
+   "key": "academic-writing",
+   "label": "Academic writing",
+   "aliases": [
+    "research papers",
+    "thesis writing",
+    "publishing papers",
+    "journal articles"
+   ]
+  },
+  {
+   "key": "counselling",
+   "label": "Counselling",
+   "aliases": [
+    "counseling",
+    "guidance",
+    "مشاورت",
+    "therapy"
+   ]
+  },
+  {
+   "key": "psychological-assessment",
+   "label": "Psychological assessment",
+   "aliases": [
+    "psychometric testing",
+    "psychological testing",
+    "psychodiagnostics"
+   ]
+  },
+  {
+   "key": "legal-research",
+   "label": "Legal research",
+   "aliases": [
+    "case law",
+    "case law research",
+    "legal analysis"
+   ]
+  },
+  {
+   "key": "legal-drafting",
+   "label": "Legal drafting",
+   "aliases": [
+    "contract drafting",
+    "pleadings",
+    "drafting petitions",
+    "deeds"
+   ]
+  },
+  {
+   "key": "advocacy",
+   "label": "Court advocacy",
+   "aliases": [
+    "litigation",
+    "arguing cases",
+    "court proceedings",
+    "court practice"
+   ]
+  },
+  {
+   "key": "contract-law",
+   "label": "Contract law",
+   "aliases": [
+    "contracts",
+    "corporate law",
+    "commercial law"
+   ]
+  },
+  {
+   "key": "news-writing",
+   "label": "News writing",
+   "aliases": [
+    "news reporting",
+    "journalism",
+    "خبر نگاری"
+   ]
+  },
+  {
+   "key": "interviewing",
+   "label": "Interviewing",
+   "aliases": [
+    "conducting interviews",
+    "interview skills"
+   ]
+  },
+  {
+   "key": "editing",
+   "label": "Editing and proofreading",
+   "aliases": [
+    "proofreading",
+    "copy editing",
+    "editing"
+   ]
+  },
+  {
+   "key": "fact-checking",
+   "label": "Fact-checking",
+   "aliases": [
+    "verification",
+    "fact checking",
+    "source verification"
+   ]
+  },
+  {
+   "key": "storytelling",
+   "label": "Storytelling",
+   "aliases": [
+    "story writing",
+    "narrative writing",
+    "scriptwriting",
+    "script writing"
+   ]
+  },
+  {
+   "key": "translation",
+   "label": "Translation",
+   "aliases": [
+    "translating",
+    "urdu english translation",
+    "ترجمہ",
+    "tarjuma"
+   ]
+  },
+  {
+   "key": "crop-management",
+   "label": "Crop management",
+   "aliases": [
+    "crop production",
+    "farming",
+    "kheti bari",
+    "کھیتی باڑی",
+    "کاشتکاری"
+   ]
+  },
+  {
+   "key": "soil-science",
+   "label": "Soil science",
+   "aliases": [
+    "soil testing",
+    "soil fertility",
+    "soil analysis"
+   ]
+  },
+  {
+   "key": "pest-management",
+   "label": "Pest management",
+   "aliases": [
+    "ipm",
+    "integrated pest management",
+    "pesticides",
+    "plant protection"
+   ]
+  },
+  {
+   "key": "irrigation",
+   "label": "Irrigation management",
+   "aliases": [
+    "irrigation",
+    "water management",
+    "drip irrigation"
+   ]
+  },
+  {
+   "key": "farmer-advisory",
+   "label": "Farmer advisory",
+   "aliases": [
+    "agricultural extension",
+    "extension services",
+    "farmer training"
+   ]
+  },
+  {
+   "key": "pytorch",
+   "label": "PyTorch",
+   "proper": true,
+   "aliases": [
+    "pytorch",
+    "torch",
+    "pytorch lightning"
+   ],
+   "related": {
+    "deep-learning": 0.5,
+    "tensorflow": 0.4
+   }
+  },
+  {
+   "key": "tensorflow",
+   "label": "TensorFlow and Keras",
+   "proper": true,
+   "aliases": [
+    "tensorflow",
+    "keras",
+    "tf.keras"
+   ],
+   "related": {
+    "deep-learning": 0.5,
+    "pytorch": 0.4
+   }
+  },
+  {
+   "key": "nlp",
+   "label": "Natural language processing",
+   "aliases": [
+    "nlp",
+    "natural language processing",
+    "text classification",
+    "named entity recognition",
+    "spacy",
+    "nltk",
+    "sentiment analysis",
+    "text mining",
+    "language processing",
+    "text summarisation",
+    "text summarization",
+    "topic modelling",
+    "question answering",
+    "machine translation"
+   ],
+   "related": {
+    "machine-learning": 0.3,
+    "llm": 0.4
+   }
+  },
+  {
+   "key": "computer-vision",
+   "label": "Computer vision",
+   "aliases": [
+    "computer vision",
+    "opencv",
+    "image processing",
+    "object detection",
+    "image classification",
+    "yolo",
+    "image segmentation",
+    "face recognition",
+    "pose estimation",
+    "video analytics",
+    "detectron2",
+    "کمپیوٹر وژن"
+   ],
+   "related": {
+    "deep-learning": 0.4
+   }
+  },
+  {
+   "key": "llm",
+   "label": "Large language models (LLMs)",
+   "aliases": [
+    "llm",
+    "llms",
+    "large language models",
+    "large language model",
+    "openai api",
+    "chatgpt api",
+    "gemini api",
+    "foundation models",
+    "claude api",
+    "anthropic api",
+    "llama models",
+    "open source llms"
+   ],
+   "related": {
+    "nlp": 0.4,
+    "prompt-engineering": 0.3,
+    "deep-learning": 0.2
+   }
+  },
+  {
+   "key": "rag",
+   "label": "Retrieval-augmented generation (RAG)",
+   "aliases": [
+    "rag",
+    "retrieval augmented generation",
+    "retrieval-augmented generation",
+    "graphrag",
+    "hybrid search",
+    "reranking",
+    "rerankers"
+   ],
+   "related": {
+    "llm": 0.5,
+    "vector-databases": 0.4
+   }
+  },
+  {
+   "key": "prompt-engineering",
+   "label": "Prompt engineering",
+   "aliases": [
+    "prompt engineering",
+    "prompting",
+    "prompt design",
+    "prompt writing",
+    "context engineering",
+    "prompt optimisation",
+    "few-shot prompting",
+    "chain of thought",
+    "پرامپٹ انجینئرنگ"
+   ],
+   "related": {
+    "llm": 0.4
+   }
+  },
+  {
+   "key": "ai-agents",
+   "label": "AI agents",
+   "aliases": [
+    "ai agents",
+    "ai agent",
+    "agentic ai",
+    "langgraph",
+    "crewai",
+    "autogen",
+    "multi-agent systems",
+    "agent frameworks",
+    "agentic workflows",
+    "openai agents sdk",
+    "google adk",
+    "semantic kernel",
+    "smolagents"
+   ],
+   "related": {
+    "llm": 0.5,
+    "rag": 0.3
+   }
+  },
+  {
+   "key": "vector-databases",
+   "label": "Vector databases",
+   "aliases": [
+    "vector database",
+    "vector databases",
+    "vector db",
+    "faiss",
+    "pinecone",
+    "chroma",
+    "chromadb",
+    "qdrant",
+    "weaviate",
+    "pgvector",
+    "milvus"
+   ],
+   "related": {
+    "rag": 0.4,
+    "database-design": 0.2
+   }
+  },
+  {
+   "key": "mlops",
+   "label": "MLOps",
+   "proper": true,
+   "aliases": [
+    "mlops",
+    "ml ops",
+    "model monitoring",
+    "llmops",
+    "ci/cd for ml",
+    "continuous training",
+    "drift detection",
+    "ml monitoring"
+   ],
+   "related": {
+    "docker": 0.3,
+    "machine-learning": 0.3,
+    "ci-cd": 0.3
+   }
+  },
+  {
+   "key": "llm-evaluation",
+   "label": "AI evaluation and testing",
+   "aliases": [
+    "llm evaluation",
+    "ai evaluation",
+    "model evaluation",
+    "evals",
+    "ai testing",
+    "benchmarking models",
+    "langsmith",
+    "langfuse",
+    "ragas",
+    "deepeval",
+    "promptfoo",
+    "llm observability"
+   ],
+   "related": {
+    "software-testing": 0.3,
+    "llm": 0.3
+   }
+  },
+  {
+   "key": "responsible-ai",
+   "label": "Responsible AI and ethics",
+   "aliases": [
+    "responsible ai",
+    "ai ethics",
+    "ai safety",
+    "bias testing",
+    "explainable ai",
+    "xai",
+    "fairness in ai",
+    "model interpretability",
+    "shap"
+   ],
+   "related": {
+    "critical-thinking": 0.2
+   }
+  },
+  {
+   "key": "data-annotation",
+   "label": "Data annotation",
+   "aliases": [
+    "data labelling",
+    "data labeling",
+    "annotation",
+    "data annotation",
+    "label studio",
+    "cvat",
+    "image annotation",
+    "text annotation",
+    "ai training data",
+    "ڈیٹا لیبلنگ"
+   ],
+   "related": {
+    "attention-to-detail": 0.3,
+    "data-entry": 0.3
+   }
+  },
+  {
+   "key": "math-for-ml",
+   "label": "Mathematics for machine learning",
+   "aliases": [
+    "maths for ml",
+    "math for ml",
+    "mathematics for machine learning",
+    "gradient descent"
+   ],
+   "related": {
+    "statistics": 0.5
+   }
+  },
+  {
+   "key": "kubernetes",
+   "label": "Kubernetes",
+   "proper": true,
+   "aliases": [
+    "kubernetes",
+    "k8s",
+    "helm",
+    "openshift",
+    "eks",
+    "aks",
+    "gke"
+   ],
+   "related": {
+    "docker": 0.5
+   }
+  },
+  {
+   "key": "ci-cd",
+   "label": "CI/CD pipelines",
+   "proper": true,
+   "aliases": [
+    "ci/cd",
+    "ci cd",
+    "continuous integration",
+    "continuous delivery",
+    "continuous deployment",
+    "github actions",
+    "jenkins",
+    "gitlab ci",
+    "azure devops pipelines"
+   ],
+   "related": {
+    "git": 0.3
+   }
+  },
+  {
+   "key": "infrastructure-as-code",
+   "label": "Infrastructure as code",
+   "aliases": [
+    "terraform",
+    "ansible",
+    "cloudformation",
+    "pulumi",
+    "infrastructure as code",
+    "iac",
+    "bicep"
+   ],
+   "related": {
+    "cloud": 0.3
+   }
+  },
+  {
+   "key": "monitoring",
+   "label": "Monitoring and observability",
+   "aliases": [
+    "monitoring",
+    "observability",
+    "prometheus",
+    "grafana",
+    "elk stack",
+    "datadog",
+    "new relic",
+    "alerting"
+   ],
+   "related": {
+    "troubleshooting": 0.3,
+    "siem": 0.2
+   }
+  },
+  {
+   "key": "system-design",
+   "label": "System design and architecture",
+   "aliases": [
+    "system design",
+    "software architecture",
+    "solution architecture",
+    "microservices",
+    "distributed systems",
+    "scalability",
+    "high level design"
+   ],
+   "related": {
+    "rest-api": 0.3,
+    "cloud": 0.3,
+    "oop": 0.2
+   }
+  },
+  {
+   "key": "data-warehousing",
+   "label": "Data warehousing",
+   "aliases": [
+    "data warehouse",
+    "data warehousing",
+    "snowflake",
+    "bigquery",
+    "redshift",
+    "data lake",
+    "lakehouse",
+    "synapse"
+   ],
+   "related": {
+    "data-modelling": 0.4,
+    "sql": 0.3,
+    "etl": 0.3
+   }
+  },
+  {
+   "key": "typescript",
+   "label": "TypeScript",
+   "proper": true,
+   "aliases": [
+    "typescript",
+    "type script"
+   ],
+   "related": {
+    "javascript": 0.6
+   }
+  },
+  {
+   "key": "python-web",
+   "label": "Python web frameworks",
+   "aliases": [
+    "django",
+    "flask",
+    "python backend",
+    "python web development",
+    "django framework"
+   ],
+   "related": {
+    "python": 0.4,
+    "rest-api": 0.4
+   }
+  },
+  {
+   "key": "game-engines",
+   "label": "Game engines (Unity, Unreal)",
+   "proper": true,
+   "aliases": [
+    "unity",
+    "unity3d",
+    "unity 3d",
+    "unreal engine",
+    "unreal",
+    "godot",
+    "game development",
+    "game dev",
+    "گیم ڈویلپمنٹ"
+   ],
+   "related": {
+    "csharp": 0.3,
+    "cpp": 0.3
+   }
+  },
+  {
+   "key": "blockchain",
+   "label": "Blockchain and smart contracts",
+   "aliases": [
+    "blockchain",
+    "solidity",
+    "smart contracts",
+    "ethereum",
+    "web3",
+    "hyperledger",
+    "dapps"
+   ],
+   "related": {
+    "javascript": 0.2
+   }
+  },
+  {
+   "key": "ar-vr",
+   "label": "AR and VR development",
+   "proper": true,
+   "aliases": [
+    "augmented reality",
+    "virtual reality",
+    "ar/vr",
+    "xr",
+    "mixed reality",
+    "arcore",
+    "arkit",
+    "oculus",
+    "meta quest",
+    "vr development"
+   ],
+   "related": {
+    "game-engines": 0.5
+   }
+  },
+  {
+   "key": "embedded-systems",
+   "label": "Embedded systems",
+   "aliases": [
+    "embedded systems",
+    "embedded c",
+    "stm32",
+    "esp32",
+    "firmware",
+    "rtos",
+    "raspberry pi"
+   ],
+   "related": {
+    "cpp": 0.3,
+    "circuit-analysis": 0.3
+   }
+  },
+  {
+   "key": "iot",
+   "label": "Internet of Things (IoT)",
+   "proper": true,
+   "aliases": [
+    "iot",
+    "internet of things",
+    "mqtt",
+    "smart devices",
+    "home automation"
+   ],
+   "related": {
+    "embedded-systems": 0.5,
+    "networking": 0.2
+   }
+  },
+  {
+   "key": "robotics",
+   "label": "Robotics and ROS",
+   "proper": true,
+   "aliases": [
+    "robotics",
+    "ros",
+    "ros2",
+    "ros 2",
+    "robot operating system",
+    "robot programming",
+    "motion planning",
+    "روبوٹکس"
+   ],
+   "related": {
+    "embedded-systems": 0.3,
+    "computer-vision": 0.2
+   }
+  },
+  {
+   "key": "ux-research",
+   "label": "UX research",
+   "proper": true,
+   "aliases": [
+    "user research",
+    "usability testing",
+    "ux research",
+    "user interviews",
+    "personas",
+    "user journeys",
+    "user experience research"
+   ],
+   "related": {
+    "ui-design": 0.4,
+    "empathy": 0.2
+   }
+  },
+  {
+   "key": "product-management",
+   "label": "Product management",
+   "aliases": [
+    "product management",
+    "product manager",
+    "product roadmap",
+    "product strategy",
+    "product requirements",
+    "prd"
+   ],
+   "related": {
+    "business-analysis": 0.4,
+    "project-management": 0.3
+   }
+  },
+  {
+   "key": "cloud-security",
+   "label": "Cloud security",
+   "aliases": [
+    "cloud security",
+    "iam",
+    "identity and access management",
+    "aws security",
+    "azure security",
+    "zero trust",
+    "cspm"
+   ],
+   "related": {
+    "cybersecurity": 0.5,
+    "cloud": 0.4
+   }
+  },
+  {
+   "key": "it-governance",
+   "label": "IT governance, risk and compliance",
+   "proper": true,
+   "aliases": [
+    "grc",
+    "it audit",
+    "iso 27001",
+    "cobit",
+    "nist framework",
+    "information security audit"
+   ],
+   "related": {
+    "auditing": 0.4,
+    "cybersecurity": 0.3
+   }
+  },
+  {
+   "key": "erp-systems",
+   "label": "ERP systems (SAP, Odoo)",
+   "proper": true,
+   "aliases": [
+    "erp",
+    "sap",
+    "odoo",
+    "oracle erp",
+    "dynamics 365",
+    "sap fico",
+    "sap mm",
+    "sap sd",
+    "enterprise resource planning"
+   ],
+   "related": {
+    "accounting-software": 0.3,
+    "business-analysis": 0.3
+   }
+  },
+  {
+   "key": "technical-writing",
+   "label": "Technical writing",
+   "aliases": [
+    "technical writing",
+    "api documentation",
+    "user manuals",
+    "technical documentation",
+    "docs as code"
+   ],
+   "related": {
+    "report-writing": 0.5
+   }
+  },
+  {
+   "key": "consulting",
+   "label": "Consulting and client delivery",
+   "kind": "soft",
+   "aliases": [
+    "consulting",
+    "client delivery",
+    "solution consulting",
+    "pre-sales",
+    "presales",
+    "client management",
+    "consultancy"
+   ],
+   "related": {
+    "stakeholder-communication": 0.4,
+    "business-analysis": 0.3
+   }
+  },
+  {
+   "key": "shell-scripting",
+   "label": "Shell scripting",
+   "aliases": [
+    "bash",
+    "shell scripting",
+    "powershell",
+    "bash scripting",
+    "shell scripts"
+   ],
+   "related": {
+    "linux": 0.4,
+    "programming": 0.2
+   }
+  },
+  {
+   "key": "calculus",
+   "label": "Calculus",
+   "aliases": [
+    "differential calculus",
+    "integral calculus",
+    "multivariable calculus",
+    "calculus and analytical geometry",
+    "vector calculus",
+    "کیلکولس"
+   ],
+   "related": {
+    "math-for-ml": 0.5
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "linear-algebra",
+   "label": "Linear algebra",
+   "aliases": [
+    "matrix algebra",
+    "matrices",
+    "vectors and matrices",
+    "eigenvalues",
+    "لینیئر الجبرا"
+   ],
+   "related": {
+    "math-for-ml": 0.6
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "real-analysis",
+   "label": "Real analysis",
+   "aliases": [
+    "mathematical analysis",
+    "measure theory"
+   ],
+   "related": {
+    "calculus": 0.5
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "complex-analysis",
+   "label": "Complex analysis",
+   "aliases": [
+    "complex variables",
+    "complex numbers"
+   ],
+   "related": {
+    "calculus": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "differential-equations",
+   "label": "Differential equations",
+   "aliases": [
+    "ordinary differential equations",
+    "odes",
+    "ode",
+    "partial differential equations",
+    "pdes",
+    "pde"
+   ],
+   "related": {
+    "calculus": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "abstract-algebra",
+   "label": "Abstract algebra",
+   "aliases": [
+    "group theory",
+    "ring theory",
+    "modern algebra"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "discrete-mathematics",
+   "label": "Discrete mathematics",
+   "aliases": [
+    "discrete structures",
+    "discrete maths",
+    "discrete math",
+    "combinatorics",
+    "set theory"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "graph-theory",
+   "label": "Graph theory",
+   "aliases": [
+    "graphs and networks"
+   ],
+   "related": {
+    "discrete-mathematics": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "number-theory",
+   "label": "Number theory",
+   "aliases": [
+    "elementary number theory"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "topology",
+   "label": "Topology",
+   "aliases": [
+    "point set topology",
+    "general topology"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "numerical-analysis",
+   "label": "Numerical analysis",
+   "aliases": [
+    "numerical methods",
+    "numerical computing",
+    "numerical computation"
+   ],
+   "related": {
+    "math-for-ml": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "probability",
+   "label": "Probability theory",
+   "aliases": [
+    "probability",
+    "probability distributions",
+    "random variables",
+    "stochastic processes"
+   ],
+   "related": {
+    "statistics": 0.5,
+    "math-for-ml": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "statistical-inference",
+   "label": "Statistical inference",
+   "aliases": [
+    "hypothesis testing",
+    "inferential statistics",
+    "confidence intervals",
+    "significance testing"
+   ],
+   "related": {
+    "statistics": 0.7
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "regression-analysis",
+   "label": "Regression analysis",
+   "aliases": [
+    "linear regression",
+    "regression modelling",
+    "regression modeling",
+    "logistic regression",
+    "regression"
+   ],
+   "related": {
+    "statistics": 0.5,
+    "data-analysis": 0.3,
+    "econometrics": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "time-series",
+   "label": "Time series analysis",
+   "aliases": [
+    "time series",
+    "forecasting models",
+    "arima",
+    "time series forecasting",
+    "sarima",
+    "facebook prophet"
+   ],
+   "related": {
+    "statistics": 0.5,
+    "econometrics": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "sampling",
+   "label": "Sampling techniques",
+   "aliases": [
+    "sampling",
+    "sampling design",
+    "survey sampling"
+   ],
+   "related": {
+    "survey-methods": 0.6,
+    "statistics": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "multivariate-analysis",
+   "label": "Multivariate analysis",
+   "aliases": [
+    "multivariate statistics",
+    "factor analysis",
+    "principal component analysis"
+   ],
+   "related": {
+    "statistics": 0.5
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "bayesian-statistics",
+   "label": "Bayesian statistics",
+   "aliases": [
+    "bayesian inference",
+    "bayesian methods"
+   ],
+   "related": {
+    "statistics": 0.5
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "biostatistics",
+   "label": "Biostatistics",
+   "aliases": [
+    "medical statistics",
+    "biometry"
+   ],
+   "related": {
+    "statistics": 0.6
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "operations-research",
+   "label": "Operations research",
+   "aliases": [
+    "linear programming",
+    "operational research",
+    "queuing theory",
+    "simulation modelling"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "optimisation",
+   "label": "Mathematical optimisation",
+   "aliases": [
+    "optimisation",
+    "optimization",
+    "convex optimisation",
+    "convex optimization",
+    "mathematical optimization"
+   ],
+   "related": {
+    "math-for-ml": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "mathematical-modelling",
+   "label": "Mathematical modelling",
+   "aliases": [
+    "mathematical modeling"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "mathematical-proofs",
+   "label": "Mathematical proofs and logic",
+   "aliases": [
+    "proof writing",
+    "mathematical logic",
+    "proofs"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "latex",
+   "label": "LaTeX",
+   "proper": true,
+   "aliases": [
+    "overleaf",
+    "tex"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "mathematica",
+   "label": "Mathematica and Maple",
+   "proper": true,
+   "aliases": [
+    "mathematica",
+    "wolfram mathematica",
+    "maple"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "data-mining",
+   "label": "Data mining",
+   "aliases": [
+    "knowledge discovery",
+    "pattern mining",
+    "association rules"
+   ],
+   "related": {
+    "machine-learning": 0.4,
+    "data-analysis": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "classical-mechanics",
+   "label": "Classical mechanics",
+   "aliases": [
+    "mechanics",
+    "newtonian mechanics",
+    "lagrangian mechanics"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "electromagnetism",
+   "label": "Electromagnetism",
+   "aliases": [
+    "electricity and magnetism",
+    "electromagnetic theory",
+    "electrodynamics"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "quantum-mechanics",
+   "label": "Quantum mechanics",
+   "aliases": [
+    "quantum physics",
+    "quantum theory"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "thermal-physics",
+   "label": "Thermal and statistical physics",
+   "aliases": [
+    "statistical mechanics",
+    "statistical physics",
+    "thermal physics"
+   ],
+   "related": {
+    "thermodynamics": 0.5
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "optics",
+   "label": "Optics",
+   "aliases": [
+    "waves and optics",
+    "photonics",
+    "lasers"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "solid-state-physics",
+   "label": "Solid state physics",
+   "aliases": [
+    "condensed matter physics",
+    "semiconductor physics"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "nuclear-physics",
+   "label": "Nuclear physics",
+   "aliases": [
+    "nuclear and particle physics",
+    "particle physics"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "mathematical-physics",
+   "label": "Mathematical methods of physics",
+   "aliases": [
+    "mathematical physics",
+    "methods of mathematical physics"
+   ],
+   "related": {
+    "differential-equations": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "computational-physics",
+   "label": "Computational physics",
+   "aliases": [
+    "physics simulation",
+    "scientific computing"
+   ],
+   "related": {
+    "numerical-analysis": 0.5,
+    "programming": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "electronics",
+   "label": "Electronics",
+   "aliases": [
+    "analog electronics",
+    "analogue electronics",
+    "digital electronics",
+    "basic electronics",
+    "electronic devices"
+   ],
+   "related": {
+    "circuit-analysis": 0.6
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "lab-instrumentation",
+   "label": "Laboratory instrumentation",
+   "aliases": [
+    "instrumentation",
+    "oscilloscope",
+    "measurement and instrumentation",
+    "sensors"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "astronomy",
+   "label": "Astronomy and astrophysics",
+   "aliases": [
+    "astronomy",
+    "astrophysics",
+    "cosmology"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "renewable-energy",
+   "label": "Renewable energy systems",
+   "aliases": [
+    "renewable energy",
+    "wind energy",
+    "energy systems",
+    "green energy"
+   ],
+   "related": {
+    "solar-installation": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "organic-chemistry",
+   "label": "Organic chemistry",
+   "aliases": [
+    "organic synthesis"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "inorganic-chemistry",
+   "label": "Inorganic chemistry",
+   "aliases": [
+    "coordination chemistry"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "physical-chemistry",
+   "label": "Physical chemistry",
+   "aliases": [
+    "chemical kinetics",
+    "chemical thermodynamics"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "analytical-chemistry",
+   "label": "Analytical chemistry",
+   "aliases": [
+    "chemical analysis",
+    "titration",
+    "quantitative analysis",
+    "instrumental analysis"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "spectroscopy",
+   "label": "Spectroscopy",
+   "aliases": [
+    "uv-vis",
+    "ftir",
+    "ir spectroscopy",
+    "nmr",
+    "mass spectrometry",
+    "atomic absorption"
+   ],
+   "related": {
+    "analytical-chemistry": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "chromatography",
+   "label": "Chromatography",
+   "aliases": [
+    "hplc",
+    "gas chromatography",
+    "gc-ms",
+    "tlc",
+    "thin layer chromatography"
+   ],
+   "related": {
+    "analytical-chemistry": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "polymer-chemistry",
+   "label": "Polymer chemistry",
+   "aliases": [
+    "polymers",
+    "polymer science",
+    "plastics"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "environmental-chemistry",
+   "label": "Environmental chemistry",
+   "aliases": [
+    "pollution analysis",
+    "green chemistry"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "industrial-chemistry",
+   "label": "Industrial chemistry",
+   "aliases": [
+    "chemical industry",
+    "applied chemistry",
+    "process chemistry"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "chemical-safety",
+   "label": "Chemical safety and handling",
+   "aliases": [
+    "msds",
+    "sds",
+    "hazardous chemicals",
+    "chemical handling",
+    "chemical hygiene"
+   ],
+   "related": {
+    "lab-safety": 0.6
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "wet-lab",
+   "label": "Wet lab techniques",
+   "aliases": [
+    "laboratory techniques",
+    "lab techniques",
+    "pipetting",
+    "solution preparation",
+    "bench work"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "cell-biology",
+   "label": "Cell biology",
+   "aliases": [
+    "cytology",
+    "cell structure"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "molecular-biology",
+   "label": "Molecular biology",
+   "aliases": [
+    "pcr",
+    "dna extraction",
+    "gel electrophoresis",
+    "western blot",
+    "molecular techniques"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "genetics",
+   "label": "Genetics",
+   "aliases": [
+    "molecular genetics",
+    "heredity",
+    "genomics",
+    "population genetics"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "biochemistry",
+   "label": "Biochemistry",
+   "aliases": [
+    "metabolism",
+    "enzymology",
+    "enzymes"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "microbiology",
+   "label": "Microbiology",
+   "aliases": [
+    "bacteriology",
+    "virology",
+    "culturing microorganisms",
+    "aseptic technique",
+    "microbial culture",
+    "medical microbiology"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "immunology",
+   "label": "Immunology",
+   "aliases": [
+    "immune system",
+    "serology",
+    "elisa"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "zoology",
+   "label": "Zoology",
+   "aliases": [
+    "animal biology",
+    "animal diversity",
+    "animal taxonomy"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "botany",
+   "label": "Botany",
+   "aliases": [
+    "plant biology",
+    "plant sciences",
+    "plant taxonomy",
+    "plant physiology"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "ecology",
+   "label": "Ecology",
+   "aliases": [
+    "ecosystems",
+    "biodiversity",
+    "conservation biology",
+    "ecological surveys"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "physiology",
+   "label": "Physiology",
+   "aliases": [
+    "human physiology",
+    "animal physiology",
+    "body systems"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "anatomy",
+   "label": "Anatomy",
+   "aliases": [
+    "human anatomy",
+    "anatomy and physiology",
+    "gross anatomy"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "biotechnology",
+   "label": "Biotechnology techniques",
+   "aliases": [
+    "biotechnology",
+    "genetic engineering",
+    "recombinant dna",
+    "gene cloning"
+   ],
+   "related": {
+    "molecular-biology": 0.5
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "tissue-culture",
+   "label": "Tissue culture",
+   "aliases": [
+    "cell culture",
+    "plant tissue culture",
+    "animal cell culture"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "bioinformatics",
+   "label": "Bioinformatics",
+   "aliases": [
+    "sequence analysis",
+    "blast",
+    "computational biology",
+    "genome analysis"
+   ],
+   "related": {
+    "programming": 0.2
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "evolution",
+   "label": "Evolutionary biology",
+   "aliases": [
+    "evolution",
+    "phylogenetics"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "entomology",
+   "label": "Entomology",
+   "aliases": [
+    "insect science",
+    "insects"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "parasitology",
+   "label": "Parasitology",
+   "aliases": [
+    "parasites"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "fisheries",
+   "label": "Fisheries and aquaculture",
+   "aliases": [
+    "aquaculture",
+    "fish farming",
+    "fisheries"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "wildlife",
+   "label": "Wildlife management",
+   "aliases": [
+    "wildlife conservation",
+    "wildlife"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "environmental-impact",
+   "label": "Environmental impact assessment",
+   "aliases": [
+    "eia",
+    "environmental assessment",
+    "environmental audit"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "gis",
+   "label": "GIS and remote sensing",
+   "aliases": [
+    "gis",
+    "arcgis",
+    "qgis",
+    "geographic information systems",
+    "remote sensing",
+    "cartography"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "climate-change",
+   "label": "Climate change and sustainability",
+   "aliases": [
+    "climate change",
+    "sustainability",
+    "climate science",
+    "carbon footprint"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "waste-management",
+   "label": "Waste management",
+   "aliases": [
+    "solid waste management",
+    "recycling",
+    "waste disposal"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "water-quality",
+   "label": "Water quality testing",
+   "aliases": [
+    "water analysis",
+    "water testing",
+    "water quality"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "pathology",
+   "label": "Pathology",
+   "aliases": [
+    "histopathology",
+    "general pathology",
+    "morbid anatomy"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "haematology",
+   "label": "Haematology",
+   "aliases": [
+    "hematology",
+    "blood bank",
+    "blood transfusion",
+    "blood grouping"
+   ],
+   "related": {
+    "lab-testing": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "clinical-chemistry",
+   "label": "Clinical chemistry",
+   "aliases": [
+    "chemical pathology",
+    "clinical biochemistry"
+   ],
+   "related": {
+    "lab-testing": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "radiology-imaging",
+   "label": "Radiology and medical imaging",
+   "aliases": [
+    "radiology",
+    "x-ray",
+    "x ray",
+    "ct scan",
+    "mri",
+    "ultrasound",
+    "medical imaging",
+    "radiography"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "radiation-safety",
+   "label": "Radiation safety",
+   "aliases": [
+    "radiation protection"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "surgical-skills",
+   "label": "Surgical skills",
+   "aliases": [
+    "suturing",
+    "minor surgery",
+    "surgical procedures",
+    "surgery"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "emergency-care",
+   "label": "Emergency care",
+   "aliases": [
+    "triage",
+    "acls",
+    "emergency medicine",
+    "trauma care"
+   ],
+   "related": {
+    "first-aid": 0.5
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "epidemiology",
+   "label": "Epidemiology",
+   "aliases": [
+    "disease surveillance",
+    "outbreak investigation"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "public-health",
+   "label": "Public health",
+   "aliases": [
+    "health promotion",
+    "health education",
+    "community health",
+    "community medicine"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "medical-ethics",
+   "label": "Medical ethics",
+   "aliases": [
+    "bioethics",
+    "clinical ethics"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "history-taking",
+   "label": "Patient history and examination",
+   "aliases": [
+    "history taking",
+    "physical examination",
+    "clinical history",
+    "patient examination"
+   ],
+   "related": {
+    "clinical-diagnosis": 0.5
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "dental-care",
+   "label": "Dental procedures",
+   "aliases": [
+    "dentistry",
+    "oral hygiene",
+    "restorative dentistry",
+    "dental care",
+    "oral health",
+    "scaling and polishing"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "physiotherapy",
+   "label": "Physiotherapy techniques",
+   "aliases": [
+    "physiotherapy",
+    "physical therapy",
+    "manual therapy",
+    "rehabilitation",
+    "electrotherapy"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "exercise-therapy",
+   "label": "Exercise prescription",
+   "aliases": [
+    "exercise therapy",
+    "therapeutic exercise",
+    "fitness training",
+    "exercise science"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "musculoskeletal",
+   "label": "Musculoskeletal assessment",
+   "aliases": [
+    "orthopaedic assessment",
+    "gait analysis",
+    "posture assessment"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "nutrition",
+   "label": "Nutrition and dietetics",
+   "aliases": [
+    "nutrition",
+    "dietetics",
+    "diet planning",
+    "clinical nutrition",
+    "meal planning",
+    "غذائیت"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "pharmaceutics",
+   "label": "Pharmaceutics",
+   "aliases": [
+    "drug formulation",
+    "dosage forms",
+    "pharmaceutical technology"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "pharmaceutical-chemistry",
+   "label": "Pharmaceutical chemistry",
+   "aliases": [
+    "medicinal chemistry",
+    "drug design"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "pharmacognosy",
+   "label": "Pharmacognosy",
+   "aliases": [
+    "herbal medicine",
+    "natural products"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "pharmacovigilance",
+   "label": "Pharmacovigilance",
+   "aliases": [
+    "drug safety",
+    "adverse drug reactions",
+    "adr reporting"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "clinical-pharmacy",
+   "label": "Clinical pharmacy",
+   "aliases": [
+    "hospital pharmacy",
+    "pharmaceutical care",
+    "medication review"
+   ],
+   "related": {
+    "pharmacology": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "gmp",
+   "label": "Good Manufacturing Practice (GMP)",
+   "aliases": [
+    "gmp",
+    "cgmp",
+    "good manufacturing practice",
+    "good manufacturing practices"
+   ],
+   "related": {
+    "quality-control": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "drug-regulation",
+   "label": "Drug regulatory affairs",
+   "aliases": [
+    "regulatory affairs",
+    "drap",
+    "drug registration"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "nursing-care-plans",
+   "label": "Nursing care plans",
+   "aliases": [
+    "nursing process",
+    "care planning",
+    "nursing assessment"
+   ],
+   "related": {
+    "patient-care": 0.5
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "wound-care",
+   "label": "Wound care",
+   "aliases": [
+    "dressing",
+    "wound dressing",
+    "wound management"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "midwifery",
+   "label": "Midwifery and maternal care",
+   "aliases": [
+    "midwifery",
+    "maternal care",
+    "obstetric care",
+    "antenatal care"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "veterinary-care",
+   "label": "Animal health and veterinary care",
+   "aliases": [
+    "veterinary medicine",
+    "veterinary",
+    "animal treatment",
+    "animal health"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "animal-husbandry",
+   "label": "Animal husbandry",
+   "aliases": [
+    "livestock management",
+    "dairy farming",
+    "poultry farming",
+    "livestock",
+    "cattle farming"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "engineering-mechanics",
+   "label": "Engineering mechanics",
+   "aliases": [
+    "statics",
+    "dynamics",
+    "statics and dynamics",
+    "applied mechanics"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "strength-of-materials",
+   "label": "Strength of materials",
+   "aliases": [
+    "mechanics of materials",
+    "mechanics of solids",
+    "solid mechanics"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "fluid-mechanics",
+   "label": "Fluid mechanics",
+   "aliases": [
+    "hydraulics",
+    "fluid dynamics"
+   ],
+   "related": {
+    "thermodynamics": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "heat-transfer",
+   "label": "Heat transfer",
+   "aliases": [
+    "heat and mass transfer"
+   ],
+   "related": {
+    "thermodynamics": 0.6
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "cad-3d",
+   "label": "3D CAD modelling",
+   "aliases": [
+    "solidworks",
+    "creo",
+    "catia",
+    "inventor",
+    "fusion 360",
+    "3d cad",
+    "solid works"
+   ],
+   "related": {
+    "mechanical-design": 0.6
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "fea",
+   "label": "Finite element analysis",
+   "aliases": [
+    "fea",
+    "ansys",
+    "abaqus",
+    "finite element method",
+    "fem"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "cfd",
+   "label": "Computational fluid dynamics",
+   "aliases": [
+    "cfd",
+    "ansys fluent",
+    "openfoam"
+   ],
+   "related": {
+    "fluid-mechanics": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "control-systems",
+   "label": "Control systems",
+   "aliases": [
+    "control engineering",
+    "pid control",
+    "feedback control",
+    "process control",
+    "linear control systems"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "signals-systems",
+   "label": "Signals and systems",
+   "aliases": [
+    "signal processing",
+    "dsp",
+    "digital signal processing"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "digital-logic",
+   "label": "Digital logic design",
+   "aliases": [
+    "logic design",
+    "dld",
+    "digital systems",
+    "boolean logic"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "microcontrollers",
+   "label": "Microcontrollers",
+   "aliases": [
+    "microcontroller",
+    "arduino",
+    "avr",
+    "microprocessors",
+    "microprocessor",
+    "pic microcontroller",
+    "microprocessor interfacing"
+   ],
+   "related": {
+    "embedded-systems": 0.7
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "electrical-machines",
+   "label": "Electrical machines",
+   "aliases": [
+    "motors and generators",
+    "electric motors",
+    "power transformers",
+    "electrical machinery"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "power-electronics",
+   "label": "Power electronics",
+   "aliases": [
+    "converters and inverters",
+    "power converters"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "telecom",
+   "label": "Telecommunication systems",
+   "aliases": [
+    "telecommunications",
+    "communication systems",
+    "wireless communication",
+    "mobile communication",
+    "5g",
+    "lte"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "rf-antennas",
+   "label": "RF and antenna design",
+   "aliases": [
+    "rf engineering",
+    "antenna design",
+    "microwave engineering",
+    "antennas"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "vlsi",
+   "label": "VLSI and FPGA design",
+   "aliases": [
+    "vlsi",
+    "verilog",
+    "vhdl",
+    "fpga",
+    "chip design",
+    "asic"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "pcb-design",
+   "label": "PCB design",
+   "aliases": [
+    "printed circuit board design",
+    "proteus",
+    "altium",
+    "kicad",
+    "eagle pcb"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "concrete-design",
+   "label": "Reinforced concrete design",
+   "aliases": [
+    "rcc design",
+    "concrete structures",
+    "reinforced concrete",
+    "concrete technology"
+   ],
+   "related": {
+    "structural-analysis": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "steel-design",
+   "label": "Steel structure design",
+   "aliases": [
+    "steel structures",
+    "steel design"
+   ],
+   "related": {
+    "structural-analysis": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "geotechnical",
+   "label": "Geotechnical engineering",
+   "aliases": [
+    "soil mechanics",
+    "foundation engineering",
+    "geotechnics"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "transportation-engineering",
+   "label": "Transportation and highway engineering",
+   "aliases": [
+    "highway engineering",
+    "traffic engineering",
+    "transportation engineering",
+    "pavement design"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "hydrology",
+   "label": "Hydrology and water resources",
+   "aliases": [
+    "hydrology",
+    "water resources engineering",
+    "irrigation engineering",
+    "hydraulic structures"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "environmental-engineering",
+   "label": "Environmental engineering",
+   "aliases": [
+    "wastewater treatment",
+    "water treatment",
+    "sanitation"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "structural-software",
+   "label": "ETABS and SAP2000",
+   "proper": true,
+   "aliases": [
+    "etabs",
+    "sap2000",
+    "sap 2000",
+    "staad pro",
+    "safe software",
+    "csi etabs"
+   ],
+   "related": {
+    "structural-analysis": 0.7
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "bim",
+   "label": "BIM and Revit",
+   "aliases": [
+    "revit",
+    "building information modelling",
+    "building information modeling",
+    "bim",
+    "autodesk revit"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "project-scheduling",
+   "label": "Primavera P6 scheduling",
+   "aliases": [
+    "primavera",
+    "primavera p6",
+    "p6",
+    "construction scheduling"
+   ],
+   "related": {
+    "project-management": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "unit-operations",
+   "label": "Unit operations",
+   "aliases": [
+    "mass transfer",
+    "distillation",
+    "separation processes",
+    "unit processes"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "process-design",
+   "label": "Chemical process design",
+   "aliases": [
+    "process design",
+    "plant design",
+    "process flow diagrams",
+    "pfd",
+    "p&id"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "process-simulation",
+   "label": "Process simulation (Aspen)",
+   "aliases": [
+    "aspen hysys",
+    "aspen plus",
+    "hysys",
+    "chemcad",
+    "process simulation"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "reaction-engineering",
+   "label": "Chemical reaction engineering",
+   "aliases": [
+    "reactor design",
+    "reaction kinetics"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "petroleum-engineering",
+   "label": "Petroleum and reservoir engineering",
+   "aliases": [
+    "reservoir engineering",
+    "drilling engineering",
+    "petroleum engineering",
+    "production engineering oil and gas",
+    "oil and gas"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "geology",
+   "label": "Geology",
+   "aliases": [
+    "petrology",
+    "mineralogy",
+    "structural geology",
+    "geological mapping",
+    "sedimentology"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "textile-processing",
+   "label": "Textile processing",
+   "aliases": [
+    "spinning",
+    "weaving",
+    "knitting",
+    "dyeing and finishing",
+    "textile manufacturing",
+    "garment manufacturing",
+    "wet processing"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "textile-testing",
+   "label": "Textile testing",
+   "aliases": [
+    "fabric testing",
+    "yarn testing",
+    "textile quality"
+   ],
+   "related": {
+    "quality-control": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "production-planning",
+   "label": "Production planning and control",
+   "aliases": [
+    "production planning",
+    "production scheduling",
+    "capacity planning"
+   ],
+   "related": {
+    "manufacturing-processes": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "lean-six-sigma",
+   "label": "Lean and Six Sigma",
+   "aliases": [
+    "lean manufacturing",
+    "six sigma",
+    "lean",
+    "kaizen",
+    "5s",
+    "continuous improvement"
+   ],
+   "related": {
+    "quality-control": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "ergonomics",
+   "label": "Ergonomics and work study",
+   "aliases": [
+    "ergonomics",
+    "work study",
+    "time and motion study",
+    "human factors"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "engineering-economics",
+   "label": "Engineering economics",
+   "aliases": [
+    "engineering economy",
+    "cost benefit analysis"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "biomedical-instrumentation",
+   "label": "Biomedical instrumentation",
+   "aliases": [
+    "medical equipment",
+    "biomedical devices",
+    "medical devices",
+    "biomedical equipment"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "automotive",
+   "label": "Automotive engineering",
+   "aliases": [
+    "automobile engineering",
+    "vehicle maintenance",
+    "vehicle dynamics",
+    "ic engines",
+    "internal combustion engines"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "welding",
+   "label": "Welding and fabrication",
+   "aliases": [
+    "welding",
+    "metal fabrication",
+    "fabrication",
+    "arc welding"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "cnc",
+   "label": "CNC machining",
+   "aliases": [
+    "cnc",
+    "cnc programming",
+    "g-code",
+    "machining",
+    "lathe",
+    "milling"
+   ],
+   "related": {
+    "manufacturing-processes": 0.6
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "materials-science",
+   "label": "Materials science",
+   "aliases": [
+    "engineering materials",
+    "metallurgy",
+    "material science",
+    "materials engineering"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "farm-machinery",
+   "label": "Farm machinery",
+   "aliases": [
+    "agricultural machinery",
+    "tractors",
+    "farm power and machinery"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "architectural-design",
+   "label": "Architectural design",
+   "aliases": [
+    "architecture",
+    "architectural drawing",
+    "building design",
+    "design studio"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "3d-visualisation",
+   "label": "3D visualisation and rendering",
+   "aliases": [
+    "sketchup",
+    "3ds max",
+    "lumion",
+    "v-ray",
+    "vray",
+    "rendering",
+    "architectural rendering",
+    "enscape"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "urban-planning",
+   "label": "Urban and regional planning",
+   "aliases": [
+    "town planning",
+    "city planning",
+    "urban planning",
+    "regional planning",
+    "urban design"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "interior-design",
+   "label": "Interior design",
+   "aliases": [
+    "interior designing",
+    "space planning",
+    "interior decoration"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "computer-architecture",
+   "label": "Computer organisation and architecture",
+   "aliases": [
+    "computer architecture",
+    "computer organization",
+    "coal",
+    "assembly language"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "operating-systems",
+   "label": "Operating systems",
+   "aliases": [
+    "os concepts",
+    "operating system",
+    "process scheduling",
+    "os"
+   ],
+   "related": {
+    "linux": 0.2
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "theory-of-automata",
+   "label": "Theory of automata",
+   "aliases": [
+    "automata theory",
+    "theory of computation",
+    "toa",
+    "formal languages"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "compiler-construction",
+   "label": "Compiler construction",
+   "aliases": [
+    "compilers",
+    "compiler design"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "software-requirements",
+   "label": "Software requirements and design",
+   "aliases": [
+    "sdlc",
+    "uml",
+    "software design",
+    "requirements engineering",
+    "software requirements"
+   ],
+   "source": "starter-2026-10",
+   "related": {
+    "requirements-gathering": 0.6
+   }
+  },
+  {
+   "key": "design-patterns",
+   "label": "Design patterns",
+   "aliases": [
+    "software design patterns",
+    "solid principles",
+    "clean code"
+   ],
+   "related": {
+    "oop": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "web-development",
+   "label": "Web development",
+   "aliases": [
+    "website development",
+    "full stack development",
+    "frontend development",
+    "backend development",
+    "web dev",
+    "ویب ڈویلپمنٹ"
+   ],
+   "related": {
+    "html-css": 0.4,
+    "javascript": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "angular-vue",
+   "label": "Angular or Vue.js",
+   "proper": true,
+   "aliases": [
+    "angular",
+    "angularjs",
+    "vue",
+    "vue.js",
+    "vuejs",
+    "nuxt"
+   ],
+   "related": {
+    "javascript": 0.5
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "nosql",
+   "label": "MongoDB and NoSQL databases",
+   "aliases": [
+    "mongodb",
+    "nosql",
+    "mongo",
+    "redis",
+    "cassandra",
+    "dynamodb"
+   ],
+   "related": {
+    "database-design": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "firebase",
+   "label": "Firebase",
+   "proper": true,
+   "aliases": [
+    "firestore"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "golang",
+   "label": "Go (Golang)",
+   "proper": true,
+   "aliases": [
+    "golang",
+    "go language",
+    "go programming"
+   ],
+   "related": {
+    "programming": 0.8
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "computer-graphics",
+   "label": "Computer graphics",
+   "aliases": [
+    "opengl",
+    "graphics programming"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "hci",
+   "label": "Human-computer interaction",
+   "aliases": [
+    "hci",
+    "usability"
+   ],
+   "related": {
+    "ux-research": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "parallel-computing",
+   "label": "Parallel and distributed computing",
+   "aliases": [
+    "distributed computing",
+    "parallel programming",
+    "high performance computing",
+    "hpc"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "cryptography",
+   "label": "Cryptography",
+   "aliases": [
+    "encryption",
+    "public key infrastructure",
+    "pki"
+   ],
+   "related": {
+    "cybersecurity": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "digital-forensics",
+   "label": "Digital forensics",
+   "aliases": [
+    "computer forensics",
+    "cyber forensics",
+    "forensic analysis",
+    "forensics"
+   ],
+   "related": {
+    "incident-response": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "malware-analysis",
+   "label": "Malware analysis",
+   "aliases": [
+    "reverse engineering",
+    "malware"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "reinforcement-learning",
+   "label": "Reinforcement learning",
+   "aliases": [
+    "rl",
+    "q-learning",
+    "reinforcement learning",
+    "deep reinforcement learning",
+    "ppo",
+    "dqn",
+    "stable baselines",
+    "openai gym"
+   ],
+   "related": {
+    "machine-learning": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "feature-engineering",
+   "label": "Feature engineering",
+   "aliases": [
+    "feature selection",
+    "feature extraction"
+   ],
+   "related": {
+    "machine-learning": 0.3,
+    "data-cleaning": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "recommender-systems",
+   "label": "Recommender systems",
+   "aliases": [
+    "recommendation systems",
+    "recommendation engines",
+    "recommender systems",
+    "collaborative filtering",
+    "content-based filtering"
+   ],
+   "related": {
+    "machine-learning": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "speech-ai",
+   "label": "Speech recognition and audio AI",
+   "aliases": [
+    "speech recognition",
+    "speech processing",
+    "asr",
+    "text to speech",
+    "tts",
+    "audio processing",
+    "speech to text",
+    "voice ai",
+    "speaker recognition",
+    "audio classification",
+    "openai whisper",
+    "whisper asr"
+   ],
+   "related": {
+    "deep-learning": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "e-commerce",
+   "label": "E-commerce",
+   "aliases": [
+    "ecommerce",
+    "shopify",
+    "online store",
+    "daraz selling",
+    "amazon selling"
+   ],
+   "related": {
+    "digital-marketing": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "cost-accounting",
+   "label": "Cost and management accounting",
+   "aliases": [
+    "cost accounting",
+    "management accounting",
+    "costing"
+   ],
+   "related": {
+    "accounting": 0.5
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "corporate-finance",
+   "label": "Corporate finance",
+   "aliases": [
+    "capital budgeting",
+    "business valuation",
+    "financial management"
+   ],
+   "related": {
+    "financial-analysis": 0.5
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "investment-analysis",
+   "label": "Investment and portfolio management",
+   "aliases": [
+    "portfolio management",
+    "stock analysis",
+    "psx",
+    "investment analysis",
+    "equity research"
+   ],
+   "related": {
+    "financial-analysis": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "banking-operations",
+   "label": "Banking operations",
+   "aliases": [
+    "branch banking",
+    "retail banking",
+    "bank operations",
+    "remittances"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "credit-analysis",
+   "label": "Credit analysis",
+   "aliases": [
+    "credit risk",
+    "loan appraisal",
+    "credit appraisal",
+    "lending"
+   ],
+   "related": {
+    "financial-analysis": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "islamic-finance",
+   "label": "Islamic banking and finance",
+   "aliases": [
+    "islamic banking",
+    "sukuk",
+    "takaful",
+    "murabaha",
+    "islamic finance",
+    "shariah compliance"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "risk-management",
+   "label": "Risk management",
+   "aliases": [
+    "enterprise risk management",
+    "financial risk",
+    "risk assessment",
+    "operational risk"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "business-law",
+   "label": "Business and company law",
+   "aliases": [
+    "company law",
+    "mercantile law",
+    "business law"
+   ],
+   "related": {
+    "contract-law": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "strategic-management",
+   "label": "Strategic management",
+   "aliases": [
+    "business strategy",
+    "strategic planning"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "entrepreneurship",
+   "label": "Entrepreneurship",
+   "aliases": [
+    "startup",
+    "start-up",
+    "business planning",
+    "business plan writing",
+    "small business management"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "marketing-management",
+   "label": "Marketing management",
+   "aliases": [
+    "marketing strategy",
+    "marketing mix",
+    "marketing",
+    "brand management",
+    "principles of marketing"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "consumer-behaviour",
+   "label": "Consumer behaviour",
+   "aliases": [
+    "consumer behavior",
+    "buyer behaviour",
+    "consumer psychology"
+   ],
+   "related": {
+    "market-research": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "retail-management",
+   "label": "Retail management",
+   "aliases": [
+    "store management",
+    "retail operations",
+    "merchandising"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "supply-chain",
+   "label": "Supply chain management",
+   "aliases": [
+    "scm",
+    "supply chain"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "logistics",
+   "label": "Logistics and warehousing",
+   "aliases": [
+    "logistics",
+    "warehousing",
+    "inventory management",
+    "warehouse management",
+    "inventory control"
+   ],
+   "related": {
+    "supply-chain": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "procurement",
+   "label": "Procurement and purchasing",
+   "aliases": [
+    "purchasing",
+    "sourcing",
+    "vendor management",
+    "procurement",
+    "tendering"
+   ],
+   "related": {
+    "supply-chain": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "organisational-behaviour",
+   "label": "Organisational behaviour",
+   "aliases": [
+    "organizational behavior",
+    "organisational behavior",
+    "ob"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "performance-management",
+   "label": "Performance management",
+   "aliases": [
+    "performance appraisal",
+    "appraisals"
+   ],
+   "related": {
+    "hr-management": 0.5
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "business-communication",
+   "label": "Business communication",
+   "aliases": [
+    "business writing",
+    "official correspondence",
+    "business correspondence",
+    "memo writing"
+   ],
+   "related": {
+    "communication": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "office-administration",
+   "label": "Office administration",
+   "aliases": [
+    "office management",
+    "administrative support",
+    "admin work",
+    "front desk"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "event-management",
+   "label": "Event management",
+   "aliases": [
+    "event planning",
+    "event coordination",
+    "events"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "hospitality",
+   "label": "Hotel and front office operations",
+   "aliases": [
+    "hotel management",
+    "front office",
+    "housekeeping",
+    "hospitality management",
+    "hospitality"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "tourism",
+   "label": "Tourism and travel operations",
+   "aliases": [
+    "tourism",
+    "travel agency operations",
+    "tour planning",
+    "travel and tourism"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "food-service",
+   "label": "Food and beverage service",
+   "aliases": [
+    "f&b service",
+    "restaurant management",
+    "food and beverage",
+    "catering"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "public-administration",
+   "label": "Public administration",
+   "aliases": [
+    "governance",
+    "public sector management",
+    "public management"
+   ],
+   "related": {
+    "policy-analysis": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "microeconomics",
+   "label": "Microeconomics",
+   "aliases": [
+    "micro economics"
+   ],
+   "related": {
+    "economics": 0.6
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "macroeconomics",
+   "label": "Macroeconomics",
+   "aliases": [
+    "macro economics",
+    "monetary policy",
+    "fiscal policy"
+   ],
+   "related": {
+    "economics": 0.6
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "development-economics",
+   "label": "Development economics",
+   "aliases": [
+    "economic development",
+    "poverty analysis"
+   ],
+   "related": {
+    "economics": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "international-trade",
+   "label": "International trade",
+   "aliases": [
+    "import export",
+    "imports and exports",
+    "trade finance",
+    "letters of credit",
+    "customs clearance"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "agricultural-economics",
+   "label": "Agricultural economics",
+   "aliases": [
+    "agri economics",
+    "farm management",
+    "agribusiness"
+   ],
+   "related": {
+    "economics": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "aml-compliance",
+   "label": "AML and compliance",
+   "aliases": [
+    "aml",
+    "kyc",
+    "anti money laundering",
+    "compliance",
+    "regulatory compliance"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "insurance",
+   "label": "Insurance",
+   "aliases": [
+    "underwriting",
+    "claims processing",
+    "insurance operations"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "fintech",
+   "label": "Digital payments and fintech",
+   "aliases": [
+    "fintech",
+    "mobile banking",
+    "payment systems",
+    "digital banking",
+    "raast"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "clinical-psychology",
+   "label": "Clinical psychology",
+   "aliases": [
+    "psychotherapy",
+    "cbt",
+    "cognitive behavioural therapy",
+    "cognitive behavioral therapy"
+   ],
+   "related": {
+    "counselling": 0.6
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "developmental-psychology",
+   "label": "Developmental psychology",
+   "aliases": [
+    "child psychology",
+    "child development",
+    "lifespan development"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "social-psychology",
+   "label": "Social psychology",
+   "aliases": [
+    "group behaviour",
+    "attitudes and persuasion"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "organisational-psychology",
+   "label": "Industrial and organisational psychology",
+   "aliases": [
+    "i/o psychology",
+    "organizational psychology",
+    "industrial psychology",
+    "workplace psychology"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "educational-psychology",
+   "label": "Educational psychology",
+   "aliases": [
+    "learning theories",
+    "psychology of learning"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "qualitative-research",
+   "label": "Qualitative research",
+   "aliases": [
+    "qualitative methods",
+    "thematic analysis",
+    "focus groups",
+    "nvivo",
+    "in-depth interviews"
+   ],
+   "related": {
+    "research-methods": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "case-management",
+   "label": "Case management and social work",
+   "aliases": [
+    "case management",
+    "social work",
+    "community work",
+    "social casework"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "community-development",
+   "label": "Community development",
+   "aliases": [
+    "community mobilisation",
+    "social mobilization",
+    "social mobilisation",
+    "community engagement"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "monitoring-evaluation",
+   "label": "Monitoring and evaluation",
+   "aliases": [
+    "m&e",
+    "meal framework",
+    "impact evaluation",
+    "logframe"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "proposal-writing",
+   "label": "Grant and proposal writing",
+   "aliases": [
+    "grant writing",
+    "proposal writing",
+    "funding proposals",
+    "project proposals"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "international-relations",
+   "label": "International relations and diplomacy",
+   "aliases": [
+    "diplomacy",
+    "foreign policy",
+    "geopolitics",
+    "international relations"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "political-analysis",
+   "label": "Political analysis",
+   "aliases": [
+    "political science",
+    "comparative politics",
+    "political research"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "conflict-resolution",
+   "label": "Conflict resolution and mediation",
+   "aliases": [
+    "mediation",
+    "conflict resolution",
+    "peacebuilding",
+    "dispute resolution"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "criminology",
+   "label": "Criminology and criminal justice",
+   "aliases": [
+    "criminal justice",
+    "criminology",
+    "policing studies"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "history-research",
+   "label": "Historical research",
+   "aliases": [
+    "archival research",
+    "historiography",
+    "history"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "library-science",
+   "label": "Library cataloguing and classification",
+   "aliases": [
+    "cataloguing",
+    "library management",
+    "dewey decimal",
+    "library science",
+    "information management"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "arabic",
+   "label": "Arabic language",
+   "proper": true,
+   "aliases": [
+    "arabic",
+    "عربی"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "linguistics",
+   "label": "Linguistics",
+   "aliases": [
+    "phonetics",
+    "phonology",
+    "syntax",
+    "sociolinguistics",
+    "applied linguistics"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "literary-analysis",
+   "label": "Literary analysis",
+   "aliases": [
+    "literary criticism",
+    "literature",
+    "critical reading",
+    "english literature"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "creative-writing",
+   "label": "Creative writing",
+   "aliases": [
+    "fiction writing",
+    "screenwriting"
+   ],
+   "related": {
+    "storytelling": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "copywriting",
+   "label": "Copywriting",
+   "aliases": [
+    "ad copy",
+    "sales copy"
+   ],
+   "related": {
+    "content-writing": 0.6
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "tesol",
+   "label": "Teaching English (TEFL or TESOL)",
+   "aliases": [
+    "tefl",
+    "tesol",
+    "celta",
+    "elt",
+    "english language teaching"
+   ],
+   "related": {
+    "teaching": 0.5
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "public-speaking",
+   "label": "Public speaking",
+   "aliases": [
+    "speech delivery",
+    "debating",
+    "debate"
+   ],
+   "related": {
+    "presenting": 0.6
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "broadcast-journalism",
+   "label": "Broadcast journalism",
+   "aliases": [
+    "tv reporting",
+    "news anchoring",
+    "radio presenting",
+    "anchoring"
+   ],
+   "related": {
+    "news-writing": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "media-production",
+   "label": "Video and audio production",
+   "aliases": [
+    "camera operation",
+    "audio editing",
+    "podcast production",
+    "sound recording",
+    "videography"
+   ],
+   "related": {
+    "video-editing": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "public-relations",
+   "label": "Public relations",
+   "aliases": [
+    "pr",
+    "media relations",
+    "press releases",
+    "corporate communication"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "advertising",
+   "label": "Advertising",
+   "aliases": [
+    "ad campaigns",
+    "media planning",
+    "advertising campaigns"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "curriculum-development",
+   "label": "Curriculum development",
+   "aliases": [
+    "curriculum design",
+    "syllabus design",
+    "instructional design"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "educational-technology",
+   "label": "Educational technology",
+   "aliases": [
+    "e-learning",
+    "elearning",
+    "lms",
+    "google classroom",
+    "moodle",
+    "online teaching"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "special-education",
+   "label": "Special education",
+   "aliases": [
+    "inclusive education",
+    "special needs education",
+    "sen"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "early-childhood",
+   "label": "Early childhood education",
+   "aliases": [
+    "montessori",
+    "ece",
+    "early years teaching"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "school-leadership",
+   "label": "School administration and leadership",
+   "aliases": [
+    "educational leadership",
+    "school management",
+    "school administration"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "criminal-law",
+   "label": "Criminal law",
+   "aliases": [
+    "criminal procedure",
+    "criminal litigation",
+    "penal law"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "constitutional-law",
+   "label": "Constitutional law",
+   "aliases": [
+    "constitution of pakistan",
+    "constitutional"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "civil-procedure",
+   "label": "Civil procedure",
+   "aliases": [
+    "civil litigation",
+    "cpc",
+    "code of civil procedure"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "family-law",
+   "label": "Family law",
+   "aliases": [
+    "family courts",
+    "muslim family laws"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "intellectual-property",
+   "label": "Intellectual property law",
+   "aliases": [
+    "ip law",
+    "trademarks",
+    "copyright law",
+    "patents"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "human-rights-law",
+   "label": "Human rights law",
+   "aliases": [
+    "human rights",
+    "international human rights"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "sports-coaching",
+   "label": "Sports coaching",
+   "aliases": [
+    "sports coach",
+    "physical education",
+    "sports training",
+    "athletics coaching"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "drawing",
+   "label": "Drawing and illustration",
+   "aliases": [
+    "sketching",
+    "illustration",
+    "digital illustration",
+    "drawing",
+    "procreate"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "painting",
+   "label": "Painting",
+   "aliases": [
+    "oil painting",
+    "watercolour",
+    "watercolor",
+    "acrylic painting"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "calligraphy",
+   "label": "Calligraphy",
+   "aliases": [
+    "islamic calligraphy",
+    "urdu calligraphy",
+    "khattati"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "motion-graphics",
+   "label": "Motion graphics and animation",
+   "aliases": [
+    "motion graphics",
+    "2d animation",
+    "animation",
+    "motion design",
+    "explainer videos"
+   ],
+   "related": {
+    "video-editing": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "3d-modelling",
+   "label": "3D modelling and animation",
+   "aliases": [
+    "blender",
+    "maya",
+    "3d animation",
+    "3d modeling",
+    "3d modelling",
+    "zbrush"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "fashion-design",
+   "label": "Fashion design",
+   "aliases": [
+    "garment design",
+    "fashion illustration",
+    "fashion designing"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "pattern-making",
+   "label": "Pattern making and garment construction",
+   "aliases": [
+    "pattern cutting",
+    "sewing",
+    "stitching",
+    "garment construction",
+    "draping"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "textile-design",
+   "label": "Textile design",
+   "aliases": [
+    "print design",
+    "surface design",
+    "textile printing"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "adobe-indesign",
+   "label": "Adobe InDesign",
+   "proper": true,
+   "aliases": [
+    "indesign",
+    "publication design"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "colour-theory",
+   "label": "Colour theory",
+   "aliases": [
+    "color theory",
+    "colour schemes",
+    "color schemes"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "art-history",
+   "label": "Art history",
+   "aliases": [
+    "history of art",
+    "art appreciation"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "product-design",
+   "label": "Industrial and product design",
+   "aliases": [
+    "product design",
+    "industrial design"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "agronomy",
+   "label": "Agronomy",
+   "aliases": [
+    "field crops",
+    "crop science"
+   ],
+   "related": {
+    "crop-management": 0.8
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "plant-breeding",
+   "label": "Plant breeding and genetics",
+   "aliases": [
+    "plant breeding",
+    "seed production",
+    "crop improvement"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "horticulture",
+   "label": "Horticulture",
+   "aliases": [
+    "fruit production",
+    "vegetable production",
+    "nursery management",
+    "floriculture",
+    "orchard management"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "plant-pathology",
+   "label": "Plant pathology",
+   "aliases": [
+    "plant disease management",
+    "plant diseases",
+    "phytopathology"
+   ],
+   "related": {
+    "pest-management": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "food-processing",
+   "label": "Food processing and preservation",
+   "aliases": [
+    "food processing",
+    "food preservation",
+    "food technology",
+    "food product development"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "food-safety",
+   "label": "Food safety and quality (HACCP)",
+   "aliases": [
+    "haccp",
+    "food quality",
+    "iso 22000",
+    "food safety",
+    "food hygiene"
+   ],
+   "related": {
+    "quality-control": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "dairy-technology",
+   "label": "Dairy technology",
+   "aliases": [
+    "milk processing",
+    "dairy products"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "forestry",
+   "label": "Forestry",
+   "aliases": [
+    "forest management",
+    "silviculture",
+    "agroforestry"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "precision-agriculture",
+   "label": "Precision agriculture",
+   "aliases": [
+    "smart farming",
+    "agricultural drones",
+    "precision farming"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "adaptability",
+   "label": "Adaptability",
+   "kind": "soft",
+   "aliases": [
+    "flexibility",
+    "adapting to change"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "decision-making",
+   "label": "Decision making",
+   "kind": "soft",
+   "aliases": [
+    "decision-making",
+    "making decisions"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "self-learning",
+   "label": "Self-learning",
+   "kind": "soft",
+   "aliases": [
+    "self learning",
+    "self-directed learning",
+    "learning on my own",
+    "quick learner"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "emotional-intelligence",
+   "label": "Emotional intelligence",
+   "kind": "soft",
+   "aliases": [
+    "eq",
+    "emotional awareness"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "c-programming",
+   "label": "C programming",
+   "proper": true,
+   "aliases": [
+    "c programming",
+    "c language",
+    "programming in c",
+    "ansi c"
+   ],
+   "related": {
+    "programming": 0.8,
+    "cpp": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "eye-examination",
+   "label": "Eye examination and refraction",
+   "aliases": [
+    "optometry",
+    "refraction",
+    "vision testing",
+    "eye testing",
+    "contact lens fitting"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "operation-theatre",
+   "label": "Operation theatre procedures",
+   "aliases": [
+    "ot technique",
+    "operation theatre",
+    "surgical instruments",
+    "theatre sterilisation",
+    "scrub nursing"
+   ],
+   "related": {
+    "infection-control": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "anaesthesia",
+   "label": "Anaesthesia care",
+   "aliases": [
+    "anesthesia",
+    "anaesthesia",
+    "anaesthesia monitoring",
+    "anesthesia technology"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "aerodynamics",
+   "label": "Aerodynamics",
+   "aliases": [
+    "flight mechanics",
+    "aerodynamic design"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "aircraft-structures",
+   "label": "Aircraft structures",
+   "aliases": [
+    "aerospace structures",
+    "aircraft design"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "propulsion",
+   "label": "Aircraft propulsion",
+   "aliases": [
+    "jet engines",
+    "gas turbines",
+    "propulsion systems"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "avionics",
+   "label": "Avionics systems",
+   "aliases": [
+    "avionics",
+    "aircraft electronics",
+    "navigation systems"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "corrosion",
+   "label": "Corrosion engineering",
+   "aliases": [
+    "corrosion control",
+    "corrosion"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "heat-treatment",
+   "label": "Heat treatment of metals",
+   "aliases": [
+    "heat treatment",
+    "metal treatment"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "materials-testing",
+   "label": "Materials testing",
+   "aliases": [
+    "mechanical testing",
+    "tensile testing",
+    "non-destructive testing",
+    "ndt"
+   ],
+   "related": {
+    "quality-control": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "logic-reasoning",
+   "label": "Logic and argumentation",
+   "aliases": [
+    "formal logic",
+    "critical reasoning",
+    "argumentation"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "ethics",
+   "label": "Ethics",
+   "aliases": [
+    "moral philosophy",
+    "applied ethics"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "gender-analysis",
+   "label": "Gender analysis",
+   "aliases": [
+    "gender studies",
+    "gender mainstreaming"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "regional-languages",
+   "label": "Regional languages (Punjabi, Saraiki, Sindhi, Pashto)",
+   "aliases": [
+    "punjabi",
+    "saraiki",
+    "sindhi",
+    "pashto",
+    "balochi",
+    "پنجابی",
+    "سرائیکی",
+    "سندھی",
+    "پشتو"
+   ],
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "artificial-intelligence",
+   "label": "Artificial intelligence fundamentals",
+   "aliases": [
+    "artificial intelligence",
+    "ai",
+    "ai fundamentals",
+    "intro to ai",
+    "search algorithms",
+    "knowledge representation",
+    "expert systems",
+    "مصنوعی ذہانت",
+    "masnoi zahanat"
+   ],
+   "related": {
+    "machine-learning": 0.4,
+    "math-for-ml": 0.2
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "generative-ai",
+   "label": "Generative AI",
+   "aliases": [
+    "generative ai",
+    "genai",
+    "gen ai",
+    "generative models",
+    "gans",
+    "gan",
+    "generative adversarial networks",
+    "variational autoencoders",
+    "vae",
+    "جنریٹو اے آئی"
+   ],
+   "related": {
+    "llm": 0.5,
+    "deep-learning": 0.4,
+    "diffusion-models": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "transformers",
+   "label": "Transformers and attention",
+   "aliases": [
+    "transformers",
+    "transformer models",
+    "transformer architecture",
+    "attention mechanism",
+    "self-attention",
+    "bert",
+    "gpt architecture",
+    "encoder decoder models"
+   ],
+   "related": {
+    "deep-learning": 0.6,
+    "llm": 0.5,
+    "nlp": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "hugging-face",
+   "label": "Hugging Face",
+   "proper": true,
+   "aliases": [
+    "hugging face",
+    "huggingface",
+    "hf",
+    "hugging face hub",
+    "hugging face transformers",
+    "hf transformers",
+    "hugging face datasets"
+   ],
+   "related": {
+    "transformers": 0.5,
+    "llm": 0.4,
+    "nlp": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "langchain",
+   "label": "LangChain",
+   "proper": true,
+   "aliases": [
+    "langchain",
+    "lang chain",
+    "lcel"
+   ],
+   "related": {
+    "rag": 0.6,
+    "llm": 0.5,
+    "ai-agents": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "llamaindex",
+   "label": "LlamaIndex",
+   "proper": true,
+   "aliases": [
+    "llamaindex",
+    "llama index",
+    "llama-index",
+    "gpt index"
+   ],
+   "related": {
+    "rag": 0.6,
+    "llm": 0.4,
+    "vector-databases": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "tool-calling",
+   "label": "Tool calling and MCP",
+   "aliases": [
+    "tool calling",
+    "function calling",
+    "tool use",
+    "model context protocol",
+    "mcp",
+    "mcp server",
+    "mcp servers",
+    "structured outputs",
+    "json mode"
+   ],
+   "related": {
+    "ai-agents": 0.6,
+    "llm": 0.4,
+    "rest-api": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "embeddings",
+   "label": "Embeddings and semantic search",
+   "aliases": [
+    "embeddings",
+    "text embeddings",
+    "sentence embeddings",
+    "semantic search",
+    "vector search",
+    "similarity search",
+    "sentence transformers",
+    "embedding models"
+   ],
+   "related": {
+    "vector-databases": 0.5,
+    "rag": 0.4,
+    "nlp": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "fine-tuning",
+   "label": "Fine-tuning models",
+   "aliases": [
+    "fine-tuning",
+    "fine tuning",
+    "finetuning",
+    "fine tuning llms",
+    "fine-tuning llms",
+    "lora",
+    "qlora",
+    "peft",
+    "parameter efficient fine tuning",
+    "instruction tuning",
+    "supervised fine tuning",
+    "sft",
+    "transfer learning"
+   ],
+   "related": {
+    "llm": 0.5,
+    "deep-learning": 0.5,
+    "pytorch": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "rlhf",
+   "label": "RLHF and preference tuning",
+   "aliases": [
+    "rlhf",
+    "reinforcement learning from human feedback",
+    "dpo",
+    "direct preference optimisation",
+    "direct preference optimization",
+    "preference tuning",
+    "reward modelling",
+    "reward modeling"
+   ],
+   "related": {
+    "fine-tuning": 0.5,
+    "reinforcement-learning": 0.4,
+    "data-annotation": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "guardrails",
+   "label": "AI guardrails",
+   "aliases": [
+    "guardrails",
+    "ai guardrails",
+    "llm guardrails",
+    "nemo guardrails",
+    "guardrails ai",
+    "prompt injection defence",
+    "prompt injection defense",
+    "output filtering"
+   ],
+   "related": {
+    "llm-evaluation": 0.4,
+    "responsible-ai": 0.4,
+    "ai-security": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "ai-security",
+   "label": "AI security and red teaming",
+   "aliases": [
+    "ai security",
+    "llm security",
+    "red teaming",
+    "ai red teaming",
+    "adversarial machine learning",
+    "adversarial attacks",
+    "prompt injection",
+    "jailbreaking",
+    "owasp llm top 10",
+    "model security",
+    "اے آئی سیکیورٹی"
+   ],
+   "related": {
+    "cybersecurity": 0.4,
+    "guardrails": 0.4,
+    "llm-evaluation": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "diffusion-models",
+   "label": "Diffusion models and image generation",
+   "aliases": [
+    "diffusion models",
+    "stable diffusion",
+    "image generation",
+    "text to image",
+    "sdxl",
+    "controlnet"
+   ],
+   "related": {
+    "generative-ai": 0.5,
+    "deep-learning": 0.4,
+    "computer-vision": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "multimodal-ai",
+   "label": "Multimodal AI",
+   "aliases": [
+    "multimodal ai",
+    "multimodal models",
+    "multimodal",
+    "vision language models",
+    "vlm",
+    "vlms",
+    "image captioning",
+    "visual question answering"
+   ],
+   "related": {
+    "computer-vision": 0.4,
+    "llm": 0.4,
+    "deep-learning": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "ocr",
+   "label": "OCR and document AI",
+   "aliases": [
+    "ocr",
+    "optical character recognition",
+    "tesseract",
+    "document ai",
+    "document understanding",
+    "intelligent document processing",
+    "layout parsing",
+    "pdf extraction"
+   ],
+   "related": {
+    "computer-vision": 0.5,
+    "nlp": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "scikit-learn",
+   "label": "scikit-learn",
+   "proper": true,
+   "aliases": [
+    "scikit-learn",
+    "scikit learn",
+    "sklearn"
+   ],
+   "related": {
+    "machine-learning": 0.6,
+    "python": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "gradient-boosting",
+   "label": "Gradient boosting (XGBoost, LightGBM)",
+   "aliases": [
+    "xgboost",
+    "lightgbm",
+    "catboost",
+    "gradient boosting",
+    "gbm",
+    "boosted trees",
+    "gradient boosted trees"
+   ],
+   "related": {
+    "machine-learning": 0.6,
+    "scikit-learn": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "jax",
+   "label": "JAX",
+   "proper": true,
+   "aliases": [
+    "jax",
+    "google jax"
+   ],
+   "related": {
+    "deep-learning": 0.5,
+    "pytorch": 0.3,
+    "math-for-ml": 0.2
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "pandas",
+   "label": "pandas and NumPy",
+   "proper": true,
+   "aliases": [
+    "pandas",
+    "numpy",
+    "dataframes",
+    "data frames",
+    "polars"
+   ],
+   "related": {
+    "python": 0.6,
+    "data-analysis": 0.5,
+    "data-cleaning": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "model-serving",
+   "label": "Model serving and inference",
+   "aliases": [
+    "model serving",
+    "model deployment",
+    "inference serving",
+    "model inference",
+    "torchserve",
+    "triton inference server",
+    "bentoml",
+    "ray serve",
+    "deploying models",
+    "serving models"
+   ],
+   "related": {
+    "mlops": 0.5,
+    "rest-api": 0.4,
+    "docker": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "llm-serving",
+   "label": "LLM serving (vLLM, Ollama)",
+   "aliases": [
+    "vllm",
+    "ollama",
+    "tgi",
+    "text generation inference",
+    "llama.cpp",
+    "llama cpp",
+    "llm inference",
+    "llm serving",
+    "lm studio",
+    "sglang"
+   ],
+   "related": {
+    "model-serving": 0.6,
+    "llm": 0.4,
+    "gpu-cuda": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "model-optimisation",
+   "label": "Model optimisation and quantisation",
+   "aliases": [
+    "onnx",
+    "onnx runtime",
+    "quantisation",
+    "quantization",
+    "model quantisation",
+    "model quantization",
+    "model compression",
+    "knowledge distillation",
+    "tensorrt",
+    "openvino",
+    "gguf",
+    "model pruning"
+   ],
+   "related": {
+    "model-serving": 0.4,
+    "deep-learning": 0.4,
+    "edge-ai": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "edge-ai",
+   "label": "Edge AI and on-device ML",
+   "aliases": [
+    "edge ai",
+    "tinyml",
+    "on-device ai",
+    "on device ml",
+    "tensorflow lite",
+    "tflite",
+    "litert",
+    "core ml",
+    "coreml",
+    "mediapipe"
+   ],
+   "related": {
+    "model-optimisation": 0.4,
+    "embedded-systems": 0.3,
+    "computer-vision": 0.2
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "experiment-tracking",
+   "label": "Experiment tracking (MLflow)",
+   "aliases": [
+    "mlflow",
+    "experiment tracking",
+    "weights and biases",
+    "weights & biases",
+    "wandb",
+    "model registry",
+    "comet ml",
+    "dvc"
+   ],
+   "related": {
+    "mlops": 0.6,
+    "machine-learning": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "ml-pipelines",
+   "label": "ML pipelines and orchestration",
+   "aliases": [
+    "kubeflow",
+    "kubeflow pipelines",
+    "ml pipelines",
+    "machine learning pipelines",
+    "tfx",
+    "zenml",
+    "metaflow",
+    "sagemaker pipelines",
+    "vertex ai pipelines"
+   ],
+   "related": {
+    "mlops": 0.6,
+    "kubernetes": 0.3,
+    "workflow-orchestration": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "workflow-orchestration",
+   "label": "Workflow orchestration (Airflow)",
+   "aliases": [
+    "airflow",
+    "apache airflow",
+    "dagster",
+    "workflow orchestration",
+    "data orchestration",
+    "prefect workflows"
+   ],
+   "related": {
+    "etl": 0.5,
+    "python": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "spark",
+   "label": "Apache Spark",
+   "proper": true,
+   "aliases": [
+    "spark",
+    "apache spark",
+    "pyspark",
+    "spark sql",
+    "databricks",
+    "spark streaming"
+   ],
+   "related": {
+    "big-data": 0.7,
+    "etl": 0.4,
+    "python": 0.2
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "dbt",
+   "label": "dbt and analytics engineering",
+   "proper": true,
+   "aliases": [
+    "dbt",
+    "data build tool",
+    "dbt core",
+    "dbt cloud",
+    "analytics engineering"
+   ],
+   "related": {
+    "sql": 0.5,
+    "data-warehousing": 0.5,
+    "data-modelling": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "data-streaming",
+   "label": "Data streaming (Kafka)",
+   "aliases": [
+    "kafka",
+    "apache kafka",
+    "stream processing",
+    "streaming data",
+    "real-time data",
+    "apache flink",
+    "flink",
+    "kinesis"
+   ],
+   "related": {
+    "etl": 0.4,
+    "big-data": 0.4
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "feature-stores",
+   "label": "Feature stores",
+   "aliases": [
+    "feature store",
+    "feature stores",
+    "tecton",
+    "hopsworks",
+    "feast feature store"
+   ],
+   "related": {
+    "feature-engineering": 0.4,
+    "mlops": 0.4,
+    "data-warehousing": 0.2
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "cloud-ai-services",
+   "label": "Cloud AI services",
+   "aliases": [
+    "aws sagemaker",
+    "sagemaker",
+    "amazon sagemaker",
+    "amazon bedrock",
+    "azure machine learning",
+    "azure ml",
+    "azure openai",
+    "azure ai foundry",
+    "vertex ai",
+    "google vertex ai",
+    "google ai studio"
+   ],
+   "related": {
+    "cloud": 0.5,
+    "mlops": 0.4,
+    "llm": 0.2
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "gpu-cuda",
+   "label": "GPU computing and CUDA",
+   "aliases": [
+    "cuda",
+    "gpu programming",
+    "gpu computing",
+    "nvidia cuda",
+    "cuda programming",
+    "triton kernels",
+    "cupy"
+   ],
+   "related": {
+    "parallel-computing": 0.5,
+    "deep-learning": 0.3,
+    "cpp": 0.2
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "distributed-training",
+   "label": "Distributed training",
+   "aliases": [
+    "distributed training",
+    "multi-gpu training",
+    "multi gpu training",
+    "deepspeed",
+    "fsdp",
+    "ddp",
+    "distributed data parallel",
+    "horovod"
+   ],
+   "related": {
+    "gpu-cuda": 0.5,
+    "deep-learning": 0.4,
+    "pytorch": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "conversational-ai",
+   "label": "Conversational AI and chatbots",
+   "aliases": [
+    "conversational ai",
+    "chatbots",
+    "chatbot",
+    "chatbot development",
+    "dialogflow",
+    "botpress",
+    "voice assistants",
+    "dialogue systems",
+    "چیٹ بوٹ",
+    "rasa framework",
+    "rasa open source"
+   ],
+   "related": {
+    "nlp": 0.5,
+    "llm": 0.4,
+    "tool-calling": 0.2
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "ai-governance",
+   "label": "AI governance and risk",
+   "aliases": [
+    "ai governance",
+    "ai policy",
+    "ai risk management",
+    "eu ai act",
+    "nist ai rmf",
+    "iso 42001",
+    "model governance",
+    "ai compliance",
+    "ai regulation",
+    "ai audit"
+   ],
+   "related": {
+    "responsible-ai": 0.6,
+    "it-governance": 0.4,
+    "risk-management": 0.3,
+    "policy-analysis": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "data-governance",
+   "label": "Data governance and privacy",
+   "aliases": [
+    "data governance",
+    "data quality",
+    "data catalogue",
+    "data catalog",
+    "data stewardship",
+    "master data management",
+    "mdm",
+    "data lineage",
+    "data privacy",
+    "data protection"
+   ],
+   "related": {
+    "it-governance": 0.4,
+    "database-security": 0.3,
+    "data-cleaning": 0.3
+   },
+   "source": "starter-2026-10"
+  },
+  {
+   "key": "ai-app-prototyping",
+   "label": "AI app prototyping (Streamlit, Gradio)",
+   "aliases": [
+    "streamlit",
+    "gradio",
+    "chainlit",
+    "ai demos",
+    "ml demos"
+   ],
+   "related": {
+    "python": 0.4,
+    "python-web": 0.3,
+    "data-visualisation": 0.2
+   },
+   "source": "starter-2026-10"
+  }
+ ]
+}

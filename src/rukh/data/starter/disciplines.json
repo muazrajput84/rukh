@@ -1,0 +1,2317 @@
+{
+ "version": "2026.10.15",
+ "description": "Degree programmes offered by Pakistani universities, in the order students look for them, each with the matching field used for career and scholarship fit and the course-outline skills Rukh suggests first.",
+ "disciplines": [
+  {
+   "key": "computer-science",
+   "label": "Computer Science",
+   "field": "computing",
+   "words": [
+    "computer science",
+    "bscs",
+    "bs cs",
+    "mscs",
+    "ms cs"
+   ],
+   "skills": [
+    "programming",
+    "c-programming",
+    "oop",
+    "data-structures",
+    "database-design",
+    "sql",
+    "operating-systems",
+    "computer-architecture",
+    "networking",
+    "software-requirements",
+    "web-development",
+    "discrete-mathematics",
+    "theory-of-automata",
+    "linear-algebra",
+    "calculus",
+    "python",
+    "cpp",
+    "java",
+    "git",
+    "machine-learning",
+    "artificial-intelligence",
+    "compiler-construction",
+    "linux",
+    "digital-logic",
+    "probability",
+    "cybersecurity",
+    "parallel-computing"
+   ]
+  },
+  {
+   "key": "information-technology",
+   "label": "Information Technology",
+   "field": "computing",
+   "words": [
+    "information technology",
+    "bsit",
+    "bs it",
+    "msit"
+   ],
+   "skills": [
+    "programming",
+    "networking",
+    "database-design",
+    "sql",
+    "web-development",
+    "html-css",
+    "javascript",
+    "linux",
+    "windows-admin",
+    "cloud",
+    "cybersecurity",
+    "hardware",
+    "troubleshooting",
+    "operating-systems",
+    "it-governance",
+    "project-management",
+    "python",
+    "customer-support",
+    "oop",
+    "data-structures"
+   ]
+  },
+  {
+   "key": "software-engineering",
+   "label": "Software Engineering",
+   "field": "computing",
+   "words": [
+    "software engineering",
+    "bsse",
+    "bs se",
+    "msse"
+   ],
+   "skills": [
+    "software-requirements",
+    "oop",
+    "design-patterns",
+    "software-testing",
+    "test-automation",
+    "agile",
+    "git",
+    "data-structures",
+    "database-design",
+    "sql",
+    "web-development",
+    "system-design",
+    "java",
+    "csharp",
+    "javascript",
+    "react",
+    "ci-cd",
+    "docker",
+    "project-management",
+    "c-programming"
+   ]
+  },
+  {
+   "key": "data-science",
+   "label": "Data Science",
+   "field": "computing",
+   "words": [
+    "data science",
+    "bsds",
+    "data analytics"
+   ],
+   "skills": [
+    "python",
+    "pandas",
+    "scikit-learn",
+    "gradient-boosting",
+    "spark",
+    "statistics",
+    "probability",
+    "linear-algebra",
+    "machine-learning",
+    "data-analysis",
+    "data-cleaning",
+    "data-visualisation",
+    "sql",
+    "data-mining",
+    "feature-engineering",
+    "regression-analysis",
+    "r-programming",
+    "deep-learning",
+    "big-data",
+    "power-bi",
+    "tableau",
+    "excel",
+    "calculus"
+   ]
+  },
+  {
+   "key": "artificial-intelligence",
+   "label": "Artificial Intelligence",
+   "field": "computing",
+   "words": [
+    "artificial intelligence",
+    "bsai",
+    "bs ai",
+    "msai"
+   ],
+   "skills": [
+    "python",
+    "artificial-intelligence",
+    "pandas",
+    "scikit-learn",
+    "transformers",
+    "fine-tuning",
+    "embeddings",
+    "hugging-face",
+    "langchain",
+    "tool-calling",
+    "llm-evaluation",
+    "generative-ai",
+    "machine-learning",
+    "deep-learning",
+    "math-for-ml",
+    "linear-algebra",
+    "probability",
+    "calculus",
+    "nlp",
+    "computer-vision",
+    "pytorch",
+    "tensorflow",
+    "llm",
+    "prompt-engineering",
+    "rag",
+    "reinforcement-learning",
+    "data-structures",
+    "mlops",
+    "ai-agents",
+    "responsible-ai"
+   ]
+  },
+  {
+   "key": "cyber-security",
+   "label": "Cyber Security",
+   "field": "computing",
+   "words": [
+    "cyber security",
+    "cybersecurity",
+    "information security"
+   ],
+   "skills": [
+    "cybersecurity",
+    "networking",
+    "network-security",
+    "linux",
+    "cryptography",
+    "ethical-hacking",
+    "incident-response",
+    "siem",
+    "digital-forensics",
+    "malware-analysis",
+    "cloud-security",
+    "it-governance",
+    "operating-systems",
+    "windows-admin",
+    "python",
+    "shell-scripting"
+   ]
+  },
+  {
+   "key": "computer-engineering",
+   "label": "Computer Engineering",
+   "field": "computing",
+   "words": [
+    "computer engineering",
+    "computer systems engineering"
+   ],
+   "skills": [
+    "digital-logic",
+    "computer-architecture",
+    "microcontrollers",
+    "embedded-systems",
+    "circuit-analysis",
+    "electronics",
+    "signals-systems",
+    "vlsi",
+    "pcb-design",
+    "cpp",
+    "programming",
+    "operating-systems",
+    "networking",
+    "iot",
+    "data-structures",
+    "matlab",
+    "linux",
+    "c-programming"
+   ]
+  },
+  {
+   "key": "bioinformatics",
+   "label": "Bioinformatics",
+   "field": "life-sciences",
+   "words": [
+    "bioinformatics",
+    "computational biology"
+   ],
+   "skills": [
+    "bioinformatics",
+    "python",
+    "r-programming",
+    "molecular-biology",
+    "genetics",
+    "biochemistry",
+    "biostatistics",
+    "statistics",
+    "linux",
+    "sql",
+    "machine-learning",
+    "data-analysis",
+    "research-methods"
+   ]
+  },
+  {
+   "key": "electrical-engineering",
+   "label": "Electrical Engineering",
+   "field": "eng-electrical",
+   "words": [
+    "electrical engineering",
+    "bsee",
+    "bs ee",
+    "electrical"
+   ],
+   "skills": [
+    "circuit-analysis",
+    "electronics",
+    "electrical-machines",
+    "power-systems",
+    "power-electronics",
+    "control-systems",
+    "signals-systems",
+    "digital-logic",
+    "microcontrollers",
+    "plc",
+    "electrical-safety",
+    "matlab",
+    "autocad",
+    "renewable-energy",
+    "calculus",
+    "differential-equations",
+    "linear-algebra",
+    "electromagnetism",
+    "telecom",
+    "lab-instrumentation"
+   ]
+  },
+  {
+   "key": "electronics-engineering",
+   "label": "Electronics Engineering",
+   "field": "eng-electrical",
+   "words": [
+    "electronics engineering",
+    "electronic engineering"
+   ],
+   "skills": [
+    "electronics",
+    "circuit-analysis",
+    "digital-logic",
+    "microcontrollers",
+    "embedded-systems",
+    "pcb-design",
+    "vlsi",
+    "signals-systems",
+    "telecom",
+    "rf-antennas",
+    "control-systems",
+    "lab-instrumentation",
+    "matlab",
+    "cpp",
+    "iot"
+   ]
+  },
+  {
+   "key": "telecom-engineering",
+   "label": "Telecommunication Engineering",
+   "field": "eng-electrical",
+   "words": [
+    "telecommunication",
+    "telecom"
+   ],
+   "skills": [
+    "telecom",
+    "signals-systems",
+    "rf-antennas",
+    "networking",
+    "electronics",
+    "digital-logic",
+    "microcontrollers",
+    "matlab",
+    "network-security",
+    "iot",
+    "circuit-analysis",
+    "linux"
+   ]
+  },
+  {
+   "key": "mechanical-engineering",
+   "label": "Mechanical Engineering",
+   "field": "eng-mechanical",
+   "words": [
+    "mechanical engineering",
+    "bsme",
+    "mechanical"
+   ],
+   "skills": [
+    "engineering-mechanics",
+    "strength-of-materials",
+    "thermodynamics",
+    "fluid-mechanics",
+    "heat-transfer",
+    "mechanical-design",
+    "cad-3d",
+    "autocad",
+    "fea",
+    "cfd",
+    "manufacturing-processes",
+    "cnc",
+    "materials-science",
+    "hvac",
+    "maintenance",
+    "quality-control",
+    "control-systems",
+    "matlab",
+    "welding",
+    "lean-six-sigma",
+    "technical-drawing"
+   ]
+  },
+  {
+   "key": "mechatronics-engineering",
+   "label": "Mechatronics Engineering",
+   "field": "eng-mechanical",
+   "words": [
+    "mechatronics"
+   ],
+   "skills": [
+    "robotics",
+    "control-systems",
+    "microcontrollers",
+    "embedded-systems",
+    "plc",
+    "mechanical-design",
+    "cad-3d",
+    "electronics",
+    "circuit-analysis",
+    "lab-instrumentation",
+    "matlab",
+    "cpp",
+    "python",
+    "iot",
+    "cnc",
+    "fea"
+   ]
+  },
+  {
+   "key": "civil-engineering",
+   "label": "Civil Engineering",
+   "field": "eng-civil",
+   "words": [
+    "civil engineering",
+    "bsce",
+    "civil"
+   ],
+   "skills": [
+    "engineering-mechanics",
+    "strength-of-materials",
+    "structural-analysis",
+    "concrete-design",
+    "steel-design",
+    "geotechnical",
+    "transportation-engineering",
+    "hydrology",
+    "fluid-mechanics",
+    "surveying",
+    "autocad",
+    "structural-software",
+    "bim",
+    "quantity-surveying",
+    "construction-management",
+    "project-scheduling",
+    "building-codes",
+    "environmental-engineering",
+    "health-and-safety"
+   ]
+  },
+  {
+   "key": "chemical-engineering",
+   "label": "Chemical Engineering",
+   "field": "eng-other",
+   "words": [
+    "chemical engineering"
+   ],
+   "skills": [
+    "unit-operations",
+    "process-design",
+    "process-simulation",
+    "reaction-engineering",
+    "thermodynamics",
+    "fluid-mechanics",
+    "heat-transfer",
+    "control-systems",
+    "materials-science",
+    "industrial-chemistry",
+    "environmental-engineering",
+    "health-and-safety",
+    "quality-control",
+    "matlab",
+    "lean-six-sigma"
+   ]
+  },
+  {
+   "key": "industrial-engineering",
+   "label": "Industrial and Manufacturing Engineering",
+   "field": "eng-other",
+   "words": [
+    "industrial engineering",
+    "manufacturing engineering",
+    "industrial and manufacturing"
+   ],
+   "skills": [
+    "production-planning",
+    "lean-six-sigma",
+    "operations-research",
+    "supply-chain",
+    "quality-control",
+    "ergonomics",
+    "engineering-economics",
+    "manufacturing-processes",
+    "statistics",
+    "project-management",
+    "erp-systems",
+    "cad-3d",
+    "excel",
+    "logistics"
+   ]
+  },
+  {
+   "key": "petroleum-engineering",
+   "label": "Petroleum and Gas Engineering",
+   "field": "eng-other",
+   "words": [
+    "petroleum",
+    "gas engineering"
+   ],
+   "skills": [
+    "petroleum-engineering",
+    "geology",
+    "fluid-mechanics",
+    "thermodynamics",
+    "reaction-engineering",
+    "health-and-safety",
+    "matlab",
+    "process-simulation",
+    "engineering-economics",
+    "unit-operations"
+   ]
+  },
+  {
+   "key": "textile-engineering",
+   "label": "Textile Engineering",
+   "field": "eng-other",
+   "words": [
+    "textile engineering",
+    "textile technology"
+   ],
+   "skills": [
+    "textile-processing",
+    "textile-testing",
+    "quality-control",
+    "materials-science",
+    "lean-six-sigma",
+    "production-planning",
+    "manufacturing-processes",
+    "textile-design",
+    "maintenance",
+    "erp-systems",
+    "health-and-safety"
+   ]
+  },
+  {
+   "key": "biomedical-engineering",
+   "label": "Biomedical Engineering",
+   "field": "eng-other",
+   "words": [
+    "biomedical engineering"
+   ],
+   "skills": [
+    "biomedical-instrumentation",
+    "electronics",
+    "circuit-analysis",
+    "signals-systems",
+    "anatomy",
+    "physiology",
+    "microcontrollers",
+    "radiology-imaging",
+    "materials-science",
+    "matlab",
+    "python",
+    "embedded-systems",
+    "quality-control"
+   ]
+  },
+  {
+   "key": "aerospace-engineering",
+   "label": "Aerospace and Avionics Engineering",
+   "field": "eng-other",
+   "words": [
+    "aerospace",
+    "avionics",
+    "aeronautical"
+   ],
+   "skills": [
+    "aerodynamics",
+    "aircraft-structures",
+    "propulsion",
+    "avionics",
+    "engineering-mechanics",
+    "fluid-mechanics",
+    "thermodynamics",
+    "control-systems",
+    "cad-3d",
+    "fea",
+    "cfd",
+    "materials-science",
+    "electronics",
+    "matlab",
+    "calculus",
+    "differential-equations"
+   ]
+  },
+  {
+   "key": "metallurgy-materials",
+   "label": "Metallurgy and Materials Engineering",
+   "field": "eng-other",
+   "words": [
+    "metallurgy",
+    "materials engineering"
+   ],
+   "skills": [
+    "materials-science",
+    "heat-treatment",
+    "materials-testing",
+    "corrosion",
+    "welding",
+    "manufacturing-processes",
+    "thermodynamics",
+    "physical-chemistry",
+    "quality-control",
+    "cad-3d",
+    "health-and-safety",
+    "research-methods"
+   ]
+  },
+  {
+   "key": "environmental-engineering",
+   "label": "Environmental Engineering",
+   "field": "eng-other",
+   "words": [
+    "environmental engineering"
+   ],
+   "skills": [
+    "environmental-engineering",
+    "hydrology",
+    "water-quality",
+    "waste-management",
+    "environmental-impact",
+    "gis",
+    "climate-change",
+    "environmental-chemistry",
+    "fluid-mechanics",
+    "autocad",
+    "health-and-safety",
+    "surveying"
+   ]
+  },
+  {
+   "key": "agricultural-engineering",
+   "label": "Agricultural Engineering",
+   "field": "eng-other",
+   "words": [
+    "agricultural engineering"
+   ],
+   "skills": [
+    "farm-machinery",
+    "irrigation",
+    "hydrology",
+    "soil-science",
+    "precision-agriculture",
+    "autocad",
+    "mechanical-design",
+    "renewable-energy",
+    "surveying",
+    "fluid-mechanics",
+    "maintenance",
+    "crop-management"
+   ]
+  },
+  {
+   "key": "engineering-technology",
+   "label": "Engineering Technology",
+   "field": "eng-other",
+   "words": [
+    "engineering technology",
+    "bsc engineering technology",
+    "b.tech",
+    "btech"
+   ],
+   "skills": [
+    "technical-drawing",
+    "autocad",
+    "maintenance",
+    "quality-control",
+    "manufacturing-processes",
+    "electrical-wiring",
+    "plc",
+    "health-and-safety",
+    "cnc",
+    "welding",
+    "troubleshooting",
+    "hvac",
+    "electrical-safety"
+   ]
+  },
+  {
+   "key": "architecture",
+   "label": "Architecture",
+   "field": "architecture",
+   "words": [
+    "architecture",
+    "b.arch",
+    "barch"
+   ],
+   "skills": [
+    "architectural-design",
+    "autocad",
+    "bim",
+    "3d-visualisation",
+    "technical-drawing",
+    "drawing",
+    "building-codes",
+    "urban-planning",
+    "interior-design",
+    "construction-management",
+    "adobe-photoshop",
+    "colour-theory",
+    "climate-change",
+    "structural-analysis"
+   ]
+  },
+  {
+   "key": "city-planning",
+   "label": "City and Regional Planning",
+   "field": "architecture",
+   "words": [
+    "city and regional planning",
+    "town planning",
+    "urban planning"
+   ],
+   "skills": [
+    "urban-planning",
+    "gis",
+    "transportation-engineering",
+    "autocad",
+    "policy-analysis",
+    "surveying",
+    "environmental-impact",
+    "statistics",
+    "community-development",
+    "report-writing",
+    "research-methods"
+   ]
+  },
+  {
+   "key": "mathematics",
+   "label": "Mathematics",
+   "field": "maths-stats",
+   "words": [
+    "mathematics",
+    "maths",
+    "math"
+   ],
+   "skills": [
+    "calculus",
+    "linear-algebra",
+    "differential-equations",
+    "real-analysis",
+    "probability",
+    "statistics",
+    "abstract-algebra",
+    "numerical-analysis",
+    "discrete-mathematics",
+    "complex-analysis",
+    "mathematical-modelling",
+    "optimisation",
+    "operations-research",
+    "topology",
+    "number-theory",
+    "graph-theory",
+    "mathematical-proofs",
+    "latex",
+    "mathematica",
+    "matlab",
+    "python",
+    "teaching"
+   ]
+  },
+  {
+   "key": "statistics",
+   "label": "Statistics",
+   "field": "maths-stats",
+   "words": [
+    "statistics",
+    "applied statistics"
+   ],
+   "skills": [
+    "statistics",
+    "probability",
+    "statistical-inference",
+    "regression-analysis",
+    "sampling",
+    "experiment-design",
+    "time-series",
+    "multivariate-analysis",
+    "bayesian-statistics",
+    "stat-software",
+    "r-programming",
+    "python",
+    "sql",
+    "excel",
+    "data-analysis",
+    "data-visualisation",
+    "survey-methods",
+    "biostatistics",
+    "linear-algebra",
+    "calculus"
+   ]
+  },
+  {
+   "key": "physics",
+   "label": "Physics",
+   "field": "physical-sciences",
+   "words": [
+    "physics"
+   ],
+   "skills": [
+    "classical-mechanics",
+    "electromagnetism",
+    "quantum-mechanics",
+    "thermal-physics",
+    "optics",
+    "solid-state-physics",
+    "nuclear-physics",
+    "mathematical-physics",
+    "electronics",
+    "computational-physics",
+    "lab-instrumentation",
+    "calculus",
+    "differential-equations",
+    "linear-algebra",
+    "python",
+    "matlab",
+    "latex",
+    "research-methods",
+    "teaching"
+   ]
+  },
+  {
+   "key": "chemistry",
+   "label": "Chemistry",
+   "field": "physical-sciences",
+   "words": [
+    "chemistry"
+   ],
+   "skills": [
+    "organic-chemistry",
+    "inorganic-chemistry",
+    "physical-chemistry",
+    "analytical-chemistry",
+    "spectroscopy",
+    "chromatography",
+    "biochemistry",
+    "polymer-chemistry",
+    "environmental-chemistry",
+    "industrial-chemistry",
+    "wet-lab",
+    "lab-safety",
+    "chemical-safety",
+    "quality-control",
+    "research-methods",
+    "teaching"
+   ]
+  },
+  {
+   "key": "geology",
+   "label": "Geology",
+   "field": "physical-sciences",
+   "words": [
+    "geology",
+    "earth sciences"
+   ],
+   "skills": [
+    "geology",
+    "gis",
+    "surveying",
+    "petroleum-engineering",
+    "environmental-impact",
+    "hydrology",
+    "geotechnical",
+    "research-methods",
+    "report-writing",
+    "statistics"
+   ]
+  },
+  {
+   "key": "environmental-science",
+   "label": "Environmental Science",
+   "field": "life-sciences",
+   "words": [
+    "environmental science",
+    "environmental sciences"
+   ],
+   "skills": [
+    "ecology",
+    "environmental-chemistry",
+    "climate-change",
+    "environmental-impact",
+    "water-quality",
+    "waste-management",
+    "gis",
+    "statistics",
+    "research-methods",
+    "report-writing",
+    "policy-analysis",
+    "health-and-safety"
+   ]
+  },
+  {
+   "key": "zoology",
+   "label": "Zoology",
+   "field": "life-sciences",
+   "words": [
+    "zoology"
+   ],
+   "skills": [
+    "zoology",
+    "physiology",
+    "ecology",
+    "genetics",
+    "cell-biology",
+    "evolution",
+    "entomology",
+    "parasitology",
+    "fisheries",
+    "wildlife",
+    "microscopy",
+    "wet-lab",
+    "biostatistics",
+    "research-methods",
+    "lab-safety",
+    "teaching"
+   ]
+  },
+  {
+   "key": "botany",
+   "label": "Botany",
+   "field": "life-sciences",
+   "words": [
+    "botany",
+    "plant sciences"
+   ],
+   "skills": [
+    "botany",
+    "ecology",
+    "genetics",
+    "cell-biology",
+    "tissue-culture",
+    "plant-breeding",
+    "plant-pathology",
+    "horticulture",
+    "microscopy",
+    "biochemistry",
+    "biostatistics",
+    "research-methods",
+    "lab-safety",
+    "teaching"
+   ]
+  },
+  {
+   "key": "microbiology",
+   "label": "Microbiology",
+   "field": "life-sciences",
+   "words": [
+    "microbiology"
+   ],
+   "skills": [
+    "microbiology",
+    "immunology",
+    "molecular-biology",
+    "biochemistry",
+    "microscopy",
+    "lab-testing",
+    "sample-collection",
+    "infection-control",
+    "wet-lab",
+    "lab-safety",
+    "food-safety",
+    "quality-control",
+    "gmp",
+    "biostatistics",
+    "research-methods"
+   ]
+  },
+  {
+   "key": "biotechnology",
+   "label": "Biotechnology",
+   "field": "life-sciences",
+   "words": [
+    "biotechnology"
+   ],
+   "skills": [
+    "biotechnology",
+    "molecular-biology",
+    "genetics",
+    "tissue-culture",
+    "microbiology",
+    "biochemistry",
+    "bioinformatics",
+    "cell-biology",
+    "immunology",
+    "wet-lab",
+    "lab-safety",
+    "gmp",
+    "quality-control",
+    "biostatistics",
+    "research-methods"
+   ]
+  },
+  {
+   "key": "biochemistry",
+   "label": "Biochemistry",
+   "field": "life-sciences",
+   "words": [
+    "biochemistry"
+   ],
+   "skills": [
+    "biochemistry",
+    "molecular-biology",
+    "analytical-chemistry",
+    "chromatography",
+    "spectroscopy",
+    "cell-biology",
+    "genetics",
+    "clinical-chemistry",
+    "immunology",
+    "wet-lab",
+    "lab-testing",
+    "lab-safety",
+    "nutrition",
+    "biostatistics",
+    "research-methods"
+   ]
+  },
+  {
+   "key": "genetics",
+   "label": "Molecular Biology and Genetics",
+   "field": "life-sciences",
+   "words": [
+    "genetics",
+    "molecular biology"
+   ],
+   "skills": [
+    "genetics",
+    "molecular-biology",
+    "bioinformatics",
+    "biotechnology",
+    "cell-biology",
+    "biochemistry",
+    "immunology",
+    "wet-lab",
+    "biostatistics",
+    "r-programming",
+    "lab-safety",
+    "research-methods"
+   ]
+  },
+  {
+   "key": "medicine",
+   "label": "Medicine (MBBS)",
+   "field": "medicine",
+   "words": [
+    "mbbs",
+    "medicine",
+    "bachelor of medicine"
+   ],
+   "skills": [
+    "clinical-diagnosis",
+    "history-taking",
+    "medical-knowledge",
+    "anatomy",
+    "physiology",
+    "pathology",
+    "pharmacology",
+    "patient-care",
+    "emergency-care",
+    "first-aid",
+    "infection-control",
+    "surgical-skills",
+    "public-health",
+    "epidemiology",
+    "medical-ethics",
+    "medical-records",
+    "patient-counselling",
+    "research-methods",
+    "empathy",
+    "biochemistry",
+    "microbiology"
+   ]
+  },
+  {
+   "key": "dentistry",
+   "label": "Dentistry (BDS)",
+   "field": "dentistry",
+   "words": [
+    "bds",
+    "dentistry",
+    "dental surgery"
+   ],
+   "skills": [
+    "dental-care",
+    "anatomy",
+    "physiology",
+    "pathology",
+    "pharmacology",
+    "radiology-imaging",
+    "infection-control",
+    "patient-care",
+    "history-taking",
+    "surgical-skills",
+    "first-aid",
+    "medical-ethics",
+    "medical-records",
+    "patient-counselling",
+    "empathy"
+   ]
+  },
+  {
+   "key": "pharmacy",
+   "label": "Pharmacy (Pharm-D)",
+   "field": "pharmacy",
+   "words": [
+    "pharm-d",
+    "pharmd",
+    "pharmacy",
+    "doctor of pharmacy"
+   ],
+   "skills": [
+    "pharmacology",
+    "pharmaceutics",
+    "pharmaceutical-chemistry",
+    "pharmacognosy",
+    "clinical-pharmacy",
+    "dispensing",
+    "patient-counselling",
+    "pharmacovigilance",
+    "gmp",
+    "drug-regulation",
+    "quality-control",
+    "analytical-chemistry",
+    "lab-safety",
+    "medical-knowledge",
+    "research-methods",
+    "physiology",
+    "biochemistry"
+   ]
+  },
+  {
+   "key": "nursing",
+   "label": "Nursing (BSN)",
+   "field": "nursing",
+   "words": [
+    "nursing",
+    "bsn",
+    "bscn"
+   ],
+   "skills": [
+    "patient-care",
+    "vital-signs",
+    "medication-administration",
+    "nursing-care-plans",
+    "infection-control",
+    "wound-care",
+    "first-aid",
+    "emergency-care",
+    "midwifery",
+    "anatomy",
+    "physiology",
+    "pharmacology",
+    "medical-records",
+    "patient-counselling",
+    "empathy",
+    "communication"
+   ]
+  },
+  {
+   "key": "physical-therapy",
+   "label": "Physical Therapy (DPT)",
+   "field": "allied-health",
+   "words": [
+    "dpt",
+    "physical therapy",
+    "physiotherapy",
+    "doctor of physical therapy"
+   ],
+   "skills": [
+    "physiotherapy",
+    "exercise-therapy",
+    "musculoskeletal",
+    "anatomy",
+    "physiology",
+    "history-taking",
+    "patient-care",
+    "patient-counselling",
+    "first-aid",
+    "medical-records",
+    "sports-coaching",
+    "empathy",
+    "communication"
+   ]
+  },
+  {
+   "key": "medical-lab-technology",
+   "label": "Medical Laboratory Technology",
+   "field": "allied-health",
+   "words": [
+    "medical laboratory",
+    "mlt",
+    "medical lab"
+   ],
+   "skills": [
+    "lab-testing",
+    "sample-collection",
+    "haematology",
+    "clinical-chemistry",
+    "microbiology",
+    "immunology",
+    "pathology",
+    "microscopy",
+    "molecular-biology",
+    "lab-safety",
+    "infection-control",
+    "quality-control",
+    "medical-records",
+    "attention-to-detail"
+   ]
+  },
+  {
+   "key": "radiology-technology",
+   "label": "Radiology and Imaging Technology",
+   "field": "allied-health",
+   "words": [
+    "radiology",
+    "medical imaging",
+    "imaging technology"
+   ],
+   "skills": [
+    "radiology-imaging",
+    "radiation-safety",
+    "anatomy",
+    "physiology",
+    "patient-care",
+    "infection-control",
+    "medical-records",
+    "first-aid",
+    "communication"
+   ]
+  },
+  {
+   "key": "optometry",
+   "label": "Optometry",
+   "field": "allied-health",
+   "words": [
+    "optometry",
+    "orthoptics"
+   ],
+   "skills": [
+    "eye-examination",
+    "anatomy",
+    "physiology",
+    "optics",
+    "patient-care",
+    "patient-counselling",
+    "pharmacology",
+    "medical-records",
+    "infection-control",
+    "communication"
+   ]
+  },
+  {
+   "key": "operation-theatre-technology",
+   "label": "Operation Theatre Technology",
+   "field": "allied-health",
+   "words": [
+    "operation theatre",
+    "surgical technology"
+   ],
+   "skills": [
+    "operation-theatre",
+    "infection-control",
+    "anatomy",
+    "physiology",
+    "patient-care",
+    "first-aid",
+    "emergency-care",
+    "surgical-skills",
+    "medical-records",
+    "teamwork"
+   ]
+  },
+  {
+   "key": "anaesthesia-technology",
+   "label": "Anaesthesia Technology",
+   "field": "allied-health",
+   "words": [
+    "anaesthesia",
+    "anesthesia"
+   ],
+   "skills": [
+    "anaesthesia",
+    "pharmacology",
+    "anatomy",
+    "physiology",
+    "vital-signs",
+    "emergency-care",
+    "first-aid",
+    "patient-care",
+    "infection-control",
+    "medical-records"
+   ]
+  },
+  {
+   "key": "nutrition",
+   "label": "Human Nutrition and Dietetics",
+   "field": "allied-health",
+   "words": [
+    "nutrition",
+    "dietetics"
+   ],
+   "skills": [
+    "nutrition",
+    "biochemistry",
+    "physiology",
+    "food-safety",
+    "patient-counselling",
+    "public-health",
+    "research-methods",
+    "statistics",
+    "communication",
+    "empathy"
+   ]
+  },
+  {
+   "key": "public-health",
+   "label": "Public Health",
+   "field": "allied-health",
+   "words": [
+    "public health",
+    "mph"
+   ],
+   "skills": [
+    "public-health",
+    "epidemiology",
+    "biostatistics",
+    "research-methods",
+    "monitoring-evaluation",
+    "community-development",
+    "survey-methods",
+    "stat-software",
+    "data-analysis",
+    "policy-analysis",
+    "proposal-writing",
+    "report-writing"
+   ]
+  },
+  {
+   "key": "veterinary",
+   "label": "Veterinary Medicine (DVM)",
+   "field": "veterinary",
+   "words": [
+    "dvm",
+    "veterinary"
+   ],
+   "skills": [
+    "veterinary-care",
+    "animal-husbandry",
+    "anatomy",
+    "physiology",
+    "pharmacology",
+    "microbiology",
+    "pathology",
+    "parasitology",
+    "immunology",
+    "surgical-skills",
+    "dairy-technology",
+    "lab-testing",
+    "farmer-advisory"
+   ]
+  },
+  {
+   "key": "business-administration",
+   "label": "Business Administration (BBA, MBA)",
+   "field": "business",
+   "words": [
+    "business administration",
+    "bba",
+    "mba"
+   ],
+   "skills": [
+    "marketing-management",
+    "hr-management",
+    "financial-analysis",
+    "accounting",
+    "strategic-management",
+    "entrepreneurship",
+    "organisational-behaviour",
+    "business-communication",
+    "project-management",
+    "excel",
+    "market-research",
+    "sales",
+    "supply-chain",
+    "business-law",
+    "economics",
+    "business-analysis",
+    "presenting",
+    "negotiation"
+   ]
+  },
+  {
+   "key": "accounting-finance",
+   "label": "Accounting and Finance",
+   "field": "business",
+   "words": [
+    "accounting and finance",
+    "accounting",
+    "finance",
+    "acca",
+    "chartered accountancy"
+   ],
+   "skills": [
+    "accounting",
+    "financial-reporting",
+    "cost-accounting",
+    "auditing",
+    "taxation",
+    "corporate-finance",
+    "financial-analysis",
+    "financial-modelling",
+    "budgeting",
+    "accounting-software",
+    "excel",
+    "investment-analysis",
+    "risk-management",
+    "business-law",
+    "erp-systems",
+    "islamic-finance"
+   ]
+  },
+  {
+   "key": "commerce",
+   "label": "Commerce (B.Com, M.Com)",
+   "field": "business",
+   "words": [
+    "commerce",
+    "b.com",
+    "bcom",
+    "m.com",
+    "mcom"
+   ],
+   "skills": [
+    "accounting",
+    "cost-accounting",
+    "taxation",
+    "auditing",
+    "business-law",
+    "economics",
+    "banking-operations",
+    "business-communication",
+    "financial-reporting",
+    "excel",
+    "accounting-software",
+    "statistics",
+    "marketing-management",
+    "ms-office"
+   ]
+  },
+  {
+   "key": "banking-finance",
+   "label": "Banking and Finance",
+   "field": "business",
+   "words": [
+    "banking and finance",
+    "banking",
+    "islamic banking"
+   ],
+   "skills": [
+    "banking-operations",
+    "credit-analysis",
+    "islamic-finance",
+    "corporate-finance",
+    "investment-analysis",
+    "risk-management",
+    "aml-compliance",
+    "financial-analysis",
+    "accounting",
+    "fintech",
+    "insurance",
+    "excel",
+    "customer-service",
+    "economics"
+   ]
+  },
+  {
+   "key": "marketing",
+   "label": "Marketing",
+   "field": "business",
+   "words": [
+    "marketing"
+   ],
+   "skills": [
+    "marketing-management",
+    "digital-marketing",
+    "social-media-marketing",
+    "seo",
+    "google-ads",
+    "content-writing",
+    "consumer-behaviour",
+    "market-research",
+    "branding",
+    "advertising",
+    "public-relations",
+    "web-analytics",
+    "email-marketing",
+    "sales",
+    "crm",
+    "copywriting",
+    "e-commerce"
+   ]
+  },
+  {
+   "key": "human-resource-management",
+   "label": "Human Resource Management",
+   "field": "business",
+   "words": [
+    "human resource",
+    "hrm"
+   ],
+   "skills": [
+    "hr-management",
+    "recruitment",
+    "payroll",
+    "labour-law",
+    "training-delivery",
+    "performance-management",
+    "organisational-behaviour",
+    "organisational-psychology",
+    "interviewing",
+    "business-communication",
+    "conflict-resolution",
+    "excel",
+    "ms-office",
+    "record-keeping"
+   ]
+  },
+  {
+   "key": "supply-chain-management",
+   "label": "Supply Chain Management",
+   "field": "business",
+   "words": [
+    "supply chain",
+    "logistics"
+   ],
+   "skills": [
+    "supply-chain",
+    "logistics",
+    "procurement",
+    "lean-six-sigma",
+    "erp-systems",
+    "operations-research",
+    "international-trade",
+    "negotiation",
+    "quality-control",
+    "excel",
+    "data-analysis",
+    "project-management"
+   ]
+  },
+  {
+   "key": "economics",
+   "label": "Economics",
+   "field": "economics",
+   "words": [
+    "economics"
+   ],
+   "skills": [
+    "microeconomics",
+    "macroeconomics",
+    "econometrics",
+    "economics",
+    "development-economics",
+    "statistics",
+    "regression-analysis",
+    "time-series",
+    "stat-software",
+    "policy-analysis",
+    "international-trade",
+    "research-methods",
+    "excel",
+    "r-programming",
+    "python",
+    "report-writing",
+    "calculus"
+   ]
+  },
+  {
+   "key": "public-administration",
+   "label": "Public Administration",
+   "field": "social-sciences",
+   "words": [
+    "public administration",
+    "public policy",
+    "governance"
+   ],
+   "skills": [
+    "public-administration",
+    "policy-analysis",
+    "project-management",
+    "monitoring-evaluation",
+    "organisational-behaviour",
+    "report-writing",
+    "business-communication",
+    "hr-management",
+    "budgeting",
+    "constitutional-law",
+    "research-methods",
+    "office-administration",
+    "stakeholder-communication"
+   ]
+  },
+  {
+   "key": "hospitality-tourism",
+   "label": "Hospitality and Tourism Management",
+   "field": "business",
+   "words": [
+    "hospitality",
+    "tourism",
+    "hotel management"
+   ],
+   "skills": [
+    "hospitality",
+    "tourism",
+    "food-service",
+    "customer-service",
+    "event-management",
+    "sales",
+    "marketing-management",
+    "english-communication",
+    "communication",
+    "crm",
+    "food-safety",
+    "ms-office"
+   ]
+  },
+  {
+   "key": "psychology",
+   "label": "Psychology",
+   "field": "psychology",
+   "words": [
+    "psychology"
+   ],
+   "skills": [
+    "clinical-psychology",
+    "counselling",
+    "psychological-assessment",
+    "developmental-psychology",
+    "social-psychology",
+    "organisational-psychology",
+    "educational-psychology",
+    "research-methods",
+    "qualitative-research",
+    "stat-software",
+    "statistics",
+    "case-management",
+    "report-writing",
+    "interviewing",
+    "empathy",
+    "communication"
+   ]
+  },
+  {
+   "key": "sociology",
+   "label": "Sociology",
+   "field": "social-sciences",
+   "words": [
+    "sociology"
+   ],
+   "skills": [
+    "research-methods",
+    "qualitative-research",
+    "survey-methods",
+    "stat-software",
+    "community-development",
+    "monitoring-evaluation",
+    "policy-analysis",
+    "case-management",
+    "proposal-writing",
+    "report-writing",
+    "data-analysis",
+    "interviewing",
+    "academic-writing"
+   ]
+  },
+  {
+   "key": "social-work",
+   "label": "Social Work",
+   "field": "social-sciences",
+   "words": [
+    "social work"
+   ],
+   "skills": [
+    "case-management",
+    "community-development",
+    "counselling",
+    "monitoring-evaluation",
+    "proposal-writing",
+    "conflict-resolution",
+    "interviewing",
+    "report-writing",
+    "research-methods",
+    "project-management",
+    "empathy"
+   ]
+  },
+  {
+   "key": "international-relations",
+   "label": "International Relations",
+   "field": "social-sciences",
+   "words": [
+    "international relations",
+    "ir"
+   ],
+   "skills": [
+    "international-relations",
+    "political-analysis",
+    "policy-analysis",
+    "research-methods",
+    "academic-writing",
+    "report-writing",
+    "conflict-resolution",
+    "international-trade",
+    "public-speaking",
+    "english-communication",
+    "history-research"
+   ]
+  },
+  {
+   "key": "pakistan-studies",
+   "label": "Pakistan Studies",
+   "field": "social-sciences",
+   "words": [
+    "pakistan studies"
+   ],
+   "skills": [
+    "history-research",
+    "political-analysis",
+    "constitutional-law",
+    "research-methods",
+    "academic-writing",
+    "report-writing",
+    "teaching",
+    "lesson-planning",
+    "public-speaking",
+    "urdu-writing"
+   ]
+  },
+  {
+   "key": "political-science",
+   "label": "Political Science",
+   "field": "social-sciences",
+   "words": [
+    "political science",
+    "politics"
+   ],
+   "skills": [
+    "political-analysis",
+    "policy-analysis",
+    "international-relations",
+    "constitutional-law",
+    "public-administration",
+    "research-methods",
+    "survey-methods",
+    "academic-writing",
+    "public-speaking",
+    "report-writing",
+    "stat-software"
+   ]
+  },
+  {
+   "key": "criminology",
+   "label": "Criminology",
+   "field": "social-sciences",
+   "words": [
+    "criminology",
+    "criminal justice"
+   ],
+   "skills": [
+    "criminology",
+    "criminal-law",
+    "research-methods",
+    "qualitative-research",
+    "interviewing",
+    "report-writing",
+    "counselling",
+    "digital-forensics",
+    "policy-analysis",
+    "stat-software"
+   ]
+  },
+  {
+   "key": "history",
+   "label": "History",
+   "field": "social-sciences",
+   "words": [
+    "history"
+   ],
+   "skills": [
+    "history-research",
+    "research-methods",
+    "academic-writing",
+    "report-writing",
+    "teaching",
+    "lesson-planning",
+    "editing",
+    "storytelling",
+    "english-communication",
+    "urdu-writing"
+   ]
+  },
+  {
+   "key": "geography",
+   "label": "Geography",
+   "field": "social-sciences",
+   "words": [
+    "geography"
+   ],
+   "skills": [
+    "gis",
+    "climate-change",
+    "urban-planning",
+    "surveying",
+    "environmental-impact",
+    "statistics",
+    "research-methods",
+    "data-visualisation",
+    "report-writing",
+    "teaching"
+   ]
+  },
+  {
+   "key": "islamic-studies",
+   "label": "Islamic Studies",
+   "field": "social-sciences",
+   "words": [
+    "islamic studies",
+    "islamiat"
+   ],
+   "skills": [
+    "arabic",
+    "teaching",
+    "lesson-planning",
+    "research-methods",
+    "academic-writing",
+    "translation",
+    "urdu-writing",
+    "public-speaking",
+    "curriculum-development",
+    "classroom-management"
+   ]
+  },
+  {
+   "key": "philosophy",
+   "label": "Philosophy",
+   "field": "social-sciences",
+   "words": [
+    "philosophy"
+   ],
+   "skills": [
+    "logic-reasoning",
+    "ethics",
+    "critical-thinking",
+    "academic-writing",
+    "research-methods",
+    "public-speaking",
+    "teaching",
+    "report-writing"
+   ]
+  },
+  {
+   "key": "gender-studies",
+   "label": "Gender Studies",
+   "field": "social-sciences",
+   "words": [
+    "gender studies"
+   ],
+   "skills": [
+    "gender-analysis",
+    "research-methods",
+    "qualitative-research",
+    "policy-analysis",
+    "monitoring-evaluation",
+    "community-development",
+    "proposal-writing",
+    "report-writing",
+    "case-management"
+   ]
+  },
+  {
+   "key": "library-science",
+   "label": "Library and Information Science",
+   "field": "social-sciences",
+   "words": [
+    "library",
+    "information science"
+   ],
+   "skills": [
+    "library-science",
+    "record-keeping",
+    "research-methods",
+    "educational-technology",
+    "ms-office",
+    "data-entry",
+    "customer-service",
+    "database-design"
+   ]
+  },
+  {
+   "key": "english",
+   "label": "English Language and Literature",
+   "field": "languages-media",
+   "words": [
+    "english",
+    "english literature",
+    "english linguistics"
+   ],
+   "skills": [
+    "literary-analysis",
+    "linguistics",
+    "academic-writing",
+    "creative-writing",
+    "editing",
+    "content-writing",
+    "tesol",
+    "teaching",
+    "english-communication",
+    "translation",
+    "public-speaking",
+    "copywriting",
+    "research-methods",
+    "lesson-planning"
+   ]
+  },
+  {
+   "key": "urdu",
+   "label": "Urdu",
+   "field": "languages-media",
+   "words": [
+    "urdu"
+   ],
+   "skills": [
+    "urdu-writing",
+    "literary-analysis",
+    "translation",
+    "creative-writing",
+    "teaching",
+    "lesson-planning",
+    "editing",
+    "news-writing",
+    "content-writing",
+    "linguistics",
+    "public-speaking",
+    "research-methods"
+   ]
+  },
+  {
+   "key": "arabic",
+   "label": "Arabic",
+   "field": "languages-media",
+   "words": [
+    "arabic"
+   ],
+   "skills": [
+    "arabic",
+    "translation",
+    "linguistics",
+    "literary-analysis",
+    "teaching",
+    "lesson-planning",
+    "creative-writing",
+    "research-methods",
+    "english-communication"
+   ]
+  },
+  {
+   "key": "regional-languages",
+   "label": "Punjabi, Saraiki, Sindhi or Pashto",
+   "field": "languages-media",
+   "words": [
+    "punjabi",
+    "saraiki",
+    "sindhi",
+    "pashto",
+    "balochi"
+   ],
+   "skills": [
+    "regional-languages",
+    "translation",
+    "literary-analysis",
+    "creative-writing",
+    "teaching",
+    "lesson-planning",
+    "news-writing",
+    "research-methods",
+    "urdu-writing"
+   ]
+  },
+  {
+   "key": "mass-communication",
+   "label": "Mass Communication and Media Studies",
+   "field": "languages-media",
+   "words": [
+    "mass communication",
+    "media studies",
+    "journalism",
+    "media and communication"
+   ],
+   "skills": [
+    "news-writing",
+    "broadcast-journalism",
+    "media-production",
+    "video-editing",
+    "public-relations",
+    "advertising",
+    "social-media-marketing",
+    "content-writing",
+    "interviewing",
+    "fact-checking",
+    "editing",
+    "storytelling",
+    "photography",
+    "digital-marketing",
+    "research-methods"
+   ]
+  },
+  {
+   "key": "law",
+   "label": "Law (LLB, LLM)",
+   "field": "law",
+   "words": [
+    "llb",
+    "law",
+    "llm",
+    "bachelor of laws"
+   ],
+   "skills": [
+    "legal-research",
+    "legal-drafting",
+    "advocacy",
+    "contract-law",
+    "constitutional-law",
+    "criminal-law",
+    "civil-procedure",
+    "family-law",
+    "business-law",
+    "intellectual-property",
+    "human-rights-law",
+    "conflict-resolution",
+    "public-speaking",
+    "negotiation",
+    "english-communication"
+   ]
+  },
+  {
+   "key": "education",
+   "label": "Education (B.Ed, M.Ed)",
+   "field": "education",
+   "words": [
+    "education",
+    "b.ed",
+    "bed",
+    "m.ed",
+    "med"
+   ],
+   "skills": [
+    "teaching",
+    "lesson-planning",
+    "classroom-management",
+    "assessment",
+    "curriculum-development",
+    "educational-psychology",
+    "educational-technology",
+    "special-education",
+    "early-childhood",
+    "school-leadership",
+    "research-methods",
+    "english-communication",
+    "communication",
+    "ms-office",
+    "training-delivery"
+   ]
+  },
+  {
+   "key": "sports-sciences",
+   "label": "Sports Sciences and Physical Education",
+   "field": "education",
+   "words": [
+    "sports",
+    "physical education"
+   ],
+   "skills": [
+    "sports-coaching",
+    "exercise-therapy",
+    "physiology",
+    "anatomy",
+    "first-aid",
+    "nutrition",
+    "teaching",
+    "event-management",
+    "team-leadership",
+    "health-and-safety",
+    "communication"
+   ]
+  },
+  {
+   "key": "fine-arts",
+   "label": "Fine Arts",
+   "field": "arts-design",
+   "words": [
+    "fine arts",
+    "bfa",
+    "visual arts"
+   ],
+   "skills": [
+    "drawing",
+    "painting",
+    "calligraphy",
+    "colour-theory",
+    "art-history",
+    "adobe-photoshop",
+    "photography",
+    "graphic-design",
+    "typography",
+    "3d-modelling",
+    "teaching",
+    "creativity"
+   ]
+  },
+  {
+   "key": "graphic-design",
+   "label": "Graphic Design",
+   "field": "arts-design",
+   "words": [
+    "graphic design",
+    "communication design",
+    "visual communication"
+   ],
+   "skills": [
+    "graphic-design",
+    "adobe-photoshop",
+    "adobe-illustrator",
+    "adobe-indesign",
+    "typography",
+    "branding",
+    "colour-theory",
+    "ui-design",
+    "motion-graphics",
+    "drawing",
+    "photography",
+    "video-editing",
+    "3d-modelling",
+    "ux-research"
+   ]
+  },
+  {
+   "key": "multimedia-arts",
+   "label": "Multimedia Arts and Animation",
+   "field": "arts-design",
+   "words": [
+    "multimedia",
+    "animation",
+    "film",
+    "digital media"
+   ],
+   "skills": [
+    "video-editing",
+    "motion-graphics",
+    "3d-modelling",
+    "media-production",
+    "photography",
+    "storytelling",
+    "graphic-design",
+    "adobe-photoshop",
+    "drawing",
+    "game-engines",
+    "ui-design"
+   ]
+  },
+  {
+   "key": "fashion-design",
+   "label": "Fashion Design",
+   "field": "arts-design",
+   "words": [
+    "fashion"
+   ],
+   "skills": [
+    "fashion-design",
+    "pattern-making",
+    "textile-design",
+    "drawing",
+    "colour-theory",
+    "adobe-illustrator",
+    "adobe-photoshop",
+    "branding",
+    "textile-processing",
+    "social-media-marketing",
+    "e-commerce",
+    "photography"
+   ]
+  },
+  {
+   "key": "textile-design",
+   "label": "Textile Design",
+   "field": "arts-design",
+   "words": [
+    "textile design"
+   ],
+   "skills": [
+    "textile-design",
+    "colour-theory",
+    "adobe-photoshop",
+    "adobe-illustrator",
+    "drawing",
+    "textile-processing",
+    "fashion-design",
+    "pattern-making",
+    "quality-control",
+    "creativity"
+   ]
+  },
+  {
+   "key": "interior-design",
+   "label": "Interior Design",
+   "field": "arts-design",
+   "words": [
+    "interior design"
+   ],
+   "skills": [
+    "interior-design",
+    "autocad",
+    "3d-visualisation",
+    "colour-theory",
+    "architectural-design",
+    "drawing",
+    "bim",
+    "adobe-photoshop",
+    "building-codes",
+    "construction-management",
+    "consulting"
+   ]
+  },
+  {
+   "key": "agriculture",
+   "label": "Agriculture (Agronomy, Horticulture, Soil Science)",
+   "field": "agriculture",
+   "words": [
+    "agriculture",
+    "agronomy",
+    "horticulture",
+    "soil science",
+    "plant breeding",
+    "entomology",
+    "plant pathology"
+   ],
+   "skills": [
+    "agronomy",
+    "crop-management",
+    "soil-science",
+    "plant-breeding",
+    "plant-pathology",
+    "entomology",
+    "pest-management",
+    "horticulture",
+    "irrigation",
+    "farmer-advisory",
+    "agricultural-economics",
+    "precision-agriculture",
+    "statistics",
+    "research-methods"
+   ]
+  },
+  {
+   "key": "food-science",
+   "label": "Food Science and Technology",
+   "field": "agriculture",
+   "words": [
+    "food science",
+    "food technology"
+   ],
+   "skills": [
+    "food-processing",
+    "food-safety",
+    "microbiology",
+    "biochemistry",
+    "nutrition",
+    "dairy-technology",
+    "quality-control",
+    "analytical-chemistry",
+    "gmp",
+    "lab-testing",
+    "lab-safety",
+    "research-methods"
+   ]
+  },
+  {
+   "key": "forestry",
+   "label": "Forestry",
+   "field": "agriculture",
+   "words": [
+    "forestry"
+   ],
+   "skills": [
+    "forestry",
+    "ecology",
+    "gis",
+    "wildlife",
+    "botany",
+    "climate-change",
+    "soil-science",
+    "surveying",
+    "environmental-impact",
+    "research-methods"
+   ]
+  },
+  {
+   "key": "other",
+   "label": "Other field",
+   "field": "other",
+   "words": [],
+   "skills": []
+  }
+ ]
+}

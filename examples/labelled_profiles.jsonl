@@ -1,0 +1,3 @@
+{"id": "example-1", "skills": ["Python", "SQL", "Microsoft Excel", "Statistics"], "interests": {"R": 20, "I": 85, "A": 30, "S": 35, "E": 45, "C": 75}, "education": [{"level": 4, "field": "computing", "in_progress": true}], "relevant": {"data-analyst": 3, "data-scientist": 2, "statistical-assistant": 1}}
+{"id": "example-2", "skills": ["Accounting", "Microsoft Excel", "Taxation"], "education": [{"level": 4, "field": "business"}], "relevant": {"accountant": 3, "financial-analyst": 1}}
+{"id": "example-3", "skills": ["AutoCAD", "Surveying"], "interests": {"R": 80, "I": 70, "A": 35, "S": 30, "E": 40, "C": 60}, "education": [{"level": 4, "field": "eng-civil"}], "relevant": ["civil-engineer"]}

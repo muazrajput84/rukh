@@ -1,0 +1,37 @@
+# Render Blueprint: puts Rukh online on Render (see "Put Rukh online" in README.md).
+services:
+  - type: web
+    name: rukh
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    autoDeploy: true
+    # Render checks this address before it sends visitors to a new version. It answers {"status":"ok"} and stores
+    # nothing, so an uptime monitor such as UptimeRobot can call it every few minutes too.
+    healthCheckPath: /health
+    envVars:
+      # Password for the demo student account, at least 10 characters. Render asks for it.
+      - key: RUKH_DEMO_PASSWORD
+        sync: false
+      # The administrator account and its password, at least 10 characters. Render asks for the password.
+      - key: RUKH_ADMIN_EMAIL
+        sync: false
+      - key: RUKH_ADMIN_PASSWORD
+        sync: false
+      # Where Rukh keeps its database and uploads. On the free plan this folder is emptied on every restart. On a
+      # paid plan, add a persistent disk with the mount path /var/data and change this value to /var/data/rukh, so
+      # accounts and uploads are kept.
+      - key: RUKH_DATA_DIR
+        value: /app/var
+      # Sample students in the Admin Console. Change to "false" before Rukh goes live: they are removed at the next
+      # start.
+      - key: RUKH_SAMPLE_ACCOUNTS
+        value: "true"
+      # Render's proxy reports each visitor's real address and HTTPS, so limits and HTTPS headers work per visitor.
+      - key: FORWARDED_ALLOW_IPS
+        value: "*"
+      # Optional AI keys for Ask Rukh, Talk to Rukh and the Interview Room. Leave empty to use Rukh's built-in answers.
+      - key: RUKH_GEMINI_API_KEY
+        sync: false
+      - key: RUKH_GROQ_API_KEY
+        sync: false

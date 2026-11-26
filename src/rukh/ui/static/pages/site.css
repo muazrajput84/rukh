@@ -1,0 +1,99 @@
+/* The public site: header and footer shared by the landing page, About, Terms, Privacy, Credits and Sign in,
+   and the scroll reveal used on public pages. */
+
+.rz-site {
+  --s-bg: #FFFFFF; --s-soft: #F6F9FE; --s-card: #FFFFFF; --s-line: #E6ECF5; --s-outline: #CDD7E7;
+  --s-ink: #0F1B3D; --s-lead: #46526B; --s-body: #4F5B74; --s-muted: #5A6680; --s-nav: #3A4560;
+  --s-blue: #0071E3; --s-blue-hover: #0068D1; --s-navy: #13204A; --s-navy-hover: #1C2D63; --s-green: #0E8C77;
+  --s-head: rgba(255, 255, 255, 0.94);
+  background: var(--s-bg); color: var(--s-ink);
+}
+body.body--dark .rz-site {
+  --s-bg: #000000; --s-soft: #0C0E13; --s-card: #14161B; --s-line: rgba(255, 255, 255, 0.1); --s-outline: rgba(255, 255, 255, 0.22);
+  --s-ink: #F5F5F7; --s-lead: #B7BFCE; --s-body: #A9B2C3; --s-muted: #939CB0; --s-nav: #C3CAD8;
+  --s-blue: #0A84FF; --s-blue-hover: #3396FF; --s-green: #34C9A6;
+  --s-head: rgba(10, 11, 14, 0.9);
+}
+
+/* Header */
+.rz-site-head { position: sticky; top: 0; z-index: 30; background: var(--s-head); border-bottom: 1px solid var(--s-line);
+  -webkit-backdrop-filter: saturate(180%) blur(14px); backdrop-filter: saturate(180%) blur(14px); }
+.rz-site-head__bar { max-width: 1200px; margin: 0 auto; padding: 0 clamp(16px, 3vw, 32px); min-height: 72px; box-sizing: border-box;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px 24px; }
+.rz-site-brand { display: inline-flex; align-items: center; gap: 10px; color: var(--s-ink); text-decoration: none;
+  font-size: 22px; font-weight: 700; letter-spacing: -0.02em; border-radius: 10px; }
+.rz-site-brand .rz-logo { width: 34px; height: 34px; border-radius: 9px; }
+.rz-site-brand .rz-logo svg { width: 34px; height: 34px; }
+.rz-site-nav { display: flex; align-items: center; gap: 2px; }
+.rz-site-nav a { display: inline-flex; align-items: center; height: 44px; padding: 0 14px; border-radius: 10px; font-size: 15.5px; font-weight: 500;
+  color: var(--s-nav); text-decoration: none; transition: color 160ms ease, background-color 160ms ease; }
+.rz-site-nav a:hover { color: var(--s-ink); background: var(--s-soft); }
+.rz-site-nav a[aria-current='page'] { color: var(--s-blue); font-weight: 600;
+  background: linear-gradient(var(--s-blue), var(--s-blue)) no-repeat center bottom 3px / 24px 2.5px; }
+.rz-site-actions { display: flex; align-items: center; gap: 8px; }
+.rz-site-actions .rz-icon-btn { width: 40px; height: 40px; border-radius: 10px; color: var(--s-nav); }
+.rz-site-signin { display: inline-flex; align-items: center; height: 44px; padding: 0 16px; border-radius: 10px; color: var(--s-ink);
+  font-size: 15px; font-weight: 600; text-decoration: none; transition: background-color 160ms ease; }
+.rz-site-signin:hover { background: var(--s-soft); }
+.rz-site-cta { display: inline-flex; align-items: center; height: 44px; padding: 0 20px; border-radius: 10px; background: var(--rz-button-gradient);
+  color: #FFFFFF; font-size: 15px; font-weight: 600; text-decoration: none; white-space: nowrap;
+  transition: box-shadow 160ms ease, transform 160ms ease; }
+.rz-site-cta:hover { color: #FFFFFF; box-shadow: 0 6px 16px rgba(0, 113, 227, 0.3); transform: translateY(-1px); }
+.rz-site-cta:active { transform: scale(0.98); }
+.rz-site-menu { display: none; width: 44px; height: 44px; margin: 0; padding: 0; border: 1px solid var(--s-line); border-radius: 10px;
+  background: var(--s-card); color: var(--s-ink); align-items: center; justify-content: center; cursor: pointer; }
+.rz-site-panel { display: none; }
+.rz-site a:focus-visible, .rz-site button:focus-visible { outline: 3px solid var(--rz-focus); outline-offset: 2px; }
+
+@media (max-width: 860px) {
+  .rz-site-nav, .rz-site-signin { display: none; }
+  .rz-site-menu { display: inline-flex; }
+  .rz-site-head.is-open .rz-site-panel { display: flex; flex-direction: column; padding: 4px clamp(16px, 3vw, 32px) 14px;
+    border-top: 1px solid var(--s-line); animation: rzSheetDown 200ms var(--rz-ease) both; }
+  .rz-site-panel a { display: flex; align-items: center; min-height: 48px; font-size: 16px; font-weight: 500; color: var(--s-ink);
+    text-decoration: none; border-bottom: 1px solid var(--s-line); }
+  .rz-site-panel a:last-child { border-bottom: 0; }
+  .rz-site-panel a[aria-current='page'] { color: var(--s-blue); font-weight: 600; }
+}
+@media (max-width: 420px) {
+  .rz-site-head__bar { gap: 8px; }
+  .rz-site-brand { font-size: 20px; gap: 8px; }
+  .rz-site-cta { padding: 0 14px; font-size: 14.5px; }
+  .rz-site-actions { gap: 6px; }
+}
+
+/* Footer */
+.rz-site-foot { background: #0F1B3D; color: #C9D2E6; }
+body.body--dark .rz-site-foot { background: #0B1226; border-top: 1px solid rgba(255, 255, 255, 0.08); }
+.rz-site-foot__inner { max-width: 1200px; margin: 0 auto; padding: 56px clamp(16px, 3vw, 32px) 0; box-sizing: border-box; }
+.rz-site-foot__cols { display: flex; flex-wrap: wrap; gap: 36px 40px; padding-bottom: 40px; }
+.rz-site-foot__brand { display: flex; flex-direction: column; gap: 14px; flex: 2 1 300px; min-width: 0; max-width: 420px; }
+.rz-site-foot .rz-site-brand { color: #FFFFFF; font-size: 24px; font-weight: 800; width: fit-content; }
+.rz-site-foot__about { margin: 0; max-width: 340px; font-size: 14.5px; line-height: 1.6; color: #C9D2E6; }
+.rz-site-foot__social { display: flex; gap: 10px; margin-top: 4px; }
+.rz-site-foot__social a { width: 40px; height: 40px; border-radius: 10px; background: rgba(255, 255, 255, 0.08); color: #FFFFFF;
+  display: flex; align-items: center; justify-content: center; transition: background-color 160ms ease, transform 160ms ease; }
+.rz-site-foot__social a:hover { background: rgba(255, 255, 255, 0.16); transform: translateY(-1px); }
+.rz-brand-ico { display: inline-flex; line-height: 0; }
+.rz-brand-ico svg { width: 18px; height: 18px; fill: currentColor; }
+.rz-site-foot__col { display: flex; flex-direction: column; gap: 12px; font-size: 15px; flex: 1 1 140px; }
+.rz-site-foot__head { font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #FFFFFF; }
+.rz-site-foot__col a { color: #C9D2E6; text-decoration: none; width: fit-content; transition: color 160ms ease; }
+.rz-site-foot__col a:hover { color: #FFFFFF; }
+.rz-site-foot__bar { display: flex; justify-content: space-between; align-items: center; gap: 10px 24px; flex-wrap: wrap;
+  padding: 22px 0 28px; border-top: 1px solid rgba(255, 255, 255, 0.12); font-size: 13.5px; color: #A9B6D3; }
+
+/* Public page body under the new header */
+.rz-site .rz-pub__main section[id], .rz-site-main section[id] { scroll-margin-top: 88px; }
+@media (prefers-reduced-motion: no-preference) { html:has(.rz-site) { scroll-behavior: smooth; } }
+
+/* Scroll reveal: items rise into place one after another as they come into view. The script in public.py marks the
+   page with .rz-motion first, so without it, or with reduced motion, everything simply shows. */
+.rz-motion .rz-reveal { opacity: 0; transform: translateY(18px);
+  transition: opacity 600ms var(--rz-ease), transform 600ms cubic-bezier(.2, .7, .2, 1), translate 220ms ease, box-shadow 220ms ease,
+    border-color 220ms ease;
+  transition-delay: calc(var(--i, 0) * 90ms), calc(var(--i, 0) * 90ms), 0s, 0s, 0s; }
+.rz-motion .rz-reveal.is-in { opacity: 1; transform: none; }
+.rz-reduce .rz-reveal { opacity: 1 !important; transform: none !important; }
+@media (prefers-reduced-motion: reduce) { .rz-reveal { opacity: 1 !important; transform: none !important; } }
+@media print { .rz-reveal { opacity: 1 !important; transform: none !important; } .rz-site-head { position: static; } }

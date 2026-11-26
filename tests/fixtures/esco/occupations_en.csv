@@ -1,0 +1,7 @@
+conceptType,conceptUri,iscoGroup,preferredLabel,altLabels,hiddenLabels,status,modifiedDate,regulatedProfessionNote,scopeNote,definition,inScheme,description,code
+Occupation,http://data.europa.eu/esco/occupation/a1,2511,data analyst,"data analytics specialist
+data specialist",,released,2024-01-01,,,,,"Data analysts import, inspect, clean and model data. They report findings to support decisions. They work with databases and spreadsheets.",2511.1
+Occupation,http://data.europa.eu/esco/occupation/a2,2513,web content manager,,,released,2024-01-01,,,,,"Web content managers ensure that website content follows the organisation's goals. They coordinate writers and designers. They check content for quality.",2513.2
+Occupation,http://data.europa.eu/esco/occupation/a3,2262,pharmacist,,,released,2024-01-01,,,,,"Pharmacists prepare and dispense medicines and advise patients on their use.",2262.1
+Occupation,http://data.europa.eu/esco/occupation/a4,,unclassified role,,,released,2024-01-01,,,,,"A role without a code.",
+Occupation,http://data.europa.eu/esco/occupation/a5,7411,building electrician,,,released,2024-01-01,,,,,"Building electricians install and maintain electrical wiring in buildings.",7411.1
