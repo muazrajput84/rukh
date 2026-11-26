@@ -36,7 +36,7 @@ You need Windows 10 or 11 and an internet connection the first time. You do not 
 1. Unzip the project, for example to `C:\Projects\rukh`.
 2. Open the `rukh` folder and double-click **Start Rukh.bat**.
 
-The first time, it installs uv (the package manager), Python 3.12, every package and the demo student, and creates your administrator account, which takes a few minutes. After that it starts in seconds. Rukh opens in your browser at http://localhost:8080. Keep the black window open while you use Rukh and close it to stop Rukh.
+The first time, it installs uv (the package manager), Python 3.12, every package and the demo student, and creates your administrator account, which takes a few minutes. After that it starts in seconds. Rukh opens in your browser. Keep the black window open while you use Rukh and close it to stop Rukh.
 
 If Windows shows "Windows protected your PC", choose More info, then Run anyway. This appears for batch files downloaded from the internet.
 
